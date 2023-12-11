@@ -8,7 +8,7 @@ const SKILLS = [
   { skill: "Python", percentage: 70 },
   { skill: "React js/ React Native", percentage: 80 },
   { skill: "Oracle, My sql, PostgreSql", percentage: 70 },
-  { skill: "Motivation", percentage: 80 },
+  { skill: "Tailwind css/ Bootstrap 5", percentage: 80 },
 ];
 
 const Skills = () => {
@@ -52,13 +52,15 @@ const Skills = () => {
             className="xl:w-[50%] lg:w-[50%] md:w-full w-full px-4 mb-2"
           >
             {SKILLS.map((v, k) => (
-              <div key={k}>
-                <div className="flex justify-between py-1 mb-2">
+              <div key={k} className="mb-3">
+                <div className="flex justify-between py-1">
                   <span>{v.skill}</span>
                   <span>{v.percentage}%</span>
                 </div>
                 <div className="w-[100%] m-auto  h-0.5 bg-[#3f4551] mt-1 mb-1">
-                  <div className={`bg-[rgb(244,181,38)] h-0.5 w-[${v.percentage}%] `}></div>
+                  <div
+                    className={`bg-[rgb(244,181,38)] h-0.5 w-[${v.percentage}%] `}
+                  ></div>
                 </div>
               </div>
             ))}

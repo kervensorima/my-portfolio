@@ -57,7 +57,7 @@ const About = () => {
             <div className="my-3 py-3">
               <a
                 href={kervenscv}
-                className="bg-[#fec544] cursor-pointer text-[#0a101e] px-4 py-3 my-3 rounded-[15px]"
+                className="bg-[#fec544] font-semibold cursor-pointer text-[#0a101e] px-4 py-3 my-3 rounded-[10px]"
                 download={true}
               >
                 Download my cv

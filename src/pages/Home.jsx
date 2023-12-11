@@ -17,10 +17,7 @@ const Home = () => {
         id="home"
       >
         <div className="xl:px-24 lg:px-20 md:px-14 px-5 w-full m-auto  md:m-0 sm:m-0 py-2 flex justify-center align-middle gap-2 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
-          <div
-            data-aos="flip-left"
-            className="py-2"
-          >
+          <div data-aos="flip-left" className="py-2 xl:w-[50%] lg:w-[50%] md:w-ful w-full">
             <h1 className="text-[rgb(244,181,38)] text-[18px] pt-3">
               KERVENS ORIMA
             </h1>
@@ -31,9 +28,11 @@ const Home = () => {
               I'M A DEVELOPER
             </p>
             <p className="py-2 text-[17px]">
-              Yet bed any for travelling assistance indulgence unpleasing. Not
-              thoughts all exercise blessing. Indulgence way everything joy
-              alteration boisterous
+              I am Kervens ORIMA, a young Haitian programmer. My main goal is to
+              contribute significantly to society through my programming skills.
+              I am motivated by the idea of creating technological solutions
+              that meet the needs of users and improve their daily lives. I am
+              aware of the need for continuous learning.
             </p>
 
             <div className="py-5 flex justify-start align-middle items-center">
@@ -78,16 +77,13 @@ const Home = () => {
             </div>
           </div>
 
-          <div
-            data-aos="flip-right"
-            className="text-center px-2"
-          >
+          <div data-aos="flip-right" className="text-center px-2 py-2 xl:w-[50%] lg:w-[50%] h-[250px] md:w-ful w-full">
             <img
               src={profile}
               alt="kervens orima portfolio"
               lang="en"
               loading="eager"
-              className="h-[80%] w-[100%] block object-cover "
+              className="h-[70vh] w-[100%] block object-cover"
               // onLoad={() => {
               //   console.log("picture loading...");
               // }}
