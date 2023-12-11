@@ -12,8 +12,8 @@ const SmallNavBar = () => {
 
   return (
     <>
-      <nav className="xl:hidden lg:hidden block w-full  h-auto">
-        <div className="flex justify-between  items-center align-middle">
+      <nav className="xl:hidden lg:hidden block w-full  h-auto items-center">
+        <div className="flex justify-between  items-center align-middle gap-2 pt-4 px-4">
           <Logo />
 
           {toggle ? (
@@ -42,10 +42,10 @@ const SmallNavBar = () => {
             className="transition-all ease-in-out duration-1000  my-2 w-full"
           >
             <div className="py-1">
-              {LINKS.map((v) => (
+              {LINKS.map((v,i) => (
                 <a
-                  key={v}
-                  className="block px-8 py-3 text-[#A9ADB8] cursor-pointer text-[14px] transition-all duration-100 ease-in-out hover:text-[#A9ADB8] font-semibold uppercase mx-1"
+                  key={v+i}
+                  className="block px-8 py-3 text-[#A9ADB8] cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out hover:text-[#A9ADB8] font-medium uppercase mx-1"
                   href={`#${v.toLowerCase()}`}
                 >
                   {v}

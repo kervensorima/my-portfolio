@@ -1,8 +1,7 @@
-import banner from "../assets/about-banner.png";
+// import banner from "../assets/about-banner.png";
 import kervenscv from "../assets/kervenscv.pdf";
 
 const About = () => {
-  console.log(banner);
   return (
     <>
       <section 
@@ -15,7 +14,7 @@ const About = () => {
           <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
         </div>
 
-        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-20 md:px-14 px-5 w-full m-auto mt-5 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
+        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-20 md:px-14 px-3 w-full m-auto md:m-0 sm:m-0 mt-5 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
           <div
             data-aos="flip-left"
             data-aos-duration="2000"

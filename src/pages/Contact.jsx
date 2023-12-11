@@ -1,20 +1,90 @@
-import { FaFacebook, FaGithub, FaInstagram, FaLinkedinIn, FaTiktok, FaTwitter } from "react-icons/fa";
+import {
+  FaFacebook,
+  FaGithub,
+  FaInstagram,
+  FaLinkedinIn,
+  FaTiktok,
+  FaTwitter,
+} from "react-icons/fa";
+import { useRef, useState } from "react";
+
+import emailjs from "@emailjs/browser";
 import picture from "../assets/kervensbanner.png";
+import { useForm } from "react-hook-form";
 
 const SOCIALMEDIAS = [
-  { link: "htpps://", icon: <FaFacebook className="text-[#0788FF] hover:text-[]" size={25} /> },
-  { link: "https://www.linkedin.com/in/kervens-orima-a9b463227/", icon: <FaLinkedinIn className="text-[#348de1] hover:text-[]" size={25} /> },
-  { link: "https://github.com/keke-ocodeur", icon: <FaGithub className="text-[#0A101E] hover:text-[]" size={25} /> },
-  { link: "htpps://", icon: <FaInstagram className="text-[#D72F49] hover:text-[]" size={25} /> },
-  { link: "htpps://", icon: <FaTiktok className="text-[#0A101E] hover:text-[]" size={25} /> },
-  { link: "htpps://", icon: <FaTwitter className="text-[#0788FF] hover:text-[]" size={25} /> },
+  {
+    link: "htpps://",
+    icon: <FaFacebook className="text-[#0788FF] hover:text-[]" size={25} />,
+  },
+  {
+    link: "https://www.linkedin.com/in/kervens-orima-a9b463227/",
+    icon: <FaLinkedinIn className="text-[#348de1] hover:text-[]" size={25} />,
+  },
+  {
+    link: "https://github.com/keke-ocodeur",
+    icon: <FaGithub className="text-[#0A101E] hover:text-[]" size={25} />,
+  },
+  {
+    link: "htpps://",
+    icon: <FaInstagram className="text-[#D72F49] hover:text-[]" size={25} />,
+  },
+  {
+    link: "htpps://",
+    icon: <FaTiktok className="text-[#0A101E] hover:text-[]" size={25} />,
+  },
+  {
+    link: "htpps://",
+    icon: <FaTwitter className="text-[#0788FF] hover:text-[]" size={25} />,
+  },
 ];
 
-
 const Contact = () => {
-  const handleSubmit = (e) => {
+  const formRef = useRef();
+  const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState(false);
+
+  const {
+    register,
+    formState: { errors },
+  } = useForm({
+    defaultValues: {
+      name: "",
+      message: "",
+      subject: "",
+      email: "",
+    },
+    mode: "onChange",
+  });
+
+  const handleContact = (e) => {
     e.preventDefault();
     console.log(e);
+
+    // return;
+    setLoading(true);
+    emailjs
+      .sendForm(
+        "service_r89rowq",
+        "template_q27z4yo",
+        formRef.current,
+        "DD4k8KMRS63FDCW6-"
+      )
+      .then(
+        (result) => {
+          console.log(result.text);
+          setLoading(false);
+          setSuccess(true);
+        },
+        (error) => {
+          console.log(error.text);
+          setLoading(false);
+        }
+      )
+      .finally(() => {
+        setLoading(false);
+        setSuccess(false);
+      });
   };
 
   return (
@@ -26,10 +96,7 @@ const Contact = () => {
         id="contact"
         // style={{border:"1px solid blue"}}
       >
-        <div
-        
-          className="xl:w-[85%] px-5  lg:w-[90%] md:w-[100%] m-auto w-full rounded-[10px] mb-5"
-        >
+        <div className="xl:w-[85%] px-5  lg:w-[90%] md:w-[100%] m-auto w-full rounded-[10px] mb-5">
           <header
             style={{
               border: "1px solid #053C6E",
@@ -66,13 +133,13 @@ const Contact = () => {
               </div>
               <a
                 href="mailto:orimakervens21@gmail.com"
-                className="py-1  lowercase text-[16px] block"
+                className="py-1  lowercase text-[14px] block"
               >
                 orimakervens21@gmail.com
               </a>
               <a
                 href="mailto:orimakervens375@gmail.com"
-                className="py-1  lowercase text-[16px] block"
+                className="py-1  lowercase text-[14px] block"
               >
                 orimakervens375@gmail.com
               </a>
@@ -82,13 +149,13 @@ const Contact = () => {
               </div>
               <a
                 href="tel: +(509)4087 2241"
-                className="py-1  lowercase text-[16px] block"
+                className="py-1  lowercase text-[14px] block"
               >
                 +(509)4087 2241
               </a>
               <a
                 href="tel:+(509)3734 7727"
-                className="py-1  lowercase text-[16px] block"
+                className="py-1  lowercase text-[14px] block"
               >
                 +(509)3734 7727
               </a>
@@ -99,10 +166,10 @@ const Contact = () => {
                 </div>
 
                 <div className="flex justify-start align-middle gap-3 my-4">
-                  {SOCIALMEDIAS.map((m) => (
+                  {SOCIALMEDIAS.map((m, i) => (
                     <a
                       href={m.link}
-                      key={m.link}
+                      key={m.link + i}
                       className=" rounded-[50%]"
                     >
                       {m.icon}
@@ -114,27 +181,40 @@ const Contact = () => {
 
             <form
               id="form"
+              ref={formRef}
               noValidate
-              onSubmit={handleSubmit}
+              onSubmit={handleContact}
               className="xl:w-[60%] lg:w-[60%] md:w-full w-full w px-4 mb-5 mt-5"
             >
               <div className="grid xl:grid-cols-2 lg:grid-cols-2 md:grid-cols-1 gap-2">
                 <div className="my-2">
-                  <label className="block my-1 text-[#B7C4D0]">Your name</label>
+                  <label htmlFor="name" className="block my-1 text-[#B7C4D0]">
+                    Your name
+                  </label>
                   <input
                     style={{
                       border: "1.5px solid #123C63",
                     }}
                     className="block w-full bg-[#123556] px-4 py-3 rounded-sm outline-none border-none"
                     name="name"
-                    id=""
+                    id="name"
                     type="text"
                     placeholder="Name*"
+                    {...register("name", {
+                      maxLength: { value: 100, message: "max length erro" },
+                      minLength: { value: 2, message: "min length error" },
+                      required: { value: true, message: "required" },
+                    })}
                   />
+                  {errors?.name && (
+                    <div className="text-[10px] font-normal text-red-400">
+                      {errors?.name?.message}.
+                    </div>
+                  )}
                 </div>
 
                 <div className="my-2">
-                  <label className="block my-1 text-[#B7C4D0]">
+                  <label htmlFor="email" className="block my-1 text-[#B7C4D0]">
                     Your email
                   </label>
                   <input
@@ -143,49 +223,90 @@ const Contact = () => {
                     }}
                     className="block w-full bg-[#123556] px-4 py-3 rounded-sm outline-none border-none"
                     name="email"
-                    id=""
+                    id="email"
                     type="email"
                     placeholder="Email*"
+                    {...register("email", {
+                      maxLength: { value: 100, message: "max length error" },
+                      minLength: { value: 6, message: "min length error" },
+                      required: { value: true, message: "required" },
+                      email: true,
+                    })}
                   />
+                  {errors?.email && (
+                    <div className="text-[10px] font-normal text-red-400">
+                      {errors?.email?.message}.
+                    </div>
+                  )}
                 </div>
               </div>
 
               <div className="my-2">
-                <label className="block my-1 text-[#B7C4D0]">Your email</label>
+                <label htmlFor="subject" className="block my-1 text-[#B7C4D0]">
+                  Your subject
+                </label>
                 <input
                   style={{
                     border: "1.5px solid #123C63",
                   }}
                   className="block w-full bg-[#123556] px-4 py-3 rounded-sm outline-none border-none"
-                  name="email"
-                  id=""
-                  type="email"
-                  placeholder="Email*"
+                  name="subject"
+                  id="subject"
+                  type="subject"
+                  placeholder="Subject*"
+                  {...register("subject", {
+                    maxLength: { value: 200, message: "max length error" },
+                    minLength: { value: 20, message: "min length error" },
+                    required: { value: true, message: "required" },
+                  })}
                 />
+                {errors?.subject && (
+                  <div className="text-[10px] font-normal text-red-400">
+                    {errors?.subject?.message}.
+                  </div>
+                )}
               </div>
 
-              <div className="my-2">
-                <label className="block my-1 text-[#B7C4D0]">
+              <div className="mt-2">
+                <label htmlFor="message" className="block my-1 text-[#B7C4D0]">
                   Your message
                 </label>
                 <textarea
                   style={{
                     border: "1.5px solid #123C63",
                   }}
+                  {...register("message", {
+                    maxLength: { value: 5000, message: "max length error" },
+                    minLength: { value: 20, message: "min length error" },
+                    required: { value: true, message: "required" },
+                  })}
                   rows={4}
                   cols={12}
-                  name=""
-                  value=""
+                  name="message"
+                  id="message"
                   placeholder="Your message*"
-                  className="w-full my-5 bg-[#123556] px-4 py-3 rounded-sm outline-none border-none"
+                  className="w-full mt-5 bg-[#123556] px-4 py-3 rounded-sm outline-none border-none"
                 ></textarea>
+                {errors?.message && (
+                  <div className="text-[10px] font-normal text-red-400">
+                    {errors?.message?.message}.
+                  </div>
+                )}
               </div>
 
+              {success && (
+                <div className="bg-[rgb(16, 22, 36)] py-4 px-3 rounded-md text-start text-[10px]">
+                  Your request has been sent successfuly check your email.
+                </div>
+              )}
+
               <button
+                disabled={loading}
                 type="submit"
-                className="block w-full text-center font-semibold uppercase hover:bg-[#000000] hover:text-white transition-all ease-in-out duration-1000 my-3 bg-[#0788FF] py-3 px-10 rounded-[20px] border-none outline-none"
+                className="block w-full disabled:bg-blue-300 text-center font-semibold uppercase hover:bg-[#000000] hover:text-white transition-all ease-in-out duration-1000 my-3 bg-[#0788FF] py-3 px-10 rounded-[20px] border-none outline-none"
               >
-                Send message
+                <span>Send message</span>
+                <span className=""></span>
               </button>
             </form>
           </section>

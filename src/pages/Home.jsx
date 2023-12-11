@@ -12,22 +12,13 @@ const Home = () => {
   return (
     <>
       <section
-        style={{ background: "rgb(16, 22, 36)", 
-      }
-      }
+        style={{ background: "rgb(16, 22, 36)" }}
         className="pt-[4.5rem] pb-2  px-2 w-full"
         id="home"
       >
-        <div className="xl:px-24 lg:px-20 md:px-14 px-5 w-full m-auto py-2 flex justify-center align-middle gap-2 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
+        <div className="xl:px-24 lg:px-20 md:px-14 px-5 w-full m-auto  md:m-0 sm:m-0 py-2 flex justify-center align-middle gap-2 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
           <div
-            data-aos="fade-left"
-            data-aos-offset="200"
-            data-aos-delay="50"
-            data-aos-duration="2000"
-            data-aos-easing="ease-in-out"
-            data-aos-mirror="true"
-            data-aos-once="false"
-            data-aos-anchor-placement="top-center"
+            data-aos="flip-left"
             className="py-2"
           >
             <h1 className="text-[rgb(244,181,38)] text-[18px] pt-3">
@@ -88,14 +79,7 @@ const Home = () => {
           </div>
 
           <div
-            data-aos="fade-right"
-            data-aos-offset="200"
-            data-aos-delay="50"
-            data-aos-duration="2000"
-            data-aos-easing="ease-in-out"
-            data-aos-mirror="true"
-            data-aos-once="false"
-            data-aos-anchor-placement="top-center"
+            data-aos="flip-right"
             className="text-center px-2"
           >
             <img
@@ -104,9 +88,9 @@ const Home = () => {
               lang="en"
               loading="eager"
               className="h-[80%] w-[100%] block object-cover "
-              onLoad={() => {
-                console.log("picture loading...");
-              }}
+              // onLoad={() => {
+              //   console.log("picture loading...");
+              // }}
             />
           </div>
         </div>

@@ -30,8 +30,11 @@ body {
   color: white;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
   font-size: 15px;
+  font-family: Open Sans,Roboto,Oxygen,Ubuntu,Cantarell,Lato,Helvetica Neue,sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
 }
 
 

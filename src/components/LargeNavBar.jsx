@@ -10,10 +10,11 @@ const LargerNavBar = () => {
         <Logo />
 
         <div  className="flex gap-2.5 align-middle items-center justify-center">
-          {LINKS.map((v) => (
+          {LINKS.map((v,i) => (
             <a
-              key={v}
-              className="cursor-pointer text-[15.5px] transition-all duration-100 ease-in-out hover:text-[#A9ADB8] font-semibold uppercase mx-1"
+              key={v+i}
+
+              className="cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out hover:text-[#A9ADB8] font-medium uppercase mx-1"
               href={`#${v.toLowerCase()}`}
             >
               {v}

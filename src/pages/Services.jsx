@@ -21,14 +21,14 @@ const Services = () => {
           <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
         </div>
 
-        <div className="xl:px-20 lg:px-20 md:px-14 gap-5 flex justify-center align-middle items-center  flex-wrap">
+        <div className="xl:px-20 lg:px-20 md:px-10 px-2 gap-5 flex justify-center align-middle items-center  flex-wrap">
           {SERVICES.map((s, i) => (
             <div
               data-aos="zoom-in-up"
               data-aos-duration="2000"
               key={i}
               style={{ border: "1px solid #3f4551" }}
-              className="h-[310px] w-[330px] py-3 px-3 rounded-md mb-3 bg-[#101624]"
+              className="h-[300px] w-[300px] py-3 px-3 rounded-md mb-3 bg-[#101624]"
             >
               <img
                 alt="une icone"

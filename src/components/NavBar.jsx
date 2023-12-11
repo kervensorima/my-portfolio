@@ -11,7 +11,7 @@ const NavBar = () => {
             borderBottom:"2.5 solid rgb(10, 16, 30, 0.9)",
             background:"rgb(10, 16, 30, .99)",
         }}
-        className="fixed justify-center px-2  items-center align-middle py-1 z-[1111] w-full h-[72px] blur-[0.4px]"
+        className="fixed justify-center px-2  items-center align-middle z-[1111] w-full h-[72px] backdrop-blur-[10px] bg-white/30"
       >
         {/* display large screen  */}
         <LargerNavBar />

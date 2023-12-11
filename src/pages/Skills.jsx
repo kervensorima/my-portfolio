@@ -1,3 +1,16 @@
+const SKILLS = [
+  { skill: "Git/Github", percentage: 70 },
+  { skill: "Html/Css", percentage: 50 },
+  { skill: "Express Js (Prisma, mongoose, sequelize)", percentage: 50 },
+  { skill: "Figma", percentage: 50 },
+  { skill: "Microsoft office", percentage: 80 },
+  { skill: "Marketing service", percentage: 50 },
+  { skill: "Python", percentage: 70 },
+  { skill: "React js/ React Native", percentage: 80 },
+  { skill: "Oracle, My sql, PostgreSql", percentage: 70 },
+  { skill: "Motivation", percentage: 80 },
+];
+
 const Skills = () => {
   return (
     <>
@@ -13,7 +26,7 @@ const Skills = () => {
           <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
         </div>
 
-        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-20 md:px-14 px-5 w-full m-auto mt-5 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
+        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-20 px-3 md:px-14  w-full m-auto mt-5  md:m-0 sm:m-0 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
           <div
             data-aos="zoom-out-left"
             data-aos-duration="2000"
@@ -38,14 +51,14 @@ const Skills = () => {
             data-aos-duration="2000"
             className="xl:w-[50%] lg:w-[50%] md:w-full w-full px-4 mb-2"
           >
-            {Array.from({ length: 6 }, (v, k) => (
-              <div key={v + k}>
-                <div className="flex justify-between py-2">
-                  <span>Photoshop</span>
-                  <span>95%</span>
+            {SKILLS.map((v, k) => (
+              <div key={k}>
+                <div className="flex justify-between py-1 mb-2">
+                  <span>{v.skill}</span>
+                  <span>{v.percentage}%</span>
                 </div>
-                <div className="w-[100%] m-auto  h-0.5 bg-[#3f4551] mt-2 mb-2">
-                  <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] "></div>
+                <div className="w-[100%] m-auto  h-0.5 bg-[#3f4551] mt-1 mb-1">
+                  <div className={`bg-[rgb(244,181,38)] h-0.5 w-[${v.percentage}%] `}></div>
                 </div>
               </div>
             ))}
