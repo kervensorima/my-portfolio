@@ -1,0 +1,74 @@
+import banner from "../assets/about-banner.png";
+import kervenscv from "../assets/kervenscv.pdf";
+
+const About = () => {
+  console.log(banner);
+  return (
+    <>
+      <section 
+      // style={{border:"1px solid red"}} 
+      className="pt-[4.5rem] pb-2 w-full" id="about">
+        <h1 className="text-center text-[30px] uppercase text-[rgb(244,181,38)]">
+          ABOUT ME
+        </h1>
+        <div className="w-[15%] m-auto px-1 h-0.5 bg-[#3f4551] mt-3 mb-10">
+          <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
+        </div>
+
+        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-20 md:px-14 px-5 w-full m-auto mt-5 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
+          <div
+            data-aos="flip-left"
+            data-aos-duration="2000"
+            style={{
+              background: "linear-gradient(14, 20, 34)",
+              // backgroundImage: `url(${banner})`,
+              backgroundImage:
+                "url(https://bairesdev.mo.cloudinary.net/blog/2022/08/portrait-of-a-man-using-a-computer-in-a-modern-office-picture-id1344688156-1.jpg)",
+              backgroundAttachment: "fixed",
+              backgroundSize: "cover",
+              border: "1px solid #3f4551",
+            }}
+            className="h-[460px] w-full bg-no-repeat"
+          ></div>
+
+          <div data-aos-duration="2000" data-aos="flip-right" className="px-4">
+            <h1 className="text-[35px] pb-2 font-semibold">
+              Hi There! I'm Kervens ORIMA
+            </h1>
+            <div className="text-[#fec544] text-[20px] py-2">
+              Visual Designer
+            </div>
+
+            <div className=" leading-7 my-3 text-[#a9adb8]">
+              I am a Visual Designer with a strong focus on digital branding.
+              Visul design seeks to attract, inspire, create desires and otivate
+              people to respond to messages, with a view to making a favorable
+              impact.
+            </div>
+
+            <div className="leading-7 text-[#a9adb8] text-[16px]">
+              <p>Birthday : May 07, 1990</p>
+              <p>Phone : +(509) 4087 2241 / 3734 7727</p>
+              <p>Email : kervensorima0@gmail.com, orimakervens21@gmail.com</p>
+              <p>From : 2661 Hich meadow lane bear creek</p>
+              <p>Language : Kreyol, Francais, Enlgish</p>
+              <p>Freelance : Available</p>
+              <p>Enterprise : Available</p>
+            </div>
+            <div className="my-3 py-3">
+              <a
+                href={kervenscv}
+                className="bg-[#fec544] cursor-pointer text-[#0a101e] px-4 py-3 my-3 rounded-[15px]"
+                download={true}
+              >
+                Download my cv
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+};
+
+export default About;
