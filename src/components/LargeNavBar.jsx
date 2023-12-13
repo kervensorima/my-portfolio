@@ -14,7 +14,7 @@ const LargerNavBar = () => {
             <a
               key={v+i}
 
-              className="cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out hover:text-[#A9ADB8] font-medium uppercase mx-1"
+              className="cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out hover:text-[] font-medium uppercase mx-1"
               href={`#${v.toLowerCase()}`}
             >
               {v}
@@ -24,7 +24,7 @@ const LargerNavBar = () => {
 
         <div className="text-[16px] text-[#f4b526] flex justify-start gap-1 items-center">
           <FaPhone size={16} />
-          <a href="tel:+509 4087 2241">+509 4087 2241</a>
+          <a href="tel:+509 3734 7727">+509 3734 7727</a>
         </div>
 
       </nav>

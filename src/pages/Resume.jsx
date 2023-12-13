@@ -85,16 +85,10 @@ const Resume = () => {
               }}
               className="mt-3 mb-2"
             >
-              {EDUCATIONS.map((e,i) => (
-                <div
-                  style={
-                    {
-                      // borderLeft:"2px solid #3f4551"
-                    }
-                  }
-                  key={e.id+i}
-                  className="pl-10 pr-3 mb-5"
-                >
+              {EDUCATIONS.map((e, i) => (
+                <div key={e.id + i} className="pl-10 pr-3 mb-5">
+                  <span className="absolute left-[3px] mt-6 bg-[rgb(244,181,38)] h-3 w-3 px-1 py-1 rounded-[50%]"></span>
+
                   <h1 className="text-[22px] capitalize text-[rgb(244,181,38)] font-semibold py-3">
                     {e.profession}
                   </h1>
@@ -128,15 +122,9 @@ const Resume = () => {
               className="mt-3 mb-2"
             >
               {EXPRIENCES.map((e, i) => (
-                <div
-                  style={
-                    {
-                      // borderLeft:"2px solid #3f4551"
-                    }
-                  }
-                  key={e.id + i}
-                  className="pl-10 pr-3 mb-5"
-                >
+                <div key={e.id + i} className="pl-10 pr-3 mb-5">
+                  <span className="absolute left-[10px] mt-5 bg-[rgb(244,181,38)] h-3 w-3 px-1 py-1 rounded-[50%]"></span>
+
                   <h1 className="text-[22px] capitalize text-[rgb(244,181,38)] font-semibold py-3">
                     {e.post}
                   </h1>

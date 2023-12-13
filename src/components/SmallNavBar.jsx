@@ -12,7 +12,7 @@ const SmallNavBar = () => {
 
   return (
     <>
-      <nav className="xl:hidden lg:hidden block w-full  h-auto items-center">
+      <nav className="xl:hidden lg:hidden block w-full  h-auto items-center mt-1">
         <div className="flex justify-between  items-center align-middle gap-2 pt-4 px-4">
           <Logo />
 
@@ -55,7 +55,7 @@ const SmallNavBar = () => {
 
             <div className="text-[16px] text-[#f4b526] flex justify-start gap-1 items-center px-8 py-6">
               <FaPhone size={16} />
-              <a href="tel:+509 4087 2241">+509 4087 2241</a>
+              <a href="tel:+509 3734 7727">+509 3734 7727</a>
             </div>
           </div>
         )}

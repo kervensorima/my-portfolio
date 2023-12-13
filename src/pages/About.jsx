@@ -4,9 +4,11 @@ import kervenscv from "../assets/kervenscv.pdf";
 const About = () => {
   return (
     <>
-      <section 
-      // style={{border:"1px solid red"}} 
-      className="pt-[4.5rem] pb-2 w-full" id="about">
+      <section
+        // style={{border:"1px solid red"}}
+        className="pt-[4.5rem] pb-2 w-full mt-4 h-auto"
+        id="about"
+      >
         <h1 className="text-center text-[30px] uppercase text-[rgb(244,181,38)]">
           ABOUT ME
         </h1>
@@ -14,7 +16,7 @@ const About = () => {
           <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
         </div>
 
-        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-20 md:px-14 px-3 w-full m-auto md:m-0 sm:m-0 mt-5 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
+        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-15 md:px-10 px-2 w-full m-auto md:m-0 sm:m-0 mt-5 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
           <div
             data-aos="flip-left"
             data-aos-duration="2000"
@@ -27,15 +29,19 @@ const About = () => {
               backgroundSize: "cover",
               border: "1px solid #3f4551",
             }}
-            className="h-[460px] w-full bg-no-repeat"
+            className="h-[460px] xl:w-[50%] lg:w-[50%] md:w-full w-full bg-no-repeat"
           ></div>
 
-          <div data-aos-duration="2000" data-aos="flip-right" className="px-4">
-            <h1 className="text-[35px] pb-2 font-semibold">
+          <div
+            data-aos-duration="2000"
+            data-aos="flip-right"
+            className="px-3 xl:w-[50%] lg:w-[50%] md:w-full w-full"
+          >
+            <h1 className="text-[30px] pb-2 font-semibold">
               Hi There! I'm Kervens ORIMA
             </h1>
-            <div className="text-[#fec544] text-[20px] py-2">
-              Visual Designer
+            <div className="text-[#fec544] text-[18px] py-2">
+              Fullstack developper
             </div>
 
             <div className=" leading-7 my-3 text-[#a9adb8]">
@@ -45,11 +51,11 @@ const About = () => {
               impact.
             </div>
 
-            <div className="leading-7 text-[#a9adb8] text-[16px]">
-              <p>Birthday : May 07, 1990</p>
+            <div className="leading-7 text-[#a9adb8] text-[14px]">
+              <p>Birthday : May 01, 2000</p>
               <p>Phone : +(509) 4087 2241 / 3734 7727</p>
               <p>Email : kervensorima0@gmail.com, orimakervens21@gmail.com</p>
-              <p>From : 2661 Hich meadow lane bear creek</p>
+              <p>Originally From : Bainet sud-est, Haiti</p>
               <p>Language : Kreyol, Francais, Enlgish</p>
               <p>Freelance : Available</p>
               <p>Enterprise : Available</p>

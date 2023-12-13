@@ -46,7 +46,7 @@ const Contact = () => {
 
   const {
     register,
-    formState: { errors },
+    formState: { errors, isValid },
   } = useForm({
     defaultValues: {
       name: "",
@@ -59,9 +59,7 @@ const Contact = () => {
 
   const handleContact = (e) => {
     e.preventDefault();
-    console.log(e);
-
-    // return;
+    if (!isValid) return;
     setLoading(true);
     emailjs
       .sendForm(
@@ -101,25 +99,24 @@ const Contact = () => {
             style={{
               border: "1px solid #053C6E",
             }}
-            className="bg-[#05223D] px-3 py-6  rounded-tl-[10px] rounded-tr-[10px] text-center"
+            className="bg-[#05223D] px-3 py-8  rounded-tl-[10px] rounded-tr-[10px] text-center"
           >
-            <h1 className="text-[28px] xl:pl-[7.7rem] md:pl-0 md:text-center font-semibold capitalize py-1">
-              Let’s Discuss Your Project
+            <img
+              src={picture}
+              style={{
+                border: "1px solid #052E55",
+              }}
+              alt="kervens portfolio contact"
+              className="absolute  h-[260px] my-8 z-10 p-2  mx-6 w-[250px] object-cover rounded-[15%]"
+            />
+            <h1 className="text-[26px] md:pl-0 md:text-center font-semibold capitalize py-1">
+              Let’s Discuss about Your Project
             </h1>
-            <div className="py-1 text-[16px]  text-[#CFD5DA] text-right">
+            <div className="py-1 px-8 text-[14px]  text-[#CFD5DA] text-center">
               Always available for freelancing if the right project comes along,
               Feel free to contact me.
             </div>
           </header>
-
-          <img
-            src={picture}
-            style={{
-              border: "1px solid #052E55",
-            }}
-            alt="kervens portfolio contact"
-            className="absolute h-[280px] my-8 z-10 p-2 mt-[-80px] mx-8 w-[260px] object-cover rounded-[15%]"
-          />
 
           <section
             style={{
@@ -170,7 +167,9 @@ const Contact = () => {
                     <a
                       href={m.link}
                       key={m.link + i}
+                      target="_blank"
                       className=" rounded-[50%]"
+                      rel="noreferrer"
                     >
                       {m.icon}
                     </a>
@@ -301,7 +300,7 @@ const Contact = () => {
               )}
 
               <button
-                disabled={loading}
+                disabled={loading && !isValid}
                 type="submit"
                 className="block w-full disabled:bg-blue-300 text-center font-semibold uppercase hover:bg-[#000000] hover:text-white transition-all ease-in-out duration-1000 my-3 bg-[#0788FF] py-3 px-10 rounded-[20px] border-none outline-none"
               >

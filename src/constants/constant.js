@@ -5,6 +5,7 @@ const LINKS = [
     "ABOUT",
     "SERVICES",
     "SKILLS",
+    "PROJECTS",
     "RESUME",
     "CONTACT",
 ]
