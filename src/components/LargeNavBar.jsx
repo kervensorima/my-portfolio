@@ -1,6 +1,10 @@
-import { LINKS } from "../constants/constant";
 import Logo from "./Logo";
+
+
+
+import { LINKS } from "../constants/constant";
 import { FaPhone } from "react-icons/fa";
+import LanguagesCard from "./LanguagesCard";
 
 const LargerNavBar = () => {
   return (
@@ -9,10 +13,10 @@ const LargerNavBar = () => {
         {/* render the section that contains my name and a logo */}
         <Logo />
 
-        <div  className="flex gap-2.5 align-middle items-center justify-center">
-          {LINKS.map((v,i) => (
+        <div className="flex gap-2.5 align-middle items-center justify-center">
+          {LINKS.map((v, i) => (
             <a
-              key={v+i}
+              key={v + i}
 
               className="cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out hover:text-[] font-medium uppercase mx-1"
               href={`#${v.toLowerCase()}`}
@@ -23,8 +27,13 @@ const LargerNavBar = () => {
         </div>
 
         <div className="text-[16px] text-[#f4b526] flex justify-start gap-1 items-center">
-          <FaPhone size={16} />
-          <a href="tel:+509 3734 7727">+509 3734 7727</a>
+
+
+          <LanguagesCard />
+
+
+          <FaPhone size={14} className="" />
+          <a className="text-sm" href="tel:+509 3734 7727">+509 3734 7727</a>
         </div>
 
       </nav>

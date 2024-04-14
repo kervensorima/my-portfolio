@@ -39,12 +39,15 @@ const SmallNavBar = () => {
               borderBottom: "2.5 solid #A9ADB8",
               background: "rgb(10, 16, 30, .99)",
             }}
-            className="transition-all ease-in-out duration-1000  my-2 w-full"
+            className="transition-all ease-in-out duration-1000  my-2 w-full backdrop-blur-[30px]"
           >
             <div className="py-1">
-              {LINKS.map((v,i) => (
+              {LINKS.map((v, i) => (
                 <a
-                  key={v+i}
+                  onClick={() => {
+                    setToggle(false);
+                  }}
+                  key={v + i}
                   className="block px-8 py-3 text-[#A9ADB8] cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out hover:text-[#A9ADB8] font-medium uppercase mx-1"
                   href={`#${v.toLowerCase()}`}
                 >

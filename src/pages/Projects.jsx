@@ -41,7 +41,7 @@ const Projects = () => {
                 data-aos-delay="50"
                 data-aos-duration="1000"
                 key={k + v}
-                className="bg-white ml-2 flex-shrink-0 mb-2 h-[340px] xl:min-w-[350px] lg:min-w-[330px] min-w-[100%] rounded-[8px] px-1.5 py-2"
+                className="customAnimation bg-white ml-2 flex-shrink-0 mb-2 h-[340px] xl:min-w-[350px] lg:min-w-[330px] min-w-[100%] rounded-[8px] px-1.5 py-2"
               >
                 <header className="relative container-img">
                   <img

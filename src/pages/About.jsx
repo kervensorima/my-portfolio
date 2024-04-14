@@ -45,10 +45,13 @@ const About = () => {
             </div>
 
             <div className=" leading-7 my-3 text-[#a9adb8]">
-              I am a Visual Designer with a strong focus on digital branding.
-              Visul design seeks to attract, inspire, create desires and otivate
-              people to respond to messages, with a view to making a favorable
-              impact.
+              I am committed to staying constantly up to date on the latest
+              technologies, languages programming and best practices, in order
+              to improve my skills and offer high quality solutions. I firmly
+              believe that collaboration and effective communication are
+              essential to accomplish large projects. In summary, my goal as a
+              young person programmer is to be part of something beneficial to
+              society by creating innovative technological solutions.
             </div>
 
             <div className="leading-7 text-[#a9adb8] text-[14px]">
