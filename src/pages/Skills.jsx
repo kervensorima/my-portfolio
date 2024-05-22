@@ -1,26 +1,20 @@
-const SKILLS = [
-  { skill: "Git/Github", percentage: "70%" },
-  { skill: "Html/Css", percentage: "80%" },
-  { skill: "Express Js (Prisma, mongoose, sequelize)", percentage: "70%" },
-  { skill: "Figma", percentage: "50%" },
-  { skill: "Microsoft office", percentage: "80%" },
-  { skill: "Marketing service", percentage: "50%" },
-  { skill: "Python, Django", percentage: " 70%" },
-  { skill: "React js/ React Native", percentage: "75%" },
-  { skill: "Oracle, My sql, PostgreSql", percentage: "80%" },
-  { skill: "Tailwind css/ Bootstrap 5", percentage: "80%" },
-];
+import { useTranslation } from "react-i18next";
+
 
 const Skills = () => {
+  const { t } = useTranslation()
+  const SKILLS = t('skills.skillsArray', { returnObjects: true })
+  const LINKS = t('header.links', { returnObjects: true })
+
   return (
     <>
       <section
         style={{ background: "rgb(16, 22, 36)" }}
-        id="skills"
+        id={LINKS[3]}
         className="py-[4.5rem] w-[95%] m-auto"
       >
         <h1 className="text-center text-[30px] uppercase text-[rgb(244,181,38)]">
-          SKILLS
+          {t('skills.title')}
         </h1>
         <div className="w-[15%] m-auto px-1 h-0.5 bg-[#3f4551] mt-3 mb-10">
           <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto "></div>
@@ -33,17 +27,13 @@ const Skills = () => {
             className="xl:w-[50%] lg:w-[50%] md:w-full w-full px-4"
           >
             <h1 className="text-white text-[30px] font-semibold py-3">
-              All the skills that I have in that field of work are mentioned.
+              {t('skills.section1.title')}
             </h1>
 
-            <div className="text-[#acb0b8]">
-              Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
-              nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
-              erat, sed diam voluptua. At vero eos et accusam et justo duo
-              dolores. Stet clita kasd gubergren, no sea takimata sanctus est
-              Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur
-              sadipscing elitr, sed diam nonumy eirmod tempor invidunt.
+            <div className="text-[#acb0b8] text-justify text-[15px]">
+              {t('skills.section1.description')}
             </div>
+
           </div>
 
           <div
@@ -59,6 +49,7 @@ const Skills = () => {
                 </div>
                 <div className="w-[100%] m-auto  h-0.5 bg-[#3f4551] mt-1 mb-1">
                   <div
+                    style={{ width: `${v.percentage}` }}
                     className={`bg-[rgb(244,181,38)] h-0.5 w-[${v.percentage}] `}
                   ></div>
                 </div>

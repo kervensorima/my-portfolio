@@ -1,10 +1,12 @@
-import { FaLaptopCode } from "react-icons/fa";
+import { t } from "i18next";
 
 const Logo = () => {
+  const LINKS = t('header.links', { returnObjects: true })
+
   return (
     <>
-      <a href="/#home" className="cursor-pointer uppercase font-bold">
-         <FaLaptopCode size={40} className="text-[#FEC544]" />
+      <a href={`/#${LINKS[0]}`} className="cursor-pointer uppercase text-[#FEC544] text-3xl font-bold">
+        Kervens
       </a>
     </>
   );

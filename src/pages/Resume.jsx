@@ -1,63 +1,20 @@
 import { FaBriefcase, FaGraduationCap } from "react-icons/fa";
 
-const EDUCATIONS = [
-  {
-    id: 1,
-    year: "2018-2022",
-    profession: "Master of Computer Science",
-    institute: "INUKA University",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis.",
-  },
-  {
-    id: 2,
-    year: "2018-2022",
-    profession: "Master of Computer Science",
-    institute: "INUKA University",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis.",
-  },
-  {
-    id: 3,
-    year: "2018-2022",
-    profession: "Master of Computer Science",
-    institute: "INUKA University",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis.",
-  },
-  {
-    id: 3,
-    year: "2018-2022",
-    profession: "Master of Computer Science",
-    institute: "INUKA University",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis.",
-  },
-];
+import { useTranslation } from "react-i18next";
 
-const EXPRIENCES = [
-  {
-    id: 1,
-    year: "2018-2022",
-    post: "Master of Computer Science",
-    company: "INUKA University",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis.",
-  },
-  {
-    id: 1,
-    year: "2018-2022",
-    post: "Master of Computer Science",
-    company: "INUKA University",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ligula nulla, tincidunt id faucibus sed, suscipit feugiat turpis.",
-  },
-];
+
 
 const Resume = () => {
+  const { t } = useTranslation()
+
+  const EDUCATIONS = t('resume.educations', { returnObjects: true })
+  const EXPRIENCES = t('resume.experiences', { returnObjects: true })
+  const LINKS = t('header.links', { returnObjects: true })
+  
+
   return (
     <>
-      <section className="py-[4.5rem] w-full" id="resume">
+      <section className="py-[4.5rem] w-full" id={LINKS[5]}>
         <h1 className="text-center text-[30px] uppercase text-[rgb(244,181,38)]">
           Resume
         </h1>
@@ -76,7 +33,7 @@ const Resume = () => {
                 className="text-[#3f4551] mx-2 transition-all duration-100 ease-in-out hover:text-[rgb(244,181,38)] "
                 size={30}
               />
-              <span>Education</span>
+              <span>Trainings</span>
             </h1>
 
             <div
@@ -96,7 +53,7 @@ const Resume = () => {
                   <div className="py-2 text-[18px] uppercase text-white">
                     {e.institute}
                   </div>
-                  <div className="py-3 text-[#9195a1]">{e.description}</div>
+                  <div className="py-3 text-[#9195a1] text-justify">{e.description}</div>
                 </div>
               ))}
             </div>
@@ -112,7 +69,7 @@ const Resume = () => {
                 className="text-[#3f4551] mx-2 transition-all duration-100 ease-in-out hover:text-[rgb(244,181,38)] "
                 size={30}
               />
-              <span>Experience</span>
+              <span>Experiences</span>
             </h1>
 
             <div

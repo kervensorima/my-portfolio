@@ -1,0 +1,146 @@
+{
+  "header": {
+    "links": [
+      "accueil",
+      "à propos",
+      "services",
+      "compétences",
+      "projets",
+      "cv",
+      "contact"
+    ]
+  },
+  "home": {
+    "title": "HEY! JE SUIS",
+    "subtitle": "JE SUIS DÉVELOPPEUR",
+    "description": "Je suis Kervens ORIMA, un jeune programmeur haïtien. Mon objectif principal est de contribuer de manière significative à la société grâce à mes compétences en programmation. Je suis motivé par l'idée de créer des solutions technologiques qui répondent aux besoins des utilisateurs et améliorent leur quotidien. Je suis conscient de la nécessité d'un apprentissage continu.",
+    "buttonTitle": "Me contacter"
+  },
+  "about": {
+    "title": "À propos de moi",
+    "introduction": "Salut! Je suis Kervens ORIMA",
+    "position": "Développeur Fullstack",
+    "aboutMe": "Je m'engage à rester constamment à jour sur les dernières technologies, langages de programmation et meilleures pratiques, afin d'améliorer mes compétences et d'offrir des solutions de haute qualité. Je crois fermement que la collaboration et la communication efficace sont essentielles pour accomplir de grands projets. En résumé, mon objectif en tant que jeune programmeur est de faire partie de quelque chose de bénéfique pour la société en créant des solutions technologiques innovantes.",
+    "phones": "Numéro de téléphone : +(509) 4087 2241 / 3734 7727",
+    "emails": "Envoyez-moi un email : kervensorima0@gmail.com, orimakervens21@gmail.com",
+    "nationality": "Originaire d'Haïti",
+    "languages": "Langues : Anglais, Français, Créole",
+    "freelance": "Freelance : Disponible",
+    "enterprise": "Entreprise : Disponible",
+    "buttonTitle": "Télécharger mon CV"
+  },
+  "services": {
+    "title": "Services",
+    "servicesArray": [
+      {
+        "name": "Développement Web",
+        "icon": "img1",
+        "desc": "Je me spécialise dans le développement de sites web et d'applications web évolutives, créant des interfaces conviviales et des systèmes backend robustes pour donner vie à vos idées numériques et vous aider à vous démarquer en ligne."
+      },
+      {
+        "name": "Développement Mobile",
+        "icon": "img2",
+        "desc": "Je me spécialise dans le développement mobile, créant des applications évolutives avec des interfaces intuitives et des systèmes backend puissants pour donner vie à vos idées d'applications et vous aider à vous démarquer sur le marché mobile."
+      },
+      {
+        "name": "UI/UX Design",
+        "icon": "img4",
+        "desc": "Je me spécialise dans le design UI/UX, utilisant Figma pour créer des interfaces engageantes et conviviales. Avec un souci de précision et de créativité, je donne vie à des concepts de design pour améliorer votre présence numérique."
+      },
+      {
+        "name": "Interprète Anglais, Créole et Français",
+        "icon": "img5",
+        "desc": "Je propose des services d'interprétation pour l'anglais, le créole et le français, facilitant une communication fluide entre ces langues avec aisance et précision."
+      }
+    ]
+  },
+  "skills": {
+    "title": "MES COMPÉTENCES",
+    "section1": {
+      "title": "Toutes les compétences que je possède dans ce domaine sont mentionnées.",
+      "description": "Bienvenue sur mon portfolio ! Je suis passionné par la création de sites web et d'applications qui évoluent avec votre entreprise. Avec un œil attentif pour le design et un focus sur l'expérience utilisateur, je crée des solutions numériques qui captivent et convertissent. Des mises en page réactives aux intégrations transparentes, j'utilise les dernières technologies pour fournir des résultats qui dépassent les attentes. Que vous soyez une startup ou une entreprise établie, j'adapte mon approche pour répondre à vos besoins et objectifs uniques. Explorez ma vitrine de projets pour voir comment je combine créativité et expertise technique pour résoudre des défis complexes. Collaborons ensemble pour transformer votre vision en une réalité qui se démarque dans le paysage numérique d'aujourd'hui. Votre succès est ma priorité, et je suis là pour vous aider à prospérer en ligne."
+    },
+    "skillsArray": [
+      { "skill": "Git/Github", "percentage": "70%" },
+      { "skill": "Html/Css", "percentage": "90%" },
+      {
+        "skill": "Express Js (Prisma, mongoose, sequelize)",
+        "percentage": "80%"
+      },
+      { "skill": "Figma", "percentage": "50%" },
+      { "skill": "Python, Django", "percentage": " 70%" },
+      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
+      { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
+    ]
+  },
+  "projects": {},
+  "resume": {
+    "educations": [
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "profession": "Master en Informatique",
+        "institute": "Université INUKA",
+        "description": "Études en informatique à l'Université INUKA, Haïti."
+      },
+      {
+        "id": 3,
+        "year": "07-2023",
+        "profession": "Leadership et Motivation",
+        "institute": "SAFA SYSTEMS, CE N'EST PAS FINI",
+        "description": "Formation le 15 juillet 2023, Hôtel Kinam, (SAFA Systems)."
+      }
+    ],
+    "experiences": [
+      {
+        "id": 1,
+        "year": "04/2023 à 10/2023",
+        "post": "Travail en tant que Responsable Informatique pour CARAKOLI PETIT PAS",
+        "company": "CARAKOLI PETIT PAS",
+        "description": "Maintenance des ordinateurs et des appareils électroniques."
+      },
+      {
+        "id": 1,
+        "year": "07/2023 à 03/2024",
+        "post": "Travail en tant que Responsable Informatique pour SS Company",
+        "company": "SAFA SYSTEMS",
+        "description": "Maintenance des ordinateurs et des appareils électroniques et création de site web pour l'entreprise."
+      },
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "post": "Travail en tant qu'interprète Anglais Créole Haïtien",
+        "company": "Université INUKA",
+        "description": "Travail en tant qu'agent interprète pour la société Globo, créole haïtien et anglais."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Discutons de votre projet",
+    "subtitle": "Toujours disponible pour des missions freelance si le bon projet se présente, n'hésitez pas à me contacter.",
+    "form": {
+      "name": {
+        "title": "Votre nom",
+        "placeholder": "Indiquez votre nom complet"
+      },
+      "email": {
+        "title": "Votre email",
+        "placeholder": "Indiquez votre adresse email complète"
+      },
+      "subject": {
+        "title": "Votre nom",
+        "placeholder": "Indiquez votre nom complet"
+      },
+      "message": {
+        "title": "Votre message",
+        "placeholder": "Décrivez votre message!"
+      },
+      "buttonTitle": "Envoyer le message"
+    },
+    "h1": " ÉCRIVEZ UN E-MAIL",
+    "call": "Appelez-moi",
+    "medias": "Mes réseaux sociaux",
+    "success": "Votre demande a été envoyée avec succès, vérifiez votre email"
+  }
+}

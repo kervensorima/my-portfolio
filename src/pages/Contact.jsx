@@ -1,45 +1,41 @@
+
+import { useRef, useState } from "react";
+import { useForm } from "react-hook-form";
+
+
 import {
-  FaFacebook,
   FaGithub,
-  FaInstagram,
   FaLinkedinIn,
-  FaTiktok,
   FaTwitter,
 } from "react-icons/fa";
-import { useRef, useState } from "react";
 
 import emailjs from "@emailjs/browser";
 import picture from "../assets/kervensbanner.png";
-import { useForm } from "react-hook-form";
+import { useTranslation } from "react-i18next";
+
+
 
 const SOCIALMEDIAS = [
-  {
-    link: "htpps://",
-    icon: <FaFacebook className="text-[#0788FF] hover:text-[]" size={25} />,
-  },
   {
     link: "https://www.linkedin.com/in/kervens-orima-a9b463227/",
     icon: <FaLinkedinIn className="text-[#348de1] hover:text-[]" size={25} />,
   },
   {
     link: "https://github.com/keke-ocodeur",
-    icon: <FaGithub className="text-[#0A101E] hover:text-[]" size={25} />,
+    icon: <FaGithub className="text-[#090c15] hover:text-[]" size={25} />
+    ,
   },
   {
-    link: "htpps://",
-    icon: <FaInstagram className="text-[#D72F49] hover:text-[]" size={25} />,
-  },
-  {
-    link: "htpps://",
-    icon: <FaTiktok className="text-[#0A101E] hover:text-[]" size={25} />,
-  },
-  {
-    link: "htpps://",
+    link: "htpps://x.com/ocodeur",
     icon: <FaTwitter className="text-[#0788FF] hover:text-[]" size={25} />,
   },
 ];
 
+
 const Contact = () => {
+  const { t } = useTranslation()
+  const LINKS = t('header.links', { returnObjects: true })
+
   const formRef = useRef();
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
@@ -91,9 +87,10 @@ const Contact = () => {
         data-aos="zoom-in"
         data-aos-duration="2000"
         className="py-[4.5rem] w-full"
-        id="contact"
-        // style={{border:"1px solid blue"}}
+        id={LINKS[6]}
+      // style={{border:"1px solid blue"}}
       >
+
         <div className="xl:w-[85%] px-5  lg:w-[90%] md:w-[100%] m-auto w-full rounded-[10px] mb-5">
           <header
             style={{
@@ -110,11 +107,10 @@ const Contact = () => {
               className="absolute  h-[260px] my-8 z-10 p-2  mx-6 w-[250px] object-cover rounded-[15%]"
             />
             <h1 className="text-[26px] md:pl-0 md:text-center font-semibold capitalize py-1">
-              Let’s Discuss about Your Project
+              {t('contact.title')}
             </h1>
             <div className="py-1 px-8 text-[14px]  text-[#CFD5DA] text-center">
-              Always available for freelancing if the right project comes along,
-              Feel free to contact me.
+              {t('contact.subtitle')}
             </div>
           </header>
 
@@ -125,9 +121,9 @@ const Contact = () => {
             className="bg-[#052E55] flex justify-center gap-4 items-center xl:flex-nowrap lg:flex-nowrap flex-wrap rounded-bl-[10px] rounded-br-[10px]"
           >
             <div className="xl:w-[40%] lg:w-[40%] md:w-full pt-52  xl:px-8 lg:px-8 px-2 sm:w-full">
-              <div className="text-[14px] text-[#7C95AA] uppercase">
-                WRITE AN E-MAIL
-              </div>
+              <h1 className="text-[14px] text-[#7C95AA] uppercase">
+               {t("contact.h1")}
+              </h1>
               <a
                 href="mailto:orimakervens21@gmail.com"
                 className="py-1  lowercase text-[14px] block"
@@ -142,7 +138,7 @@ const Contact = () => {
               </a>
 
               <div className="text-[14px] text-[#7C95AA] uppercase mt-4 mb-2">
-                Call Me
+                {t("contact.call")}
               </div>
               <a
                 href="tel: +(509)4087 2241"
@@ -159,7 +155,7 @@ const Contact = () => {
 
               <div className="my-3">
                 <div className="text-[14px] text-[#7C95AA] uppercase mt-4 mb-2">
-                  My social medias
+                 {t("contact.medias")}
                 </div>
 
                 <div className="flex justify-start align-middle gap-3 my-4">
@@ -188,7 +184,7 @@ const Contact = () => {
               <div className="grid xl:grid-cols-2 lg:grid-cols-2 md:grid-cols-1 gap-2">
                 <div className="my-2">
                   <label htmlFor="name" className="block my-1 text-[#B7C4D0]">
-                    Your name
+                    {t('contact.form.name.title')}
                   </label>
                   <input
                     style={{
@@ -198,7 +194,7 @@ const Contact = () => {
                     name="name"
                     id="name"
                     type="text"
-                    placeholder="Name*"
+                    placeholder={`${t('contact.form.name.placeholder')}`}
                     {...register("name", {
                       maxLength: { value: 100, message: "max length erro" },
                       minLength: { value: 2, message: "min length error" },
@@ -214,7 +210,7 @@ const Contact = () => {
 
                 <div className="my-2">
                   <label htmlFor="email" className="block my-1 text-[#B7C4D0]">
-                    Your email
+                    {t('contact.form.email.title')}
                   </label>
                   <input
                     style={{
@@ -224,7 +220,7 @@ const Contact = () => {
                     name="email"
                     id="email"
                     type="email"
-                    placeholder="Email*"
+                    placeholder={`${t('contact.form.email.placeholder')}`}
                     {...register("email", {
                       maxLength: { value: 100, message: "max length error" },
                       minLength: { value: 6, message: "min length error" },
@@ -242,7 +238,8 @@ const Contact = () => {
 
               <div className="my-2">
                 <label htmlFor="subject" className="block my-1 text-[#B7C4D0]">
-                  Your subject
+                  {t('contact.form.subject.title')}
+
                 </label>
                 <input
                   style={{
@@ -252,7 +249,7 @@ const Contact = () => {
                   name="subject"
                   id="subject"
                   type="subject"
-                  placeholder="Subject*"
+                  placeholder={`${t('contact.form.subject.placeholder')}`}
                   {...register("subject", {
                     maxLength: { value: 200, message: "max length error" },
                     minLength: { value: 20, message: "min length error" },
@@ -268,7 +265,7 @@ const Contact = () => {
 
               <div className="mt-2">
                 <label htmlFor="message" className="block my-1 text-[#B7C4D0]">
-                  Your message
+                  {t('contact.form.message.title')}
                 </label>
                 <textarea
                   style={{
@@ -283,9 +280,9 @@ const Contact = () => {
                   cols={12}
                   name="message"
                   id="message"
-                  placeholder="Your message*"
-                  className="w-full mt-5 bg-[#123556] px-4 py-3 rounded-sm outline-none border-none"
-                ></textarea>
+                  placeholder={`${t('contact.form.message.placeholder')}`}
+                  className="w-full mt-5 bg-[#123556] px-4 py-3 rounded-sm outline-none border-none">
+                </textarea>
                 {errors?.message && (
                   <div className="text-[10px] font-normal text-red-400">
                     {errors?.message?.message}.
@@ -295,16 +292,18 @@ const Contact = () => {
 
               {success && (
                 <div className="bg-[rgb(16, 22, 36)] py-4 px-3 rounded-md text-start text-[10px]">
-                  Your request has been sent successfuly check your email.
+                 {t("contact.success")}.
                 </div>
               )}
 
               <button
                 disabled={loading && !isValid}
                 type="submit"
-                className="block w-full disabled:bg-blue-300 text-center font-semibold uppercase hover:bg-[#000000] hover:text-white transition-all ease-in-out duration-1000 my-3 bg-[#0788FF] py-3 px-10 rounded-[20px] border-none outline-none"
+                className="block w-full disabled:bg-blue-100 text-center font-semibold uppercase hover:bg-[#000000] hover:text-white transition-all ease-in-out duration-1000 my-3 bg-[#0788FF] py-3 px-10 rounded-[20px] border-none outline-none"
               >
-                <span>Send message</span>
+                <span>
+                  {t('contact.form.buttonTitle')}
+                </span>
                 <span className=""></span>
               </button>
             </form>

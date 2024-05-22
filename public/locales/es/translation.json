@@ -1,0 +1,146 @@
+{
+  "header": {
+    "links": [
+      "inicio",
+      "acerca de",
+      "servicios",
+      "habilidades",
+      "proyectos",
+      "currículum",
+      "contacto"
+    ]
+  },
+  "home": {
+    "title": "¡HOLA! SOY",
+    "subtitle": "SOY DESARROLLADOR",
+    "description": "Soy Kervens ORIMA, un joven programador haitiano. Mi objetivo principal es contribuir significativamente a la sociedad a través de mis habilidades de programación. Me motiva la idea de crear soluciones tecnológicas que satisfagan las necesidades de los usuarios y mejoren su vida diaria. Soy consciente de la necesidad de un aprendizaje continuo.",
+    "buttonTitle": "Ponte en contacto"
+  },
+  "about": {
+    "title": "Acerca de mí",
+    "introduction": "¡Hola! Soy Kervens ORIMA",
+    "position": "Desarrollador Fullstack",
+    "aboutMe": "Me comprometo a mantenerme constantemente actualizado sobre las últimas tecnologías, lenguajes de programación y mejores prácticas, para mejorar mis habilidades y ofrecer soluciones de alta calidad. Creo firmemente que la colaboración y la comunicación efectiva son esenciales para lograr grandes proyectos. En resumen, mi objetivo como joven programador es formar parte de algo beneficioso para la sociedad creando soluciones tecnológicas innovadoras.",
+    "phones": "Número de teléfono: +(509) 4087 2241 / 3734 7727",
+    "emails": "Envíame un correo: kervensorima0@gmail.com, orimakervens21@gmail.com",
+    "nationality": "Originario de Haití",
+    "languages": "Idiomas: Inglés, Francés, Criollo",
+    "freelance": "Freelance: Disponible",
+    "enterprise": "Empresa: Disponible",
+    "buttonTitle": "Descargar mi CV"
+  },
+  "services": {
+    "title": "Servicios",
+    "servicesArray": [
+      {
+        "name": "Desarrollo Web",
+        "icon": "img1",
+        "desc": "Me especializo en desarrollar sitios web y aplicaciones web escalables, creando interfaces fáciles de usar y sistemas backend robustos para dar vida a tus ideas digitales y ayudarte a destacar en línea."
+      },
+      {
+        "name": "Desarrollo Móvil",
+        "icon": "img2",
+        "desc": "Me especializo en desarrollo móvil, creando aplicaciones escalables con interfaces intuitivas y sistemas backend poderosos para dar vida a tus ideas de aplicaciones y ayudarte a destacar en el mercado móvil."
+      },
+      {
+        "name": "Diseño UI/UX",
+        "icon": "img4",
+        "desc": "Me especializo en diseño UI/UX, utilizando Figma para crear interfaces atractivas y fáciles de usar. Con un enfoque en la precisión y la creatividad, doy vida a conceptos de diseño para mejorar tu presencia digital."
+      },
+      {
+        "name": "Intérprete Inglés, Criollo y Francés",
+        "icon": "img5",
+        "desc": "Ofrezco servicios de interpretación para inglés, criollo y francés, facilitando una comunicación fluida entre estos idiomas con fluidez y precisión."
+      }
+    ]
+  },
+  "skills": {
+    "title": "MIS HABILIDADES",
+    "section1": {
+      "title": "Todas las habilidades que tengo en este campo de trabajo están mencionadas.",
+      "description": "¡Bienvenido a mi portafolio! Me apasiona construir sitios web y aplicaciones que crecen con tu negocio. Con un ojo atento al diseño y un enfoque en la experiencia del usuario, creo soluciones digitales que captan y convierten. Desde diseños responsivos hasta integraciones fluidas, aprovecho las últimas tecnologías para ofrecer resultados que superan las expectativas. Ya sea que seas una startup o una empresa establecida, adapto mi enfoque para satisfacer tus necesidades y objetivos únicos. Explora mi vitrina de proyectos para ver cómo combino creatividad con experiencia técnica para resolver desafíos complejos. Colaboremos y transformemos tu visión en una realidad que destaque en el panorama digital actual. Tu éxito es mi prioridad, y estoy aquí para ayudarte a prosperar en línea."
+    },
+    "skillsArray": [
+      { "skill": "Git/Github", "percentage": "70%" },
+      { "skill": "Html/Css", "percentage": "90%" },
+      {
+        "skill": "Express Js (Prisma, mongoose, sequelize)",
+        "percentage": "80%"
+      },
+      { "skill": "Figma", "percentage": "50%" },
+      { "skill": "Python, Django", "percentage": "70%" },
+      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
+      { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
+    ]
+  },
+  "projects": {},
+  "resume": {
+    "educations": [
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "profession": "Máster en Informática",
+        "institute": "Universidad INUKA",
+        "description": "Estudié informática en la Universidad INUKA, Haití."
+      },
+      {
+        "id": 3,
+        "year": "07-2023",
+        "profession": "Liderazgo y Motivación",
+        "institute": "SAFA SYSTEMS, NO HA TERMINADO",
+        "description": "Capacitación el 15 de julio de 2023, Hotel Kinam, (SAFA Systems)."
+      }
+    ],
+    "experiences": [
+      {
+        "id": 1,
+        "year": "04/2023 a 10/2023",
+        "post": "Trabajé como Gerente de TI para CARAKOLI PETIT PAS",
+        "company": "CARAKOLI PETIT PAS",
+        "description": "Mantenimiento de ordenadores y dispositivos electrónicos."
+      },
+      {
+        "id": 1,
+        "year": "07/2023 a 03/2024",
+        "post": "Trabajé como Gerente de TI para SS Company",
+        "company": "SAFA SYSTEMS",
+        "description": "Mantenimiento de ordenadores y dispositivos electrónicos y creación de sitios web para la empresa."
+      },
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "post": "Trabajé como intérprete de inglés y criollo haitiano",
+        "company": "Universidad INUKA",
+        "description": "Trabajé como agente intérprete para la empresa Globo, criollo haitiano e inglés."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Hablemos sobre tu proyecto",
+    "subtitle": "Siempre disponible para trabajos freelance si surge el proyecto adecuado. No dudes en contactarme.",
+    "form": {
+      "name": {
+        "title": "Tu nombre",
+        "placeholder": "Indica tu nombre completo"
+      },
+      "email": {
+        "title": "Tu correo",
+        "placeholder": "Indica tu dirección de correo completa"
+      },
+      "subject": {
+        "title": "Tu nombre",
+        "placeholder": "Indica tu nombre completo"
+      },
+      "message": {
+        "title": "Tu mensaje",
+        "placeholder": "Describe tu mensaje"
+      },
+      "buttonTitle": "Enviar mensaje"
+    },
+    "h1": " ESCRIBE UN CORREO",
+    "call": "Llámame",
+    "medias": "Mis redes sociales",
+    "success": "Tu solicitud ha sido enviada con éxito, revisa tu correo"
+  }
+}

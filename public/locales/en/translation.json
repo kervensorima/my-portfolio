@@ -1,0 +1,146 @@
+{
+  "header": {
+    "links": [
+      "home",
+      "about",
+      "services",
+      "skills",
+      "projects",
+      "resume",
+      "contact"
+    ]
+  },
+  "home": {
+    "title": "HEY! I’M",
+    "subtitle": "I’M A DEVELOPER",
+    "description": "I am Kervens ORIMA, a young Haitian programmer. My main goal is to contribute significantly to society through my programming skills. I am motivated by the idea of creating technological solutions that meet the needs of users and improve their daily lives. I am aware of the need for continuous learning.",
+    "buttonTitle": "Get in touch"
+  },
+  "about": {
+    "title": "About me",
+    "introduction": "Hi There! I’m Kervens ORIMA",
+    "position": "Fullstack developper",
+    "aboutMe": "I am committed to staying constantly up to date on the latest technologies, languages programming and best practices, in order to improve my skills and offer high quality solutions. I firmly believe that collaboration and effective communication are essential to accomplish large projects. In summary, my goal as a young person programmer is to be part of something beneficial to society by creating innovative technological solutions.",
+    "phones": "Phone number : +(509) 4087 2241 / 3734 7727",
+    "emails": "Email me: kervensorima0@gmail.com, orimakervens21@gmail.com",
+    "nationality": "Originally From Haiti",
+    "languages": "Language : English, Francais, Kreyol",
+    "freelance": "Freelance : Available",
+    "enterprise": "Enterprise : Available",
+    "buttonTitle": "Download my cv"
+  },
+  "services": {
+    "title": "Services",
+    "servicesArray": [
+      {
+        "name": "Web developpement",
+        "icon": "img1",
+        "desc": "I specialize in developing scalable websites and web applications, creating user-friendly interfaces and robust backend systems to bring your digital ideas to life and help you stand out online."
+      },
+      {
+        "name": "Mobile developpement",
+        "icon": "img2",
+        "desc": "I specialize in mobile development, crafting scalable applications with intuitive interfaces and powerful backend systems to bring your app ideas to life and help you stand out in the mobile market."
+      },
+      {
+        "name": "UI/UX Design",
+        "icon": "img4",
+        "desc": "I specialize in UI/UX design, using Figma to create engaging and user-friendly interfaces. With a focus on precision and creativity, I bring design concepts to life to enhance your digital presence."
+      },
+      {
+        "name": "Interpreter English, Creole and French",
+        "icon": "img5",
+        "desc": "I provide interpretation services for English, Creole, and French, facilitating seamless communication across these languages with fluency and accuracy."
+      }
+    ]
+  },
+  "skills": {
+    "title": "MY SKILLS",
+    "section1": {
+      "title": "All the skills that I have in that field of work are mentioned.",
+      "description": "Welcome to my portfolio! I'm passionate about building websites and applications that scale with your business. With a keen eye for design and a focus on user experience, I create digital solutions that captivate and convert. From responsive layouts to seamless integrations, I leverage the latest technologies to deliver results that exceed expectations. Whether you're a startup or an established enterprise, I tailor my approach to meet your unique needs and goals. Explore my showcase of projects to see how I combine creativity with technical expertise to solve complex challenges. Let's collaborate and turn your vision into a reality that stands out in today's digital landscape. Your success is my priority, and I'm here to help you thrive online."
+    },
+    "skillsArray": [
+      { "skill": "Git/Github", "percentage": "70%" },
+      { "skill": "Html/Css", "percentage": "90%" },
+      {
+        "skill": "Express Js (Prisma, mongoose, sequelize)",
+        "percentage": "80%"
+      },
+      { "skill": "Figma", "percentage": "50%" },
+      { "skill": "Python, Django", "percentage": " 70%" },
+      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
+      { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
+    ]
+  },
+  "projects": {},
+  "resume": {
+    "educations": [
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "profession": "Master of Computer Science",
+        "institute": "INUKA University",
+        "description": "Studied computer science at University INUKA, Haiti."
+      },
+      {
+        "id": 3,
+        "year": "07-2023",
+        "profession": "Leadership and Motivation",
+        "institute": "SAFA SYSTEMS, IT'S NOT OVER",
+        "description": "Training July 15 2023, Hotel Kinam, (SAFA Systems)."
+      }
+    ],
+    "experiences": [
+      {
+        "id": 1,
+        "year": "04/2023 to 10/2023",
+        "post": "Work as IT Manager for CARAKOLI PETIT PAS",
+        "company": "CARAKOLI PETIT PAS",
+        "description": "Computer and electronic device maintenance."
+      },
+      {
+        "id": 1,
+        "year": "07/2023 to 03/2024",
+        "post": "Work as IT Manager for SS Company",
+        "company": "SAFA SYSTEMS",
+        "description": "Computer and electronic device maintenance.And building website for the company."
+      },
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "post": "Work as an interpreter English Haitian Creole",
+        "company": "INUKA University",
+        "description": "Work as interpreter agent for Globo company, Haitian creole en English"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let’s Discuss About Your Project",
+    "subtitle": "Always available for freelancing if the right project comes along, Feel free to contact me.",
+    "form": {
+      "name": {
+        "title": "Your name",
+        "placeholder": "Provide your full name"
+      },
+      "email": {
+        "title": "Your email",
+        "placeholder": "Provide your full email address"
+      },
+      "subject": {
+        "title": "Your name",
+        "placeholder": "Provide your full name"
+      },
+      "message": {
+        "title": "Your message",
+        "placeholder": "Describe your message!"
+      },
+      "buttonTitle": "Send message"
+    },
+    "h1": " WRITE AN E-MAIL",
+    "call": "Call Me",
+    "medias": "My social medias",
+    "success": "Your request has been sent successfuly check your email"
+  }
+}

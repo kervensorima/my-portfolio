@@ -1,0 +1,138 @@
+{
+  "header": {
+    "links": ["akèy", "apwopò", "sèvis", "kompètans", "pwòjè", "cv", "kontak"]
+  },
+  "home": {
+    "title": "ELO! MWEN SE",
+    "subtitle": "MWEN SE DEVLOPER",
+    "description": "Mwen se Kervens ORIMA, yon jèn pwogramatè ayisyen. Objektif mwen prensipal se pou kontribye de fason siyen nan sosyete a atravè konesans mwen nan pwogramasyon. Mwen motive pa ide kreye solisyon teknolojik ki reponn a bezwen itilizatè yo ak amelyore lavi yo. Mwen konn l' enpòtans nan kontinyite aprantisaj.",
+    "buttonTitle": "Kontakte mwen"
+  },
+  "about": {
+    "title": "Sou mwen",
+    "introduction": "Bonjou! Mwen se Kervens ORIMA",
+    "position": "Devlope Fullstack",
+    "aboutMe": "Mwen angaje pou kenbe tèt mwen toujou ajou sou dènye teknoloji yo, lang pwogramasyon ak bon pratik, pou amelyore konesans mwen ak ofri solisyon ki kalite. Mwen kwè fò nan kolaborasyon ak kominikasyon efikas pou rive reyalize gwo pwojè. An resime, objektif mwen kòm yon jèn pwogramatè se pou mwen fè pati de yon bagay ki benefis pou sosyete a atravè kreyasyon solisyon teknolojik inovatif.",
+    "phones": "Nimewo telefòn : +(509) 4087 2241 / 3734 7727",
+    "emails": "Voye yon imèl bay mwen : kervensorima0@gmail.com, orimakervens21@gmail.com",
+    "nationality": "Orijinè Ayiti",
+    "languages": "Lang : Anglè, Franse, Kreyòl",
+    "freelance": "Travay endepandan : Disponib",
+    "enterprise": "Antrepriz : Disponib",
+    "buttonTitle": "Telechaje CV mwen"
+  },
+  "services": {
+    "title": "Sèvis",
+    "servicesArray": [
+      {
+        "name": "Devlopman sit wèb",
+        "icon": "img1",
+        "desc": "Mwen espesyalize nan devlopman sit wèb ak aplikasyon wèb ki evolytif, kreye entèfas itilizatè frandan ak sistèm backend solid pou bay lavi a ide nimerik ou yo ak ede ou mete tet ou an evidans sou entènèt."
+      },
+      {
+        "name": "Devlopman mobil",
+        "icon": "img2",
+        "desc": "Mwen espesyalize nan devlopman mobil, kreye aplikasyon ki evolytif ak entèfas enititif ak sistèm backend ki pwisan pou bay lavi a ide aplikasyon ou yo ak ede ou mete tet ou an evidans sou mache mobil la."
+      },
+      {
+        "name": "Dizayn UI/UX",
+        "icon": "img4",
+        "desc": "Mwen espesyalize nan dizayn UI/UX, itilize Figma pou kreye entèfas ki angaje ak frandan. Avèk atansyon a detay ak kreyativite, mwen bay lavi a konsepsyon dizayn yo pou amelyore prezan nimerik ou."
+      },
+      {
+        "name": "Entèpret Anglè, Kreyòl ak Franse",
+        "icon": "img5",
+        "desc": "Mwen ofri sèvis entèpretasyon pou angle, kreyòl ak franse, fasilite yon kominikasyon lizib ant lang sa yo avèk fasilite ak presizyon."
+      }
+    ]
+  },
+  "skills": {
+    "title": "KOMPETANS MWEN",
+    "section1": {
+      "title": "Tout kompetans mwen gen nan domèn sa yo mwen site yo.",
+      "description": "Byenveni sou portfòl mwen! Mwen pase nan kreyasyon sit wèb ak aplikasyon ki evolye avèk antrepriz ou. Avèk yon gwo atansyon bay dizayn ak konsantre sou eksperyans itilizatè, mwen kreye solisyon nimerik ki kapte atansyon ak konvèti. Soti nan plan reyaksyonèl yo rive nan entegrasyon tranzisyonèl, mwen itilize dènye teknoloji yo pou bay rezilta ki depase atant ou yo. Ke ou se yon nouvèl lansman oswa yon antrepriz etabli, mwen adapte apwoch mwen pou reponn a bezwen ak objektif ki se pa w yo. Esplòre vitrin pwòjè mwen pou wè kijan mwen kombine kreyativite ak ekspètiz teknik pou rezoud defi konplike. Kowòdonn ansanm pou transfòme vizyon ou an nan yon reyalite ki se an evidans nan peyzaj nimerik jodi a. Siksè ou se priyorite mwen, epi mwen la pou ede ou pwospere sou entènèt."
+    },
+    "skillsArray": [
+      { "skill": "Git/Github", "percentage": "70%" },
+      { "skill": "Html/Css", "percentage": "90%" },
+      {
+        "skill": "Express Js (Prisma, mongoose, sequelize)",
+        "percentage": "80%"
+      },
+      { "skill": "Figma", "percentage": "50%" },
+      { "skill": "Python, Django", "percentage": "70%" },
+      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
+      { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
+    ]
+  },
+  "projects": {},
+  "resume": {
+    "educations": [
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "profession": "Mèt nan Enfòmatik",
+        "institute": "Inivèsite INUKA",
+        "description": "Etid nan enfòmatik nan Inivèsite INUKA, Ayiti."
+      },
+      {
+        "id": 3,
+        "year": "07-2023",
+        "profession": "Lidechip ak Motivasyon",
+        "institute": "SAFA SYSTEMS, SE PA FINI",
+        "description": "Fòmasyon nan dat 15 jiyè 2023, Otel Kinam, (SAFA Systems)."
+      }
+    ],
+    "experiences": [
+      {
+        "id": 1,
+        "year": "04/2023 a 10/2023",
+        "post": "Travay kòm Reskonsab Enfòmatik pou CARAKOLI PETIT PAS",
+        "company": "CARAKOLI PETIT PAS",
+        "description": "Mantenans òdinatè ak aparey elektronik yo."
+      },
+      {
+        "id": 1,
+        "year": "07/2023 a 03/2024",
+        "post": "Travay kòm Reskonsab Enfòmatik pou SS Company",
+        "company": "SAFA SYSTEMS",
+        "description": "Mantenans òdinatè ak aparey elektronik ak kreyasyon sit wèb pou konpayi a."
+      },
+      {
+        "id": 1,
+        "year": "2018-2022",
+        "post": "Travay kòm Entèpret Angle Kreyòl Ayisyen",
+        "company": "Inivèsite INUKA",
+        "description": "Travay kòm ajan entèpret pou konpayi Globo, kreyòl ayisyen ak angle."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Diskite sou pwòjè ou",
+    "subtitle": "Toujou disponib pou misyon travay endepandan si pwojè ki bon prezante tèt li, pa ezite kontakte mwen.",
+    "form": {
+      "name": {
+        "title": "Non ou",
+        "placeholder": "Antre non ou konplè"
+      },
+      "email": {
+        "title": "Imèl ou",
+        "placeholder": "Antre adrès imèl ou konplè"
+      },
+      "subject": {
+        "title": "Sijè",
+        "placeholder": "Antre sijè a"
+      },
+      "message": {
+        "title": "Mesaj ou",
+        "placeholder": "Dekri mesaj ou!"
+      },
+      "buttonTitle": "Voye mesaj la"
+    },
+    "h1": "EKRI YON IMÈL",
+    "call": "Rele mwen",
+    "medias": "Rezo sosyal mwen yo",
+    "success": "Demand ou a te voye avèk siksè, tcheke imèl ou"
+  }
+}

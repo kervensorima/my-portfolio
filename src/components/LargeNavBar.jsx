@@ -1,12 +1,15 @@
 import Logo from "./Logo";
-
-
-
-import { LINKS } from "../constants/constant";
-import { FaPhone } from "react-icons/fa";
 import LanguagesCard from "./LanguagesCard";
 
+import { useTranslation } from 'react-i18next';
+import { FaPhone } from "react-icons/fa";
+
 const LargerNavBar = () => {
+
+  const { t } = useTranslation();
+  const LINKS = t('header.links', { returnObjects: true })
+
+
   return (
     <>
       <nav className="xl:flex h-[70px] lg:flex hidden  align-middle items-center w-full justify-between lx:px-14 lg:px-10 px-4 bg-[rgb(10, 16, 30)]">
@@ -18,7 +21,7 @@ const LargerNavBar = () => {
             <a
               key={v + i}
 
-              className="cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out hover:text-[] font-medium uppercase mx-1"
+              className="cursor-pointer text-[13.5px] transition-all duration-100 ease-in-out font-medium uppercase mx-1"
               href={`#${v.toLowerCase()}`}
             >
               {v}
@@ -33,7 +36,7 @@ const LargerNavBar = () => {
 
 
           <FaPhone size={14} className="" />
-          <a className="text-sm" href="tel:+509 3734 7727">+509 3734 7727</a>
+          <a className="text-sm" href="tel:+509 40872241">+509 3734 7727</a>
         </div>
 
       </nav>

@@ -1,10 +1,17 @@
-import { useState } from "react";
+import LanguagesCard from "./LanguagesCard";
 import Logo from "./Logo";
+
+import { useState } from "react";
 import { FaBars, FaPhone, FaTimes } from "react-icons/fa";
-import { LINKS } from "../constants/constant";
+import { useTranslation } from "react-i18next";
 
 const SmallNavBar = () => {
+
+  const { t } = useTranslation();
+
   const [toggle, setToggle] = useState(false);
+
+  const LINKS = t('header.links', { returnObjects: true })
 
   const handleToggleMenu = () => {
     setToggle(!toggle);
@@ -12,7 +19,7 @@ const SmallNavBar = () => {
 
   return (
     <>
-      <nav className="xl:hidden lg:hidden block w-full  h-auto items-center mt-1">
+      <nav className="xl:hidden lg:hidden block w-full  h-auto items-center">
         <div className="flex justify-between  items-center align-middle gap-2 pt-4 px-4">
           <Logo />
 
@@ -39,7 +46,7 @@ const SmallNavBar = () => {
               borderBottom: "2.5 solid #A9ADB8",
               background: "rgb(10, 16, 30, .99)",
             }}
-            className="transition-all ease-in-out duration-1000  my-2 w-full backdrop-blur-[30px]"
+            className="transition-all ease-in-out duration-1000  my-[1.11rem] w-full backdrop-blur-[30px]"
           >
             <div className="py-1">
               {LINKS.map((v, i) => (
@@ -54,11 +61,15 @@ const SmallNavBar = () => {
                   {v}
                 </a>
               ))}
+
             </div>
+
 
             <div className="text-[16px] text-[#f4b526] flex justify-start gap-1 items-center px-8 py-6">
               <FaPhone size={16} />
-              <a href="tel:+509 3734 7727">+509 3734 7727</a>
+              <a href="tel:+509 40872241">+509 3734 7727</a>
+              <LanguagesCard />
+
             </div>
           </div>
         )}
