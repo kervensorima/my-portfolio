@@ -26,7 +26,10 @@ export const ESSA2_FLAG = ESSA2_FLAG_IMG
 export const ESSA1_FLAG = ESSA1_FLAG_IMG
 
 
-
+export const SERVICES_NAME = import.meta.env.SERVICES_NAME;
+export const TEMPLATE_NAME = import.meta.env.TEMPLATE_NAME;
+export const CODE = import.meta.env.CODE
+    ;
 export const SERVICES_IMG = [
     img1,
     img2,
@@ -41,7 +44,7 @@ export const SERVICES_IMG = [
 const LOCALES = {
     en: { title: 'English' },
     es: { title: 'Español' },
-    kr: { title: 'Kreyol' },
+    ht: { title: 'Kreyol' },
     fr: { title: 'Francais' },
 };
 

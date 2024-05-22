@@ -1,5 +1,6 @@
-import { FaArrowRight, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import profile from "../assets/kervensbanner.png";
+
+import { FaArrowRight, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
 
 const Home = () => {
@@ -52,7 +53,7 @@ const Home = () => {
                 />
               </a>
 
-              <a target="_blank" href="">
+              <a target="_blank" href="https://x.com/ocodeur" rel="noreferrer" >
                 <FaTwitter
                   size={25}
                   className="text-[#0788ff] mr-1.5 cursor-pointer"

@@ -21,26 +21,24 @@ import {
 
 
 
-// import { ImageDrawer } from "../components/ImageDrawer";
 import { t } from "i18next"
-import { ESSA1_FLAG, ESSA2_FLAG } from "../constants/constant"
 
 const PROJECTS = [
   {
-    img: edu1, title: "Group eduqua", detail: "Une plaforme education haitien",
-    projectPictures: [edu1, edu2]
+    img: kraf3, title: "Code Craft website", detail: "Website prof d'une q'equipe de developpement de projet informatique",
+    projectPictures: [kraf1, kraf2, kraf3]
   },
   {
     img: on1, title: "Onfej", detail: "Website pour une organisation a but non lucratif",
     projectPictures: [on1, on2]
   },
   {
-    img: kon2, title: "Plateforme Kontak Ayiti", detail: "Plaforme de echange de contact pour des professionels Haitiens en Haiti et dans la disporat",
-    projectPictures: [kon1, kon2, kon3, kon4]
+    img: edu1, title: "Group eduqua", detail: "Une plaforme education haitien",
+    projectPictures: [edu1, edu2]
   },
   {
-    img: kraf3, title: "Code Craft website", detail: "Website prof d'une q'equipe de developpement de projet informatique",
-    projectPictures: [kraf1, kraf2, kraf3]
+    img: kon2, title: "Plateforme Kontak Ayiti", detail: "Plaforme de echange de contact pour des professionels Haitiens en Haiti et dans la disporat",
+    projectPictures: [kon1, kon2, kon3, kon4]
   },
   // {
   //   img: kraf3, title: "ESSA Plaforme de fomation", detail: "Plateforme de formation pour des professionels Haitiens",
@@ -51,6 +49,7 @@ const PROJECTS = [
 
 const Projects = () => {
   const LINKS = t('header.links', { returnObjects: true })
+  
 
   return (
     <>
@@ -61,7 +60,7 @@ const Projects = () => {
       >
         <div>
           <h1 className="text-center text-[30px] uppercase text-[rgb(244,181,38)]">
-            Projects
+            {t("projects.title")}
           </h1>
           <div className="w-[15%] m-auto px-1 h-0.5 bg-[#3f4551] mt-3 mb-10">
             <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
@@ -70,17 +69,18 @@ const Projects = () => {
             opts={{
               align: "start",
             }}
-            className="w-full"
+            className="w-full bg-[#0A101E]"
+
           >
-            <CarouselContent>
+            <CarouselContent >
               {PROJECTS.map((item, index) => (
-                <CarouselItem key={index} className="md:basis-1/3 lg:basis-1/3">
+                <CarouselItem key={index} className="md:basis-1/3 lg:basis-1/3 bg-[#0A101E]">
                   <div
                     data-aos="zoom-in-down"
                     data-aos-delay="50"
                     data-aos-duration="1000"
                     key={index}
-                    className="customAnimation bg-white ml-2 flex-shrink-0 mb-2 h-[350px] xl:min-w-[360px] lg:min-w-[340px] min-w-[100%] rounded-[8px] px-1 py-1"
+                    className="customAnimation border-[#101624] border-[1.5px] ml-2 flex-shrink-0 mb-2 h-[350px] xl:min-w-[360px] lg:min-w-[340px] min-w-[100%] rounded-[8px]"
                   >
                     <header className="relative container-img">
                       <img
@@ -97,7 +97,7 @@ const Projects = () => {
 
                     </header>
 
-                    <div className="text-[#0A101E] py-4 px-2">
+                    <div className="text-white py-4 px-2 bg-[#0A101E]">
                       <h1 className="text-[17px] font-semibold ">
                         {item?.title}
                       </h1>

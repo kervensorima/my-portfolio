@@ -1,6 +1,8 @@
+import emailjs from "@emailjs/browser";
 
 import { useRef, useState } from "react";
 import { useForm } from "react-hook-form";
+import { useTranslation } from "react-i18next";
 
 
 import {
@@ -8,10 +10,8 @@ import {
   FaLinkedinIn,
   FaTwitter,
 } from "react-icons/fa";
+import { CODE, SERVICES_NAME, TEMPLATE_NAME } from "../constants/constant";
 
-import emailjs from "@emailjs/browser";
-import picture from "../assets/kervensbanner.png";
-import { useTranslation } from "react-i18next";
 
 
 
@@ -54,23 +54,31 @@ const Contact = () => {
   });
 
   const handleContact = (e) => {
+
     e.preventDefault();
     if (!isValid) return;
+
     setLoading(true);
+
     emailjs
       .sendForm(
-        "service_r89rowq",
-        "template_q27z4yo",
+        // "service_r89rowq",
+        SERVICES_NAME,
+        // "template_q27z4yo",
+        TEMPLATE_NAME,
         formRef.current,
-        "DD4k8KMRS63FDCW6-"
+        // "DD4k8KMRS63FDCW6-"
+        CODE,
       )
       .then(
         (result) => {
           console.log(result.text);
+          alert("Hello world")
           setLoading(false);
           setSuccess(true);
         },
         (error) => {
+          alert(error)
           console.log(error.text);
           setLoading(false);
         }
@@ -98,14 +106,14 @@ const Contact = () => {
             }}
             className="bg-[#05223D] px-3 py-8  rounded-tl-[10px] rounded-tr-[10px] text-center"
           >
-            <img
+            {/* <img
               src={picture}
               style={{
                 border: "1px solid #052E55",
               }}
               alt="kervens portfolio contact"
               className="absolute  h-[260px] my-8 z-10 p-2  mx-6 w-[250px] object-cover rounded-[15%]"
-            />
+            /> */}
             <h1 className="text-[26px] md:pl-0 md:text-center font-semibold capitalize py-1">
               {t('contact.title')}
             </h1>
@@ -118,11 +126,12 @@ const Contact = () => {
             style={{
               border: "1px solid #053C6E",
             }}
-            className="bg-[#052E55] flex justify-center gap-4 items-center xl:flex-nowrap lg:flex-nowrap flex-wrap rounded-bl-[10px] rounded-br-[10px]"
+            className="bg-[#052E55] flex justify-center align-middle gap-4 items-center xl:flex-nowrap lg:flex-nowrap flex-wrap rounded-bl-[10px] rounded-br-[10px]"
           >
-            <div className="xl:w-[40%] lg:w-[40%] md:w-full pt-52  xl:px-8 lg:px-8 px-2 sm:w-full">
-              <h1 className="text-[14px] text-[#7C95AA] uppercase">
-               {t("contact.h1")}
+            <div className="xl:w-[40%] lg:w-[40%] md:w-full  xl:px-8 lg:px-8 px-2 sm:w-full">
+
+              <h1 className="text-[18px] text-[#7C95AA] uppercase">
+                {t("contact.h1")}
               </h1>
               <a
                 href="mailto:orimakervens21@gmail.com"
@@ -137,7 +146,7 @@ const Contact = () => {
                 orimakervens375@gmail.com
               </a>
 
-              <div className="text-[14px] text-[#7C95AA] uppercase mt-4 mb-2">
+              <div className="text-[18px] text-[#7C95AA] uppercase mt-4 mb-2">
                 {t("contact.call")}
               </div>
               <a
@@ -155,7 +164,7 @@ const Contact = () => {
 
               <div className="my-3">
                 <div className="text-[14px] text-[#7C95AA] uppercase mt-4 mb-2">
-                 {t("contact.medias")}
+                  {t("contact.medias")}
                 </div>
 
                 <div className="flex justify-start align-middle gap-3 my-4">
@@ -292,7 +301,7 @@ const Contact = () => {
 
               {success && (
                 <div className="bg-[rgb(16, 22, 36)] py-4 px-3 rounded-md text-start text-[10px]">
-                 {t("contact.success")}.
+                  {t("contact.success")}.
                 </div>
               )}
 

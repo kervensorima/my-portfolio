@@ -18,7 +18,7 @@ const resources = {
   en: {
     translation: translationEN
   },
-  kr: {
+  ht: {
     translation: translationKR
   },
   es: {

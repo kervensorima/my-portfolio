@@ -74,7 +74,9 @@
       { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
     ]
   },
-  "projects": {},
+  "projects": {
+    "title": "Projects" 
+  },
   "resume": {
     "educations": [
       {
