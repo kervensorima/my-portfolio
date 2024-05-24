@@ -66,13 +66,15 @@
       { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
     ]
   },
-  "projects": {},
+  "projects": {
+    "title": "Proje m travay yo"
+  },
   "resume": {
     "educations": [
       {
         "id": 1,
         "year": "2018-2022",
-        "profession": "Mèt nan Enfòmatik",
+        "profession": "Syans Enfòmatik",
         "institute": "Inivèsite INUKA",
         "description": "Etid nan enfòmatik nan Inivèsite INUKA, Ayiti."
       },

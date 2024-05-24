@@ -18,7 +18,7 @@ const Home = () => {
         <div className="xl:px-16 lg:px-14 md:px-10 px-2 w-full m-auto  md:m-0 sm:m-0 py-2 flex justify-center align-middle gap-2 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
           <div
             data-aos="flip-left"
-            className="py-2 xl:w-[50%] lg:w-[50%] md:w-ful w-full"
+            className="py-2 xl:w-[60%] lg:w-[60%] md:w-ful w-full"
           >
             <p className="xl:text-[50px] lg:text-[40px] text-[25px] py-2 uppercase font-bold">
               {t('home.title')} Kervens

@@ -49,7 +49,7 @@ const PROJECTS = [
 
 const Projects = () => {
   const LINKS = t('header.links', { returnObjects: true })
-  
+
 
   return (
     <>

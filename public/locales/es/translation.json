@@ -74,13 +74,15 @@
       { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
     ]
   },
-  "projects": {},
+  "projects": {
+    "title":"Proyetos"
+  },
   "resume": {
     "educations": [
       {
         "id": 1,
         "year": "2018-2022",
-        "profession": "Máster en Informática",
+        "profession": "Informática",
         "institute": "Universidad INUKA",
         "description": "Estudié informática en la Universidad INUKA, Haití."
       },
@@ -129,8 +131,8 @@
         "placeholder": "Indica tu dirección de correo completa"
       },
       "subject": {
-        "title": "Tu nombre",
-        "placeholder": "Indica tu nombre completo"
+        "title": "Tu sujeto",
+        "placeholder": "Indica tu sujeto"
       },
       "message": {
         "title": "Tu mensaje",

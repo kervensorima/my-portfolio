@@ -20,24 +20,24 @@ const Services = () => {
           <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
         </div>
 
-        <div className="xl:px-20 lg:px-16 md:px-8 px-2 gap-4 flex justify-center align-middle items-center flex-wrap">
+        <div className="xl:px-16 lg:px-12 md:px-6 px-2 gap-4 flex justify-center align-middle items-center flex-wrap">
           {SERVICES.map((item, i) => (
             <div
               data-aos="zoom-in-up"
               data-aos-duration="2000"
               key={i}
               style={{ border: "1px solid #3f4551" }}
-              className="h-[300px] w-[300px] py-3 px-3 rounded-md mb-3 bg-[#101624]"
+              className="h-[350px] w-[300px] py-3 px-3 rounded-md mb-3 bg-[#101624]"
             >
               <img
                 alt="une icone"
                 src={`${SERVICES_IMG[i]}`}
-                className="m-auto mt-8 text-center h-[60px] w-[60px] object-cover text-[#3f4551] hover:text-[rgb(244,181,38)] transition-all ease-in-out duration-100"
+                className="m-auto mt-6 text-center h-[60px] w-[60px] object-cover text-[#3f4551] hover:text-[rgb(244,181,38)] transition-all ease-in-out duration-100"
               />
-              <h1 className="text-[24px] py-3 font-semibold text-center text-white  hover:text-[rgb(244,181,38)] transition-all ease-in-out duration-100">
+              <h1 className="text-[22px] py-3 font-semibold text-center text-white  hover:text-[rgb(244,181,38)] transition-all ease-in-out duration-100">
                 {item.name}
               </h1>
-              <div className="text-center text-[#616772] ">
+              <div className=" text-[#616772] text-justify ">
                 {item.desc}
               </div>
             </div>

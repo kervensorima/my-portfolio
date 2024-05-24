@@ -82,7 +82,7 @@
       {
         "id": 1,
         "year": "2018-2022",
-        "profession": "Master of Computer Science",
+        "profession": "Computer Sciences",
         "institute": "INUKA University",
         "description": "Studied computer science at University INUKA, Haiti."
       },
@@ -131,8 +131,8 @@
         "placeholder": "Provide your full email address"
       },
       "subject": {
-        "title": "Your name",
-        "placeholder": "Provide your full name"
+        "title": "Your subject",
+        "placeholder": "Provide the subject"
       },
       "message": {
         "title": "Your message",
