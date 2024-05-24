@@ -18,7 +18,6 @@ const Main = () => {
     <>
       <div>
         <NavBar />
-
         <main
           id="main"
           role="main"

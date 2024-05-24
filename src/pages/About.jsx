@@ -32,7 +32,6 @@ const About = () => {
             }}
             className="h-[460px] xl:w-[50%] lg:w-[50%] md:w-full w-full blur-sm  bg-no-repeat rounded-md bg-cover bg-fixed border border-[#3f4551] backdrop-blur-[32px]"
           ></div>
-
           <div
             data-aos-duration="2000"
             data-aos="flip-right"
