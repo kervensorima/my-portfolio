@@ -9,6 +9,9 @@ import kon4 from "../assets/kon4.png"
 import kraf1 from "../assets/kraf1.png"
 import kraf2 from "../assets/kraf2.png"
 import kraf3 from "../assets/kraf3.png"
+import essa1 from "../assets/essa1.png"
+import essa2 from "../assets/essa2.png"
+
 
 import {
   Carousel,
@@ -40,10 +43,10 @@ const PROJECTS = [
     img: kon2, title: "Plateforme Kontak Ayiti", detail: "Plaforme de echange de contact pour des professionels Haitiens en Haiti et dans la disporat",
     projectPictures: [kon1, kon2, kon3, kon4]
   },
-  // {
-  //   img: kraf3, title: "ESSA Plaforme de fomation", detail: "Plateforme de formation pour des professionels Haitiens",
-  //   projectPictures: [ESSA1_FLAG.src, ESSA2_FLAG.src]
-  // },
+  {
+    img: essa1, title: "ESSA Plaforme de fomation", detail: "Plateforme de formation pour des professionels Haitiens",
+    projectPictures: [essa1, essa2]
+  },
 ];
 
 
@@ -56,7 +59,7 @@ const Projects = () => {
       <section
         style={{ borderBottom: "1px solid #101624" }}
         id={LINKS[4]}
-        className="bg-[#0A101E] m-0 py-6"
+        className="bg-[#0A101E] m-0 py-6 px-4"
       >
         <div>
           <h1 className="text-center text-[30px] uppercase text-[rgb(244,181,38)]">
@@ -110,8 +113,8 @@ const Projects = () => {
               ))}
             </CarouselContent>
 
-            <CarouselPrevious className={`text-orange-500`} />
-            <CarouselNext className={`text-orange-500`} />
+            <CarouselPrevious className={`bg-[#0A101E] text-white font-extrabold absolute left-6`} />
+            <CarouselNext className={`bg-[#0A101E] text-white font-extrabold absolute right-5`} />
 
           </Carousel>
 

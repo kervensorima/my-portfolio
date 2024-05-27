@@ -3,9 +3,11 @@
 
 import img1 from "../assets/icon1.png";
 import img2 from "../assets/icon2.png";
-import UNSPLASH_IMG from "../assets/unsplash.jpg";
+import UNSPLASH_IMG from "../assets/IMG_0277.jpg";
 import img4 from "../assets/icon4.png";
 import img5 from "../assets/icon5.png";
+import PROFILE_IMG from "../assets/kervensbanner.png";
+
 
 import USA_FLAG_IMG from "../assets/usaflag.jpg"
 import HT_FLAG_IMG from "../assets/haitiflag.png"
@@ -22,6 +24,7 @@ const SPAIN_FLAG = SPAIN_FLAG_IMG
 const FR_FLAG = FR_FLAG_IMG
 
 
+export const PROFILE = PROFILE_IMG
 export const ESSA2_FLAG = ESSA2_FLAG_IMG
 export const ESSA1_FLAG = ESSA1_FLAG_IMG
 

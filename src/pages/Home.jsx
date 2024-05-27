@@ -1,7 +1,7 @@
-import profile from "../assets/kervensbanner.png";
 
 import { FaArrowRight, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
+import { PROFILE } from "../constants/constant";
 
 const Home = () => {
   const { t } = useTranslation()
@@ -73,7 +73,7 @@ const Home = () => {
             className="text-center px-2 py-2 xl:w-[50%] lg:w-[50%] h-[auto] md:w-ful w-full"
           >
             <img
-              src={profile}
+              src={PROFILE}
               alt="kervens orima portfolio"
               lang="en"
               loading="eager"
