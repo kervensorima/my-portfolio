@@ -10,7 +10,8 @@ import {
   FaLinkedinIn,
   FaTwitter,
 } from "react-icons/fa";
-import { CODE, SERVICES_NAME, TEMPLATE_NAME } from "../constants/constant";
+// import { CODE, SERVICES_NAME, TEMPLATE_NAME } from "../constants/constant";
+import { toast } from "sonner";
 
 
 
@@ -50,11 +51,10 @@ const Contact = () => {
       subject: "",
       email: "",
     },
-    mode: "onChange",
+    mode: "all",
   });
 
   const handleContact = (e) => {
-
     e.preventDefault();
     if (!isValid) return;
 
@@ -62,20 +62,24 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        // "service_r89rowq",
-        SERVICES_NAME,
-        // "template_q27z4yo",
-        TEMPLATE_NAME,
+        "service_r89rowq",
+        "template_q27z4yo",
         formRef.current,
-        // "DD4k8KMRS63FDCW6-"
-        CODE,
+        "DD4k8KMRS63FDCW6-"
       )
       .then(
         (result) => {
           console.log(result.text);
-          alert("Hello world")
           setLoading(false);
           setSuccess(true);
+          toast(`${t("contact.success")}`, {
+            // description: ""
+            className:'bg-[#05223D] text-white',
+            style: {
+              background:"#05223D]",
+              color:"white"
+            }
+          })
         },
         (error) => {
           alert(error)
@@ -306,14 +310,22 @@ const Contact = () => {
               )}
 
               <button
-                disabled={loading && !isValid}
+                disabled={loading}
                 type="submit"
-                className="block w-full disabled:bg-blue-100 text-center font-semibold uppercase hover:bg-[#000000] hover:text-white transition-all ease-in-out duration-1000 my-3 bg-[#0788FF] py-3 px-10 rounded-[20px] border-none outline-none"
+                className="block w-full disabled:bg-blue-100 text-center font-semibold uppercase  hover:text-white transition-all ease-in-out duration-1000 my-3 bg-[#0788FF] py-3 px-10 rounded-[20px] border-none outline-none"
               >
-                <span>
-                  {t('contact.form.buttonTitle')}
-                </span>
-                <span className=""></span>
+                {/* hover:bg-[#000000] */}
+                {!loading ? (
+                  <>
+                    <span>
+                      {t('contact.form.buttonTitle')}
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    <span className="">...</span>
+                  </>
+                )}
               </button>
             </form>
           </section>

@@ -8,6 +8,7 @@ import Resume from "./Resume";
 import Services from "./Services";
 import Skills from "./Skills";
 import Projects from "./Projects";
+import { Toaster } from "sonner";
 
 const Main = () => {
   useEffect(() => {
@@ -40,6 +41,10 @@ const Main = () => {
 
         <Footer />
       </div>
+      
+      
+      <Toaster />
+
     </>
   );
 };

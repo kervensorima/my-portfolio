@@ -30,7 +30,7 @@ const About = () => {
             style={{
               backgroundImage: `url(${UNSPLASH})`,
             }}
-            className="h-[460px] xl:w-[50%] lg:w-[50%] md:w-full w-full blur-[4px] bg-no-repeat rounded-md bg-cover bg-fixed border border-[#3f4551] backdrop-blur-[32px]"
+            className="h-[460px] xl:w-[50%] lg:w-[50%] md:w-full w-full  bg-no-repeat rounded-md bg-cover bg-fixed border border-[#3f4551] backdrop-blur-[32px]"
           ></div>
           <div
             data-aos-duration="2000"
