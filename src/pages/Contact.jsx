@@ -82,7 +82,7 @@ const Contact = () => {
           })
         },
         (error) => {
-          alert(error)
+          // alert(error)
           console.log(error.text);
           setLoading(false);
         }
