@@ -72,7 +72,7 @@ const Contact = () => {
           console.log(result.text);
           setLoading(false);
           setSuccess(true);
-          toast(`${t("contact.success")}`, {
+          toast.success(`${t("contact.success")}`, {
             // description: ""
             className:'bg-[#05223D] text-white',
             style: {
