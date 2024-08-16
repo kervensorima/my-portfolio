@@ -69,7 +69,8 @@
       },
       { "skill": "Figma", "percentage": "50%" },
       { "skill": "Python, Django", "percentage": " 70%" },
-      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "React JS/ React Native/ Next JS", "percentage": "80%" },
+
       { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
       { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
     ]
@@ -98,14 +99,14 @@
       {
         "id": 1,
         "year": "04/2023 à 10/2023",
-        "post": "Travail en tant que Responsable Informatique pour CARAKOLI PETIT PAS",
+        "post": "Travailler comme Technicien Informatique pour CARAKOLI PETIT PAS",
         "company": "CARAKOLI PETIT PAS",
         "description": "Maintenance des ordinateurs et des appareils électroniques."
       },
       {
         "id": 1,
         "year": "07/2023 à 03/2024",
-        "post": "Travail en tant que Responsable Informatique pour SS Company",
+        "post": "Travailler en tant qu'administrateur de base de données pour SAFA Systems",
         "company": "SAFA SYSTEMS",
         "description": "Maintenance des ordinateurs et des appareils électroniques et création de site web pour l'entreprise."
       },

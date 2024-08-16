@@ -69,7 +69,8 @@
       },
       { "skill": "Figma", "percentage": "50%" },
       { "skill": "Python, Django", "percentage": "70%" },
-      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "React JS/ React Native/ Next JS", "percentage": "80%" },
+
       { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
       { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
     ]
@@ -98,14 +99,14 @@
       {
         "id": 1,
         "year": "04/2023 a 10/2023",
-        "post": "Trabajé como Gerente de TI para CARAKOLI PETIT PAS",
+        "post": "Trabajar como Técnico Informático para CARAKOLI PETIT PAS",
         "company": "CARAKOLI PETIT PAS",
         "description": "Mantenimiento de ordenadores y dispositivos electrónicos."
       },
       {
         "id": 1,
         "year": "07/2023 a 03/2024",
-        "post": "Trabajé como Gerente de TI para SS Company",
+        "post": "Travay kòm yon administratè baz done pou SAFA Systems",
         "company": "SAFA SYSTEMS",
         "description": "Mantenimiento de ordenadores y dispositivos electrónicos y creación de sitios web para la empresa."
       },

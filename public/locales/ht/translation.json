@@ -61,7 +61,7 @@
       },
       { "skill": "Figma", "percentage": "50%" },
       { "skill": "Python, Django", "percentage": "70%" },
-      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "React JS/ React Native/ Next JS", "percentage": "80%" },
       { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
       { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
     ]
@@ -90,14 +90,14 @@
       {
         "id": 1,
         "year": "04/2023 a 10/2023",
-        "post": "Travay kòm Reskonsab Enfòmatik pou CARAKOLI PETIT PAS",
+        "post": "Travay kòm Teknisyen IT pou CARAKOLI PETIT PAS",
         "company": "CARAKOLI PETIT PAS",
         "description": "Mantenans òdinatè ak aparey elektronik yo."
       },
       {
         "id": 1,
         "year": "07/2023 a 03/2024",
-        "post": "Travay kòm Reskonsab Enfòmatik pou SS Company",
+        "post": "Travay kòm yon administratè baz done pou SAFA Systems",
         "company": "SAFA SYSTEMS",
         "description": "Mantenans òdinatè ak aparey elektronik ak kreyasyon sit wèb pou konpayi a."
       },

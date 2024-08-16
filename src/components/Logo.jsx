@@ -5,8 +5,8 @@ const Logo = () => {
 
   return (
     <>
-      <a href={`/#${LINKS[0]}`} className="cursor-pointer uppercase text-[#FEC544] text-3xl font-bold">
-        Kervens
+    <a href={`/#${LINKS[0]}`} className="cursor-pointer uppercase text-[#FEC544] text-[1.2rem] font-bold">
+        Kervens.
       </a>
     </>
   );

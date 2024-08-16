@@ -69,7 +69,7 @@
       },
       { "skill": "Figma", "percentage": "50%" },
       { "skill": "Python, Django", "percentage": " 70%" },
-      { "skill": "React js/ React Native", "percentage": "75%" },
+      { "skill": "React JS/ React Native/ Next JS", "percentage": "80%" },
       { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
       { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
     ]
@@ -98,14 +98,14 @@
       {
         "id": 1,
         "year": "04/2023 to 10/2023",
-        "post": "Work as IT Manager for CARAKOLI PETIT PAS",
+        "post": "Work as IT Technician for CARAKOLI PETIT PAS",
         "company": "CARAKOLI PETIT PAS",
         "description": "Computer and electronic device maintenance."
       },
       {
         "id": 1,
         "year": "07/2023 to 03/2024",
-        "post": "Work as IT Manager for SS Company",
+        "post": "Work as a Database administrator for SAFA Systems",
         "company": "SAFA SYSTEMS",
         "description": "Computer and electronic device maintenance.And building website for the company."
       },

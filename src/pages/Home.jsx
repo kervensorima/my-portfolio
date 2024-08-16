@@ -20,7 +20,7 @@ const Home = () => {
             data-aos="flip-left"
             className="py-2 xl:w-[60%] lg:w-[60%] md:w-ful w-full"
           >
-            <p className="xl:text-[50px] lg:text-[40px] text-[25px] py-2 uppercase font-bold">
+            <p className="xl:text-[20px] lg:text-[40px] text-[25px] py-2 uppercase font-bold">
               {t('home.title')} Kervens
             </p>
             <p className="xl:text-[20px] lg:text-[18px]  text-[15px] text-[#0788ff] font-extrabold">
