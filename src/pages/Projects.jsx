@@ -9,8 +9,8 @@ import kon4 from "../assets/kon4.png"
 import kraf1 from "../assets/kraf1.png"
 import kraf2 from "../assets/kraf2.png"
 import kraf3 from "../assets/kraf3.png"
-import essa1 from "../assets/essa1.png"
-import essa2 from "../assets/essa2.png"
+// import essa1 from "../assets/essa1.png"
+// import essa2 from "../assets/essa2.png"
 
 
 import {
@@ -43,10 +43,10 @@ const PROJECTS = [
     img: kon2, title: "Plateforme Kontak Ayiti", detail: "Plaforme de echange de contact pour des professionels Haitiens en Haiti et dans la disporat",
     projectPictures: [kon1, kon2, kon3, kon4]
   },
-  {
-    img: essa1, title: "ESSA Plaforme de fomation", detail: "Plateforme de formation pour des professionels Haitiens",
-    projectPictures: [essa1, essa2]
-  },
+  // {
+  //   img: essa1, title: "ESSA Plaforme de fomation", detail: "Plateforme de formation pour des professionels Haitiens",
+  //   projectPictures: [essa1, essa2]
+  // },
 ];
 
 
