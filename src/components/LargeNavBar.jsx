@@ -36,7 +36,9 @@ const LargerNavBar = () => {
 
 
           <FaPhone size={14} className="" />
-          <a className="text-sm" href="tel:+509 40872241">+509 3734 7727</a>
+          <a className="text-sm" href="tel: +52 1 81 1705 3594">
+            +52 1 81 1705 3594
+          </a>
         </div>
 
       </nav>

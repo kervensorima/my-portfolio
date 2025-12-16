@@ -11,7 +11,7 @@ const Services = () => {
   return (
     <>
       <section className="py-20 w-full bg-[#0A101E]" id={LINKS[2]}>
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-full mx-auto px-4">
           {/* Header */}
           <h1 className="text-center text-4xl md:text-5xl font-bold uppercase text-[#F4B526] tracking-wide">
             {t('services.title')}

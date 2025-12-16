@@ -67,7 +67,9 @@ const SmallNavBar = () => {
 
             <div className="text-[16px] text-[#f4b526] flex justify-start gap-1 items-center px-8 py-6">
               <FaPhone size={16} />
-              <a href="tel:+509 40872241">+509 3734 7727</a>
+              <a href="tel: +52 1 81 1705 3594">
+                +52 1 81 1705 3594
+              </a>
               <LanguagesCard />
 
             </div>
