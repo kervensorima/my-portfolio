@@ -7,13 +7,13 @@ import { toast } from "sonner";
 
 const SOCIALMEDIAS = [
   {
-    link: "https://www.linkedin.com/in/kervensorima/",
+    link: "https://www.linkedin.com/in/kervens-orima-a9b463227/",
     icon: <FaLinkedinIn size={22} />,
     color: "hover:bg-[#0077B5]",
     name: "LinkedIn"
   },
   {
-    link: "https://github.com/keke-ocodeur",
+    link: "https://github.com/kervensorima",
     icon: <FaGithub size={22} />,
     color: "hover:bg-[#333]",
     name: "GitHub"
