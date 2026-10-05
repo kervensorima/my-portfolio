@@ -1,6 +1,14 @@
 {
   "header": {
-    "links": ["akèy", "sou mwen", "sèvis", "konpetans", "pwojè", "cv", "kontak"],
+    "links": [
+      "akèy",
+      "sou mwen",
+      "sèvis",
+      "konpetans",
+      "pwojè",
+      "cv",
+      "kontak"
+    ],
     "cta": "Anboche m"
   },
   "home": {
@@ -8,15 +16,30 @@
     "title": "Bonjou, mwen se",
     "subtitle": "Devlopè full-stack k ap bati platfòm web, aplikasyon mobil ak pwodui IA.",
     "description": "Mwen se yon devlopè ayisyen ki transfòme ide an lojisyèl solid e bèl — platfòm rezèvasyon, marketplace, asistan IA sou WhatsApp ak aplikasyon React Native.",
-    "roles": ["Laravel & Livewire", "React & Next.js", "React Native / Expo", "Entegrasyon IA"],
+    "roles": [
+      "Laravel & Livewire",
+      "React & Next.js",
+      "React Native / Expo",
+      "Entegrasyon IA",
+      "Analiz done"
+    ],
     "primaryButton": "Gade travay mwen",
     "buttonTitle": "Kontakte m",
     "badgeStackLabel": "Zouti chak jou",
     "location": "Ayiti · Meksik",
     "stats": [
-      { "value": "5+", "label": "Ane ap kode" },
-      { "value": "12+", "label": "Pwojè livre" },
-      { "value": "4", "label": "Lang mwen pale" }
+      {
+        "value": "5+",
+        "label": "Ane ap kode"
+      },
+      {
+        "value": "12+",
+        "label": "Pwojè livre"
+      },
+      {
+        "value": "4",
+        "label": "Lang mwen pale"
+      }
     ]
   },
   "about": {
@@ -26,10 +49,22 @@
     "position": "Devlopè full-stack",
     "aboutMe": "Mwen bati pwodui konplè depi nan kòmansman rive nan fen: baz done, API, tablo jesyon, entèfas pwòp ak aplikasyon mobil. Mwen renmen kòd pwòp, entèfas ki rapid ak fonksyon ki rezoud vrè pwoblèm — sitou pou kominote Ayiti ak Karayib la. Mwen aprann chak jou e mwen renmen travay ak ekip ki vle livre bon lojisyèl.",
     "highlights": [
-      { "title": "Livrezon konplè", "text": "Depi premye maket la rive nan pwodiksyon ak antretyen." },
-      { "title": "Peman & entegrasyon", "text": "Stripe, PayPal, MonCash, WhatsApp Cloud API, WebRTC ak plis ankò." },
-      { "title": "Pwodui an plizyè lang", "text": "Aplikasyon an anglè, franse, panyòl ak kreyòl ayisyen." },
-      { "title": "Mobil an premye", "text": "Web app responsive ak aplikasyon React Native ki koule byen." }
+      {
+        "title": "Livrezon konplè",
+        "text": "Depi premye maket la rive nan pwodiksyon ak antretyen."
+      },
+      {
+        "title": "Peman & entegrasyon",
+        "text": "Stripe, PayPal, MonCash, WhatsApp Cloud API, WebRTC ak plis ankò."
+      },
+      {
+        "title": "Pwodui an plizyè lang",
+        "text": "Aplikasyon an anglè, franse, panyòl ak kreyòl ayisyen."
+      },
+      {
+        "title": "Mobil an premye",
+        "text": "Web app responsive ak aplikasyon React Native ki koule byen."
+      }
     ],
     "languages": "English · Français · Español · Kreyòl",
     "freelance": "Disponib",
@@ -40,10 +75,26 @@
     "title": "Sèvis",
     "subtitle": "Tout sa w bezwen pou mennen yon pwodui soti nan ide rive nan lansman.",
     "servicesArray": [
-      { "name": "Devlopman web", "desc": "Sit ak aplikasyon web ki ka grandi, ak back-end pwòp, tablo jesyon ak entèfas rapid." },
-      { "name": "Devlopman mobil", "desc": "Aplikasyon iOS ak Android ak React Native ak Expo, konekte ak API solid." },
-      { "name": "Design UI/UX", "desc": "Entèfas atiran e aksesib, fèt sou Figma epi entegre ak presizyon." },
-      { "name": "Entèpretasyon", "desc": "Entèpretasyon pwofesyonèl ant anglè, kreyòl ayisyen ak franse." }
+      {
+        "name": "Devlopman web",
+        "desc": "Sit ak aplikasyon web ki ka grandi, ak back-end pwòp, tablo jesyon ak entèfas rapid."
+      },
+      {
+        "name": "Devlopman mobil",
+        "desc": "Aplikasyon iOS ak Android ak React Native ak Expo, konekte ak API solid."
+      },
+      {
+        "name": "Analiz done",
+        "desc": "Mwen transfòme done an enfòmasyon klè ak Excel, SQL, tablo Power BI ak Python (Pandas) pou rapò ak pran desizyon."
+      },
+      {
+        "name": "Design UI/UX",
+        "desc": "Entèfas atiran e aksesib, fèt sou Figma epi entegre ak presizyon."
+      },
+      {
+        "name": "Entèpretasyon",
+        "desc": "Entèpretasyon pwofesyonèl ant anglè, kreyòl ayisyen ak franse."
+      }
     ],
     "ctaText": "Ou gen yon pwojè nan tèt ou? Ann bati l ansanm.",
     "ctaButton": "Kòmanse yon pwojè"
@@ -56,38 +107,110 @@
     "toolboxTitle": "Teknoloji mwen itilize",
     "toolboxText": "Mwen chwazi yo pou chak pwojè selon sa ki fè l rapid, fasil pou antreteni e ki ka grandi.",
     "skillsArray": [
-      { "skill": "Laravel / PHP / Livewire", "percentage": "90%" },
-      { "skill": "React / Next.js", "percentage": "85%" },
-      { "skill": "React Native / Expo", "percentage": "80%" },
-      { "skill": "HTML / CSS / Tailwind", "percentage": "90%" },
-      { "skill": "MySQL / PostgreSQL / Oracle", "percentage": "80%" },
-      { "skill": "Node.js / Express", "percentage": "75%" },
-      { "skill": "Python / Django", "percentage": "70%" },
-      { "skill": "Figma", "percentage": "60%" }
+      {
+        "skill": "Laravel / PHP / Livewire",
+        "percentage": "90%"
+      },
+      {
+        "skill": "React / Next.js",
+        "percentage": "85%"
+      },
+      {
+        "skill": "React Native / Expo",
+        "percentage": "80%"
+      },
+      {
+        "skill": "HTML / CSS / Tailwind",
+        "percentage": "90%"
+      },
+      {
+        "skill": "MySQL / PostgreSQL / Oracle",
+        "percentage": "80%"
+      },
+      {
+        "skill": "Analiz done (Excel / SQL / Power BI / Python)",
+        "percentage": "80%"
+      },
+      {
+        "skill": "Node.js / Express",
+        "percentage": "75%"
+      },
+      {
+        "skill": "Python / Django",
+        "percentage": "70%"
+      },
+      {
+        "skill": "Figma",
+        "percentage": "60%"
+      }
     ]
   },
   "projects": {
     "eyebrow": "Travay chwazi",
     "title": "Pwojè",
     "subtitle": "Yon seleksyon platfòm, marketplace ak aplikasyon mwen konsevwa e devlope.",
-    "filters": { "all": "Tout", "web": "Web", "mobile": "Mobil", "ai": "IA" },
+    "filters": {
+      "all": "Tout",
+      "web": "Web",
+      "mobile": "Mobil",
+      "ai": "IA"
+    },
     "viewGallery": "Galri",
     "visit": "Vizite sit la",
     "earlier": "Ansyen travay",
     "items": {
-      "karayibgo": { "title": "KarayibGo", "desc": "Platfòm vwayaj ak rezèvasyon nan Karayib la: lojman, taksi, bato, eskisyon ak evènman, ak panye, kòd pwomo ak peman Stripe." },
-      "kontakayiti": { "title": "Kontak Ayiti", "desc": "Marketplace sèvis ki konekte kliyan ak pwofesyonèl ak antrepriz an Ayiti, an 4 lang ak tablo jesyon pou chak wòl." },
-      "karayibgoMobile": { "title": "KarayibGo Mobile", "desc": "Aplikasyon iOS & Android pou rezève bato, jet-ski, restoran ak aktivite, ak kat, rechèch kote ak peman nan aplikasyon an." },
-      "linguaHaiti": { "title": "Lingua Haiti", "desc": "Platfòm pou aprann lang pou kominote ayisyen nan Meksik: kou, klas videyo an dirèk, chat an tan reyèl ak swivi pwogrè." },
-      "whatsappAi": { "title": "Resepsyonis IA WhatsApp", "desc": "SaaS ki reponn kliyan sou WhatsApp 24/7, pran randevou, pran kòmand epi pase bay ekip la — ak yon LLM." },
-      "linguaMobile": { "title": "Lingua Haiti Mobile", "desc": "Aplikasyon elèv Lingua Haiti: kou, klas an dirèk ak LiveKit, notifikasyon chat ak peman Stripe." },
-      "shippex": { "title": "Shippex Marketplace", "desc": "Marketplace plizyè machann pou Ayiti ak boutik, verifikasyon KYC, pwen ranmasaj ak peman MonCash / PayPal." },
-      "callCenter": { "title": "EW Global Call Center", "desc": "Platfòm call center tout-an-yon: kat vityèl, demann entèprèt, apèl WebRTC nan navigatè, chat ekip ak marketplace." },
-      "ecommerce": { "title": "Nathoo Store", "desc": "Boutik an liy ak back-office: pwodui, rabè, blog, kòmand, fakti ak antre pwodui ak OCR." },
-      "essa": { "title": "ESSA Learning", "desc": "Platfòm fòmasyon an liy ak katalòg kou, filtè ak rekòmandasyon pèsonalize." },
-      "educa": { "title": "Groupe Educa", "desc": "Sit web pou yon gwoup edikasyon ayisyen." },
-      "codecraft": { "title": "Code Craft", "desc": "Sit web pou yon ekip devlopman lojisyèl." },
-      "onfej": { "title": "Onfej", "desc": "Sit web pou yon òganizasyon ki pa fè pwofi." }
+      "karayibgo": {
+        "title": "KarayibGo",
+        "desc": "Platfòm vwayaj ak rezèvasyon nan Karayib la: lojman, taksi, bato, eskisyon ak evènman, ak panye, kòd pwomo ak peman Stripe."
+      },
+      "kontakayiti": {
+        "title": "Kontak Ayiti",
+        "desc": "Marketplace sèvis ki konekte kliyan ak pwofesyonèl ak antrepriz an Ayiti, an 4 lang ak tablo jesyon pou chak wòl."
+      },
+      "karayibgoMobile": {
+        "title": "KarayibGo Mobile",
+        "desc": "Aplikasyon iOS & Android pou rezève bato, jet-ski, restoran ak aktivite, ak kat, rechèch kote ak peman nan aplikasyon an."
+      },
+      "linguaHaiti": {
+        "title": "Lingua Haiti",
+        "desc": "Platfòm pou aprann lang pou kominote ayisyen nan Meksik: kou, klas videyo an dirèk, chat an tan reyèl ak swivi pwogrè."
+      },
+      "whatsappAi": {
+        "title": "Resepsyonis IA WhatsApp",
+        "desc": "SaaS ki reponn kliyan sou WhatsApp 24/7, pran randevou, pran kòmand epi pase bay ekip la — ak yon LLM."
+      },
+      "linguaMobile": {
+        "title": "Lingua Haiti Mobile",
+        "desc": "Aplikasyon elèv Lingua Haiti: kou, klas an dirèk ak LiveKit, notifikasyon chat ak peman Stripe."
+      },
+      "shippex": {
+        "title": "Shippex Marketplace",
+        "desc": "Marketplace plizyè machann pou Ayiti ak boutik, verifikasyon KYC, pwen ranmasaj ak peman MonCash / PayPal."
+      },
+      "callCenter": {
+        "title": "EW Global Call Center",
+        "desc": "Platfòm call center tout-an-yon: kat vityèl, demann entèprèt, apèl WebRTC nan navigatè, chat ekip ak marketplace."
+      },
+      "ecommerce": {
+        "title": "Nathoo Store",
+        "desc": "Boutik an liy ak back-office: pwodui, rabè, blog, kòmand, fakti ak antre pwodui ak OCR."
+      },
+      "essa": {
+        "title": "ESSA Learning",
+        "desc": "Platfòm fòmasyon an liy ak katalòg kou, filtè ak rekòmandasyon pèsonalize."
+      },
+      "educa": {
+        "title": "Groupe Educa",
+        "desc": "Sit web pou yon gwoup edikasyon ayisyen."
+      },
+      "codecraft": {
+        "title": "Code Craft",
+        "desc": "Sit web pou yon ekip devlopman lojisyèl."
+      },
+      "onfej": {
+        "title": "Onfej",
+        "desc": "Sit web pou yon òganizasyon ki pa fè pwofi."
+      }
     }
   },
   "resume": {
@@ -96,13 +219,43 @@
     "experienceTitle": "Eksperyans",
     "educationTitle": "Fòmasyon",
     "educations": [
-      { "id": 1, "year": "2018 – 2022", "profession": "Syans enfòmatik", "institute": "Inivèsite INUKA", "description": "Etidye enfòmatik nan Inivèsite INUKA, Ayiti." },
-      { "id": 2, "year": "07 / 2023", "profession": "Lidèchip ak motivasyon", "institute": "SAFA Systems — Li poko fini", "description": "Fòmasyon 15 jiyè 2023 nan Otèl Kinam (SAFA Systems)." }
+      {
+        "id": 1,
+        "year": "2018 – 2022",
+        "profession": "Syans enfòmatik",
+        "institute": "Inivèsite INUKA",
+        "description": "Etidye enfòmatik nan Inivèsite INUKA, Ayiti."
+      },
+      {
+        "id": 2,
+        "year": "07 / 2023",
+        "profession": "Lidèchip ak motivasyon",
+        "institute": "SAFA Systems — Li poko fini",
+        "description": "Fòmasyon 15 jiyè 2023 nan Otèl Kinam (SAFA Systems)."
+      }
     ],
     "experiences": [
-      { "id": 1, "year": "07 / 2023 – 03 / 2024", "post": "Administratè baz done", "company": "SAFA Systems", "description": "Administrasyon baz done, antretyen aparèy ak kreyasyon sit web antrepriz la." },
-      { "id": 2, "year": "04 / 2023 – 10 / 2023", "post": "Teknisyen enfòmatik", "company": "Carakoli Petit Pas", "description": "Antretyen òdinatè ak aparèy elektwonik." },
-      { "id": 3, "year": "2018 – 2022", "post": "Entèprèt anglè – kreyòl ayisyen", "company": "Globo", "description": "Ajan entèprèt ant kreyòl ayisyen ak anglè." }
+      {
+        "id": 1,
+        "year": "07 / 2023 – 03 / 2024",
+        "post": "Administratè baz done",
+        "company": "SAFA Systems",
+        "description": "Administrasyon baz done, antretyen aparèy ak kreyasyon sit web antrepriz la."
+      },
+      {
+        "id": 2,
+        "year": "04 / 2023 – 10 / 2023",
+        "post": "Teknisyen enfòmatik",
+        "company": "Carakoli Petit Pas",
+        "description": "Antretyen òdinatè ak aparèy elektwonik."
+      },
+      {
+        "id": 3,
+        "year": "2018 – 2022",
+        "post": "Entèprèt anglè – kreyòl ayisyen",
+        "company": "Globo",
+        "description": "Ajan entèprèt ant kreyòl ayisyen ak anglè."
+      }
     ]
   },
   "contact": {
@@ -110,10 +263,22 @@
     "title": "Ann pale de pwojè w",
     "subtitle": "Toujou louvri pou travay freelance ak nouvo opòtinite. Pale m de ide w, m ap reponn ou byen vit.",
     "form": {
-      "name": { "title": "Non w", "placeholder": "Jan Batis" },
-      "email": { "title": "Imèl ou", "placeholder": "jan@egzanp.com" },
-      "subject": { "title": "Sijè", "placeholder": "Sit web, aplikasyon mobil, konsèy…" },
-      "message": { "title": "Mesaj", "placeholder": "Pale m de pwojè w, objektif ou ak delè w." },
+      "name": {
+        "title": "Non w",
+        "placeholder": "Jan Batis"
+      },
+      "email": {
+        "title": "Imèl ou",
+        "placeholder": "jan@egzanp.com"
+      },
+      "subject": {
+        "title": "Sijè",
+        "placeholder": "Sit web, aplikasyon mobil, konsèy…"
+      },
+      "message": {
+        "title": "Mesaj",
+        "placeholder": "Pale m de pwojè w, objektif ou ak delè w."
+      },
       "buttonTitle": "Voye mesaj la"
     },
     "validation": {

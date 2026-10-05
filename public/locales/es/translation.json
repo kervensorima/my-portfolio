@@ -1,6 +1,14 @@
 {
   "header": {
-    "links": ["inicio", "sobre mí", "servicios", "habilidades", "proyectos", "currículum", "contacto"],
+    "links": [
+      "inicio",
+      "sobre mí",
+      "servicios",
+      "habilidades",
+      "proyectos",
+      "currículum",
+      "contacto"
+    ],
     "cta": "Contrátame"
   },
   "home": {
@@ -8,15 +16,30 @@
     "title": "Hola, soy",
     "subtitle": "Desarrollador full-stack: plataformas web, apps móviles y productos con IA.",
     "description": "Soy un desarrollador haitiano que convierte ideas en software confiable y atractivo — plataformas de reservas, marketplaces, asistentes de IA en WhatsApp y apps con React Native.",
-    "roles": ["Laravel & Livewire", "React & Next.js", "React Native / Expo", "Integraciones de IA"],
+    "roles": [
+      "Laravel & Livewire",
+      "React & Next.js",
+      "React Native / Expo",
+      "Integraciones de IA",
+      "Análisis de datos"
+    ],
     "primaryButton": "Ver mi trabajo",
     "buttonTitle": "Contáctame",
     "badgeStackLabel": "Stack diario",
     "location": "Haití · México",
     "stats": [
-      { "value": "5+", "label": "Años programando" },
-      { "value": "12+", "label": "Proyectos entregados" },
-      { "value": "4", "label": "Idiomas" }
+      {
+        "value": "5+",
+        "label": "Años programando"
+      },
+      {
+        "value": "12+",
+        "label": "Proyectos entregados"
+      },
+      {
+        "value": "4",
+        "label": "Idiomas"
+      }
     ]
   },
   "about": {
@@ -26,10 +49,22 @@
     "position": "Desarrollador full-stack",
     "aboutMe": "Construyo productos completos de principio a fin: diseño de bases de datos, APIs, paneles de administración, interfaces cuidadas y apps móviles. Me importan el código limpio, las interfaces rápidas y las funciones que resuelven problemas reales — especialmente para las comunidades de Haití y el Caribe. Aprendo cada día y disfruto colaborar con equipos que quieren lanzar gran software.",
     "highlights": [
-      { "title": "Entrega completa", "text": "Desde el primer wireframe hasta el despliegue en producción y el mantenimiento." },
-      { "title": "Pagos e integraciones", "text": "Stripe, PayPal, MonCash, WhatsApp Cloud API, WebRTC y más." },
-      { "title": "Productos multilingües", "text": "Apps en inglés, francés, español y criollo haitiano." },
-      { "title": "Enfoque mobile-first", "text": "Web apps responsivas y apps React Native con sensación nativa." }
+      {
+        "title": "Entrega completa",
+        "text": "Desde el primer wireframe hasta el despliegue en producción y el mantenimiento."
+      },
+      {
+        "title": "Pagos e integraciones",
+        "text": "Stripe, PayPal, MonCash, WhatsApp Cloud API, WebRTC y más."
+      },
+      {
+        "title": "Productos multilingües",
+        "text": "Apps en inglés, francés, español y criollo haitiano."
+      },
+      {
+        "title": "Enfoque mobile-first",
+        "text": "Web apps responsivas y apps React Native con sensación nativa."
+      }
     ],
     "languages": "English · Français · Español · Kreyòl",
     "freelance": "Disponible",
@@ -40,10 +75,26 @@
     "title": "Servicios",
     "subtitle": "Todo lo necesario para llevar un producto de la idea al lanzamiento.",
     "servicesArray": [
-      { "name": "Desarrollo web", "desc": "Sitios y aplicaciones web escalables con back-ends limpios, paneles de administración e interfaces rápidas." },
-      { "name": "Desarrollo móvil", "desc": "Apps multiplataforma para iOS y Android con React Native y Expo, conectadas a APIs robustas." },
-      { "name": "Diseño UI/UX", "desc": "Interfaces atractivas y accesibles diseñadas en Figma e implementadas al píxel." },
-      { "name": "Interpretación", "desc": "Interpretación profesional entre inglés, criollo haitiano y francés." }
+      {
+        "name": "Desarrollo web",
+        "desc": "Sitios y aplicaciones web escalables con back-ends limpios, paneles de administración e interfaces rápidas."
+      },
+      {
+        "name": "Desarrollo móvil",
+        "desc": "Apps multiplataforma para iOS y Android con React Native y Expo, conectadas a APIs robustas."
+      },
+      {
+        "name": "Análisis de datos",
+        "desc": "Convierto datos en información clara con Excel, SQL, dashboards de Power BI y Python (Pandas) para reportes y toma de decisiones."
+      },
+      {
+        "name": "Diseño UI/UX",
+        "desc": "Interfaces atractivas y accesibles diseñadas en Figma e implementadas al píxel."
+      },
+      {
+        "name": "Interpretación",
+        "desc": "Interpretación profesional entre inglés, criollo haitiano y francés."
+      }
     ],
     "ctaText": "¿Tienes un proyecto en mente? Construyámoslo juntos.",
     "ctaButton": "Iniciar un proyecto"
@@ -56,38 +107,110 @@
     "toolboxTitle": "Tecnologías que uso",
     "toolboxText": "Elegidas en cada proyecto según lo que lo hace rápido, mantenible y escalable.",
     "skillsArray": [
-      { "skill": "Laravel / PHP / Livewire", "percentage": "90%" },
-      { "skill": "React / Next.js", "percentage": "85%" },
-      { "skill": "React Native / Expo", "percentage": "80%" },
-      { "skill": "HTML / CSS / Tailwind", "percentage": "90%" },
-      { "skill": "MySQL / PostgreSQL / Oracle", "percentage": "80%" },
-      { "skill": "Node.js / Express", "percentage": "75%" },
-      { "skill": "Python / Django", "percentage": "70%" },
-      { "skill": "Figma", "percentage": "60%" }
+      {
+        "skill": "Laravel / PHP / Livewire",
+        "percentage": "90%"
+      },
+      {
+        "skill": "React / Next.js",
+        "percentage": "85%"
+      },
+      {
+        "skill": "React Native / Expo",
+        "percentage": "80%"
+      },
+      {
+        "skill": "HTML / CSS / Tailwind",
+        "percentage": "90%"
+      },
+      {
+        "skill": "MySQL / PostgreSQL / Oracle",
+        "percentage": "80%"
+      },
+      {
+        "skill": "Análisis de datos (Excel / SQL / Power BI / Python)",
+        "percentage": "80%"
+      },
+      {
+        "skill": "Node.js / Express",
+        "percentage": "75%"
+      },
+      {
+        "skill": "Python / Django",
+        "percentage": "70%"
+      },
+      {
+        "skill": "Figma",
+        "percentage": "60%"
+      }
     ]
   },
   "projects": {
     "eyebrow": "Trabajo destacado",
     "title": "Proyectos",
     "subtitle": "Una selección de plataformas, marketplaces y apps que he diseñado y desarrollado.",
-    "filters": { "all": "Todos", "web": "Web", "mobile": "Móvil", "ai": "IA" },
+    "filters": {
+      "all": "Todos",
+      "web": "Web",
+      "mobile": "Móvil",
+      "ai": "IA"
+    },
     "viewGallery": "Galería",
     "visit": "Ver sitio",
     "earlier": "Trabajos anteriores",
     "items": {
-      "karayibgo": { "title": "KarayibGo", "desc": "Plataforma caribeña de viajes y reservas: alojamientos, taxis, barcos, excursiones y eventos, con carrito, cupones y pagos con Stripe." },
-      "kontakayiti": { "title": "Kontak Ayiti", "desc": "Marketplace de servicios que conecta clientes con profesionales y empresas en Haití, en 4 idiomas y con paneles por rol." },
-      "karayibgoMobile": { "title": "KarayibGo Mobile", "desc": "App para iOS y Android para reservar barcos, jet-skis, restaurantes y actividades, con mapas, búsqueda de lugares y pagos." },
-      "linguaHaiti": { "title": "Lingua Haiti", "desc": "Plataforma de idiomas para la comunidad haitiana en México: cursos, clases en vivo por video, chat en tiempo real y seguimiento de progreso." },
-      "whatsappAi": { "title": "Recepcionista IA de WhatsApp", "desc": "SaaS que atiende clientes en WhatsApp 24/7, agenda citas, toma pedidos y transfiere al equipo — impulsado por un LLM." },
-      "linguaMobile": { "title": "Lingua Haiti Mobile", "desc": "App para estudiantes de Lingua Haiti con cursos, clases en vivo con LiveKit, notificaciones de chat y pagos con Stripe." },
-      "shippex": { "title": "Shippex Marketplace", "desc": "Marketplace multivendedor para Haití con tiendas, verificación KYC, puntos de retiro y pagos MonCash / PayPal." },
-      "callCenter": { "title": "EW Global Call Center", "desc": "Plataforma de call center todo en uno: tarjetas virtuales, solicitud de intérpretes, llamadas WebRTC en el navegador, chat de equipo y marketplace." },
-      "ecommerce": { "title": "Nathoo Store", "desc": "Tienda en línea y back-office con productos, descuentos, blog, pedidos, facturas y carga de productos con OCR." },
-      "essa": { "title": "ESSA Learning", "desc": "Plataforma de aprendizaje en línea con catálogo de cursos, filtros y recomendaciones personalizadas." },
-      "educa": { "title": "Groupe Educa", "desc": "Sitio web para un grupo educativo haitiano." },
-      "codecraft": { "title": "Code Craft", "desc": "Sitio web para un equipo de desarrollo de software." },
-      "onfej": { "title": "Onfej", "desc": "Sitio web para una organización sin fines de lucro." }
+      "karayibgo": {
+        "title": "KarayibGo",
+        "desc": "Plataforma caribeña de viajes y reservas: alojamientos, taxis, barcos, excursiones y eventos, con carrito, cupones y pagos con Stripe."
+      },
+      "kontakayiti": {
+        "title": "Kontak Ayiti",
+        "desc": "Marketplace de servicios que conecta clientes con profesionales y empresas en Haití, en 4 idiomas y con paneles por rol."
+      },
+      "karayibgoMobile": {
+        "title": "KarayibGo Mobile",
+        "desc": "App para iOS y Android para reservar barcos, jet-skis, restaurantes y actividades, con mapas, búsqueda de lugares y pagos."
+      },
+      "linguaHaiti": {
+        "title": "Lingua Haiti",
+        "desc": "Plataforma de idiomas para la comunidad haitiana en México: cursos, clases en vivo por video, chat en tiempo real y seguimiento de progreso."
+      },
+      "whatsappAi": {
+        "title": "Recepcionista IA de WhatsApp",
+        "desc": "SaaS que atiende clientes en WhatsApp 24/7, agenda citas, toma pedidos y transfiere al equipo — impulsado por un LLM."
+      },
+      "linguaMobile": {
+        "title": "Lingua Haiti Mobile",
+        "desc": "App para estudiantes de Lingua Haiti con cursos, clases en vivo con LiveKit, notificaciones de chat y pagos con Stripe."
+      },
+      "shippex": {
+        "title": "Shippex Marketplace",
+        "desc": "Marketplace multivendedor para Haití con tiendas, verificación KYC, puntos de retiro y pagos MonCash / PayPal."
+      },
+      "callCenter": {
+        "title": "EW Global Call Center",
+        "desc": "Plataforma de call center todo en uno: tarjetas virtuales, solicitud de intérpretes, llamadas WebRTC en el navegador, chat de equipo y marketplace."
+      },
+      "ecommerce": {
+        "title": "Nathoo Store",
+        "desc": "Tienda en línea y back-office con productos, descuentos, blog, pedidos, facturas y carga de productos con OCR."
+      },
+      "essa": {
+        "title": "ESSA Learning",
+        "desc": "Plataforma de aprendizaje en línea con catálogo de cursos, filtros y recomendaciones personalizadas."
+      },
+      "educa": {
+        "title": "Groupe Educa",
+        "desc": "Sitio web para un grupo educativo haitiano."
+      },
+      "codecraft": {
+        "title": "Code Craft",
+        "desc": "Sitio web para un equipo de desarrollo de software."
+      },
+      "onfej": {
+        "title": "Onfej",
+        "desc": "Sitio web para una organización sin fines de lucro."
+      }
     }
   },
   "resume": {
@@ -96,13 +219,43 @@
     "experienceTitle": "Experiencia",
     "educationTitle": "Formación",
     "educations": [
-      { "id": 1, "year": "2018 – 2022", "profession": "Ciencias de la computación", "institute": "Universidad INUKA", "description": "Estudios de informática en la Universidad INUKA, Haití." },
-      { "id": 2, "year": "07 / 2023", "profession": "Liderazgo y motivación", "institute": "SAFA Systems — No ha terminado", "description": "Capacitación el 15 de julio de 2023 en el Hotel Kinam (SAFA Systems)." }
+      {
+        "id": 1,
+        "year": "2018 – 2022",
+        "profession": "Ciencias de la computación",
+        "institute": "Universidad INUKA",
+        "description": "Estudios de informática en la Universidad INUKA, Haití."
+      },
+      {
+        "id": 2,
+        "year": "07 / 2023",
+        "profession": "Liderazgo y motivación",
+        "institute": "SAFA Systems — No ha terminado",
+        "description": "Capacitación el 15 de julio de 2023 en el Hotel Kinam (SAFA Systems)."
+      }
     ],
     "experiences": [
-      { "id": 1, "year": "07 / 2023 – 03 / 2024", "post": "Administrador de bases de datos", "company": "SAFA Systems", "description": "Administración de bases de datos, mantenimiento de equipos y desarrollo del sitio web de la empresa." },
-      { "id": 2, "year": "04 / 2023 – 10 / 2023", "post": "Técnico de TI", "company": "Carakoli Petit Pas", "description": "Mantenimiento de computadoras y dispositivos electrónicos." },
-      { "id": 3, "year": "2018 – 2022", "post": "Intérprete inglés – criollo haitiano", "company": "Globo", "description": "Agente intérprete entre criollo haitiano e inglés." }
+      {
+        "id": 1,
+        "year": "07 / 2023 – 03 / 2024",
+        "post": "Administrador de bases de datos",
+        "company": "SAFA Systems",
+        "description": "Administración de bases de datos, mantenimiento de equipos y desarrollo del sitio web de la empresa."
+      },
+      {
+        "id": 2,
+        "year": "04 / 2023 – 10 / 2023",
+        "post": "Técnico de TI",
+        "company": "Carakoli Petit Pas",
+        "description": "Mantenimiento de computadoras y dispositivos electrónicos."
+      },
+      {
+        "id": 3,
+        "year": "2018 – 2022",
+        "post": "Intérprete inglés – criollo haitiano",
+        "company": "Globo",
+        "description": "Agente intérprete entre criollo haitiano e inglés."
+      }
     ]
   },
   "contact": {
@@ -110,10 +263,22 @@
     "title": "Hablemos de tu proyecto",
     "subtitle": "Siempre abierto a trabajos freelance y nuevas oportunidades. Cuéntame tu idea y te responderé pronto.",
     "form": {
-      "name": { "title": "Tu nombre", "placeholder": "Juan Pérez" },
-      "email": { "title": "Tu correo", "placeholder": "juan@ejemplo.com" },
-      "subject": { "title": "Asunto", "placeholder": "Sitio web, app móvil, consultoría…" },
-      "message": { "title": "Mensaje", "placeholder": "Cuéntame sobre tu proyecto, objetivos y plazos." },
+      "name": {
+        "title": "Tu nombre",
+        "placeholder": "Juan Pérez"
+      },
+      "email": {
+        "title": "Tu correo",
+        "placeholder": "juan@ejemplo.com"
+      },
+      "subject": {
+        "title": "Asunto",
+        "placeholder": "Sitio web, app móvil, consultoría…"
+      },
+      "message": {
+        "title": "Mensaje",
+        "placeholder": "Cuéntame sobre tu proyecto, objetivos y plazos."
+      },
       "buttonTitle": "Enviar mensaje"
     },
     "validation": {

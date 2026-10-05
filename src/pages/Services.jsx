@@ -1,8 +1,15 @@
 import { useTranslation } from "react-i18next";
-import { FaArrowRight, FaCode, FaLanguage, FaMobileScreen, FaPenNib } from "react-icons/fa6";
+import {
+  FaArrowRight,
+  FaChartLine,
+  FaCode,
+  FaLanguage,
+  FaMobileScreen,
+  FaPenNib,
+} from "react-icons/fa6";
 import SectionHeading from "../components/SectionHeading";
 
-const ICONS = [FaCode, FaMobileScreen, FaPenNib, FaLanguage];
+const ICONS = [FaCode, FaMobileScreen, FaChartLine, FaPenNib, FaLanguage];
 
 const Services = () => {
   const { t } = useTranslation();
@@ -17,7 +24,7 @@ const Services = () => {
           subtitle={t("services.subtitle")}
         />
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:[&>*]:col-span-2 lg:[&>*:nth-child(4)]:col-start-2">
           {services.map((item, i) => {
             const Icon = ICONS[i] ?? FaCode;
             return (
