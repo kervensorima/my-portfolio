@@ -1,140 +1,136 @@
 {
   "header": {
-    "links": ["akèy", "apwopò", "sèvis", "kompètans", "pwòjè", "cv", "kontak"]
+    "links": ["akèy", "sou mwen", "sèvis", "konpetans", "pwojè", "cv", "kontak"],
+    "cta": "Anboche m"
   },
   "home": {
-    "title": "ELO! MWEN SE",
-    "subtitle": "MWEN SE DEVLOPER",
-    "description": "Mwen se Kervens ORIMA, yon jèn pwogramatè ayisyen. Objektif mwen prensipal se pou kontribye de fason siyifikatif nan sosyete a atravè konesans mwen nan pwogramasyon. Mwen motive pa ide kreye solisyon teknolojik ki reponn a bezwen itilizatè yo ak amelyore lavi yo. Mwen konn l' enpòtans nan kontinyite aprantisaj.",
-    "buttonTitle": "Kontakte mwen"
+    "available": "Disponib pou nouvo pwojè",
+    "title": "Bonjou, mwen se",
+    "subtitle": "Devlopè full-stack k ap bati platfòm web, aplikasyon mobil ak pwodui IA.",
+    "description": "Mwen se yon devlopè ayisyen ki transfòme ide an lojisyèl solid e bèl — platfòm rezèvasyon, marketplace, asistan IA sou WhatsApp ak aplikasyon React Native.",
+    "roles": ["Laravel & Livewire", "React & Next.js", "React Native / Expo", "Entegrasyon IA"],
+    "primaryButton": "Gade travay mwen",
+    "buttonTitle": "Kontakte m",
+    "badgeStackLabel": "Zouti chak jou",
+    "location": "Ayiti · Meksik",
+    "stats": [
+      { "value": "5+", "label": "Ane ap kode" },
+      { "value": "12+", "label": "Pwojè livre" },
+      { "value": "4", "label": "Lang mwen pale" }
+    ]
   },
   "about": {
+    "eyebrow": "Kiyès mwen ye",
     "title": "Sou mwen",
-    "introduction": "Bonjou! Mwen se Kervens ORIMA",
-    "position": "Devlope Fullstack",
-    "aboutMe": "Mwen angaje pou kenbe tèt mwen toujou ajou sou dènye teknoloji yo, lang pwogramasyon ak bon pratik, pou amelyore konesans mwen ak ofri solisyon ki kalite. Mwen kwè fò nan kolaborasyon ak kominikasyon efikas pou rive reyalize gwo pwojè. An resime, objektif mwen kòm yon jèn pwogramatè se pou mwen fè pati de yon bagay ki benefis pou sosyete a atravè kreyasyon solisyon teknolojik inovatif.",
-    "phones": "Nimewo telefòn : +52 1 81 1705 3594  / +(509) 4087 2241 ",
-    "emails": "Voye yon imèl bay mwen : kervensorima0@gmail.com, orimakervens21@gmail.com",
-    "nationality": "Orijinè Ayiti",
-    "languages": "Lang : Anglè, Franse, Kreyòl",
-    "freelance": "Travay endepandan : Disponib",
-    "enterprise": "Antrepriz : Disponib",
+    "introduction": "Bonjou! Mwen se Kervens Orima",
+    "position": "Devlopè full-stack",
+    "aboutMe": "Mwen bati pwodui konplè depi nan kòmansman rive nan fen: baz done, API, tablo jesyon, entèfas pwòp ak aplikasyon mobil. Mwen renmen kòd pwòp, entèfas ki rapid ak fonksyon ki rezoud vrè pwoblèm — sitou pou kominote Ayiti ak Karayib la. Mwen aprann chak jou e mwen renmen travay ak ekip ki vle livre bon lojisyèl.",
+    "highlights": [
+      { "title": "Livrezon konplè", "text": "Depi premye maket la rive nan pwodiksyon ak antretyen." },
+      { "title": "Peman & entegrasyon", "text": "Stripe, PayPal, MonCash, WhatsApp Cloud API, WebRTC ak plis ankò." },
+      { "title": "Pwodui an plizyè lang", "text": "Aplikasyon an anglè, franse, panyòl ak kreyòl ayisyen." },
+      { "title": "Mobil an premye", "text": "Web app responsive ak aplikasyon React Native ki koule byen." }
+    ],
+    "languages": "English · Français · Español · Kreyòl",
+    "freelance": "Disponib",
     "buttonTitle": "Telechaje CV mwen"
   },
   "services": {
+    "eyebrow": "Sa mwen fè",
     "title": "Sèvis",
+    "subtitle": "Tout sa w bezwen pou mennen yon pwodui soti nan ide rive nan lansman.",
     "servicesArray": [
-      {
-        "name": "Devlopman sit wèb",
-        "icon": "img1",
-        "desc": "Mwen espesyalize nan devlopman sit wèb ak aplikasyon wèb ki evolytif, kreye entèfas itilizatè frandan ak sistèm backend solid pou bay lavi a ide nimerik ou yo ak ede ou mete tet ou an evidans sou entènèt."
-      },
-      {
-        "name": "Devlopman mobil",
-        "icon": "img2",
-        "desc": "Mwen espesyalize nan devlopman mobil, kreye aplikasyon ki evolytif ak entèfas enititif ak sistèm backend ki pwisan pou bay lavi a ide aplikasyon ou yo ak ede ou mete tet ou an evidans sou mache mobil la."
-      },
-      {
-        "name": "Dizayn UI/UX",
-        "icon": "img4",
-        "desc": "Mwen espesyalize nan dizayn UI/UX, itilize Figma pou kreye entèfas ki angaje ak frandan. Avèk atansyon a detay ak kreyativite, mwen bay lavi a konsepsyon dizayn yo pou amelyore prezan nimerik ou."
-      },
-      {
-        "name": "Entèpret Anglè, Kreyòl ak Franse",
-        "icon": "img5",
-        "desc": "Mwen ofri sèvis entèpretasyon pou angle, kreyòl ak franse, fasilite yon kominikasyon lizib ant lang sa yo avèk fasilite ak presizyon."
-      }
-    ]
+      { "name": "Devlopman web", "desc": "Sit ak aplikasyon web ki ka grandi, ak back-end pwòp, tablo jesyon ak entèfas rapid." },
+      { "name": "Devlopman mobil", "desc": "Aplikasyon iOS ak Android ak React Native ak Expo, konekte ak API solid." },
+      { "name": "Design UI/UX", "desc": "Entèfas atiran e aksesib, fèt sou Figma epi entegre ak presizyon." },
+      { "name": "Entèpretasyon", "desc": "Entèpretasyon pwofesyonèl ant anglè, kreyòl ayisyen ak franse." }
+    ],
+    "ctaText": "Ou gen yon pwojè nan tèt ou? Ann bati l ansanm.",
+    "ctaButton": "Kòmanse yon pwojè"
   },
   "skills": {
-    "title": "KOMPETANS MWEN",
-    "section1": {
-      "title": "Tout kompetans mwen gen nan domèn sa yo mwen site yo.",
-      "description": "Byenveni sou portfòl mwen! Mwen pase nan kreyasyon sit wèb ak aplikasyon ki evolye avèk antrepriz ou. Avèk yon gwo atansyon bay dizayn ak konsantre sou eksperyans itilizatè, mwen kreye solisyon nimerik ki kapte atansyon ak konvèti. Soti nan plan reyaksyonèl yo rive nan entegrasyon tranzisyonèl, mwen itilize dènye teknoloji yo pou bay rezilta ki depase atant ou yo. Ke ou se yon nouvèl lansman oswa yon antrepriz etabli, mwen adapte apwoch mwen pou reponn a bezwen ak objektif ki se pa w yo. Esplòre vitrin pwòjè mwen pou wè kijan mwen kombine kreyativite ak ekspètiz teknik pou rezoud defi konplike. Kowòdonn ansanm pou transfòme vizyon ou an nan yon reyalite ki se an evidans nan peyzaj nimerik jodi a. Siksè ou se priyorite mwen, epi mwen la pou ede ou pwospere sou entènèt."
-    },
+    "eyebrow": "Zouti mwen",
+    "title": "Konpetans & teknoloji",
+    "subtitle": "Lang, framework ak zouti mwen itilize pou livre lojisyèl an pwodiksyon.",
+    "levelsTitle": "Nivo",
+    "toolboxTitle": "Teknoloji mwen itilize",
+    "toolboxText": "Mwen chwazi yo pou chak pwojè selon sa ki fè l rapid, fasil pou antreteni e ki ka grandi.",
     "skillsArray": [
-      { "skill": "Git/Github", "percentage": "70%" },
-      { "skill": "Html/Css", "percentage": "90%" },
-      {
-        "skill": "Express Js (Prisma, mongoose, sequelize)",
-        "percentage": "80%"
-      },
-      { "skill": "Figma", "percentage": "50%" },
-      { "skill": "Python, Django", "percentage": "70%" },
-      { "skill": "React JS/ React Native/ Next JS", "percentage": "80%" },
-      { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
-      { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
+      { "skill": "Laravel / PHP / Livewire", "percentage": "90%" },
+      { "skill": "React / Next.js", "percentage": "85%" },
+      { "skill": "React Native / Expo", "percentage": "80%" },
+      { "skill": "HTML / CSS / Tailwind", "percentage": "90%" },
+      { "skill": "MySQL / PostgreSQL / Oracle", "percentage": "80%" },
+      { "skill": "Node.js / Express", "percentage": "75%" },
+      { "skill": "Python / Django", "percentage": "70%" },
+      { "skill": "Figma", "percentage": "60%" }
     ]
   },
   "projects": {
-    "title": "Proje m travay yo"
+    "eyebrow": "Travay chwazi",
+    "title": "Pwojè",
+    "subtitle": "Yon seleksyon platfòm, marketplace ak aplikasyon mwen konsevwa e devlope.",
+    "filters": { "all": "Tout", "web": "Web", "mobile": "Mobil", "ai": "IA" },
+    "viewGallery": "Galri",
+    "visit": "Vizite sit la",
+    "earlier": "Ansyen travay",
+    "items": {
+      "karayibgo": { "title": "KarayibGo", "desc": "Platfòm vwayaj ak rezèvasyon nan Karayib la: lojman, taksi, bato, eskisyon ak evènman, ak panye, kòd pwomo ak peman Stripe." },
+      "kontakayiti": { "title": "Kontak Ayiti", "desc": "Marketplace sèvis ki konekte kliyan ak pwofesyonèl ak antrepriz an Ayiti, an 4 lang ak tablo jesyon pou chak wòl." },
+      "karayibgoMobile": { "title": "KarayibGo Mobile", "desc": "Aplikasyon iOS & Android pou rezève bato, jet-ski, restoran ak aktivite, ak kat, rechèch kote ak peman nan aplikasyon an." },
+      "linguaHaiti": { "title": "Lingua Haiti", "desc": "Platfòm pou aprann lang pou kominote ayisyen nan Meksik: kou, klas videyo an dirèk, chat an tan reyèl ak swivi pwogrè." },
+      "whatsappAi": { "title": "Resepsyonis IA WhatsApp", "desc": "SaaS ki reponn kliyan sou WhatsApp 24/7, pran randevou, pran kòmand epi pase bay ekip la — ak yon LLM." },
+      "linguaMobile": { "title": "Lingua Haiti Mobile", "desc": "Aplikasyon elèv Lingua Haiti: kou, klas an dirèk ak LiveKit, notifikasyon chat ak peman Stripe." },
+      "shippex": { "title": "Shippex Marketplace", "desc": "Marketplace plizyè machann pou Ayiti ak boutik, verifikasyon KYC, pwen ranmasaj ak peman MonCash / PayPal." },
+      "callCenter": { "title": "EW Global Call Center", "desc": "Platfòm call center tout-an-yon: kat vityèl, demann entèprèt, apèl WebRTC nan navigatè, chat ekip ak marketplace." },
+      "ecommerce": { "title": "Nathoo Store", "desc": "Boutik an liy ak back-office: pwodui, rabè, blog, kòmand, fakti ak antre pwodui ak OCR." },
+      "essa": { "title": "ESSA Learning", "desc": "Platfòm fòmasyon an liy ak katalòg kou, filtè ak rekòmandasyon pèsonalize." },
+      "educa": { "title": "Groupe Educa", "desc": "Sit web pou yon gwoup edikasyon ayisyen." },
+      "codecraft": { "title": "Code Craft", "desc": "Sit web pou yon ekip devlopman lojisyèl." },
+      "onfej": { "title": "Onfej", "desc": "Sit web pou yon òganizasyon ki pa fè pwofi." }
+    }
   },
   "resume": {
+    "eyebrow": "Wout mwen",
+    "title": "CV",
+    "experienceTitle": "Eksperyans",
+    "educationTitle": "Fòmasyon",
     "educations": [
-      {
-        "id": 1,
-        "year": "2018-2022",
-        "profession": "Syans Enfòmatik",
-        "institute": "Inivèsite INUKA",
-        "description": "Etid nan enfòmatik nan Inivèsite INUKA, Ayiti."
-      },
-      {
-        "id": 3,
-        "year": "07-2023",
-        "profession": "Lidechip ak Motivasyon",
-        "institute": "SAFA SYSTEMS, SE PA FINI",
-        "description": "Fòmasyon nan dat 15 jiyè 2023, Otel Kinam, (SAFA Systems)."
-      }
+      { "id": 1, "year": "2018 – 2022", "profession": "Syans enfòmatik", "institute": "Inivèsite INUKA", "description": "Etidye enfòmatik nan Inivèsite INUKA, Ayiti." },
+      { "id": 2, "year": "07 / 2023", "profession": "Lidèchip ak motivasyon", "institute": "SAFA Systems — Li poko fini", "description": "Fòmasyon 15 jiyè 2023 nan Otèl Kinam (SAFA Systems)." }
     ],
     "experiences": [
-      {
-        "id": 1,
-        "year": "04/2023 a 10/2023",
-        "post": "Travay kòm Teknisyen IT pou CARAKOLI PETIT PAS",
-        "company": "CARAKOLI PETIT PAS",
-        "description": "Mantenans òdinatè ak aparey elektronik yo."
-      },
-      {
-        "id": 1,
-        "year": "07/2023 a 03/2024",
-        "post": "Travay kòm yon administratè baz done pou SAFA Systems",
-        "company": "SAFA SYSTEMS",
-        "description": "Mantenans òdinatè ak aparey elektronik ak kreyasyon sit wèb pou konpayi a."
-      },
-      {
-        "id": 1,
-        "year": "2018-2022",
-        "post": "Travay kòm Entèpret Angle Kreyòl Ayisyen",
-        "company": "Inivèsite INUKA",
-        "description": "Travay kòm ajan entèpret pou konpayi Globo, kreyòl ayisyen ak angle."
-      }
+      { "id": 1, "year": "07 / 2023 – 03 / 2024", "post": "Administratè baz done", "company": "SAFA Systems", "description": "Administrasyon baz done, antretyen aparèy ak kreyasyon sit web antrepriz la." },
+      { "id": 2, "year": "04 / 2023 – 10 / 2023", "post": "Teknisyen enfòmatik", "company": "Carakoli Petit Pas", "description": "Antretyen òdinatè ak aparèy elektwonik." },
+      { "id": 3, "year": "2018 – 2022", "post": "Entèprèt anglè – kreyòl ayisyen", "company": "Globo", "description": "Ajan entèprèt ant kreyòl ayisyen ak anglè." }
     ]
   },
   "contact": {
-    "title": "Diskite sou pwòjè ou",
-    "subtitle": "Toujou disponib pou misyon travay endepandan si pwojè ki bon prezante tèt li, pa ezite kontakte mwen.",
+    "eyebrow": "Kontak",
+    "title": "Ann pale de pwojè w",
+    "subtitle": "Toujou louvri pou travay freelance ak nouvo opòtinite. Pale m de ide w, m ap reponn ou byen vit.",
     "form": {
-      "name": {
-        "title": "Non ou",
-        "placeholder": "Antre non ou konplè"
-      },
-      "email": {
-        "title": "Imèl ou",
-        "placeholder": "Antre adrès imèl ou konplè"
-      },
-      "subject": {
-        "title": "Sijè",
-        "placeholder": "Antre sijè a"
-      },
-      "message": {
-        "title": "Mesaj ou",
-        "placeholder": "Dekri mesaj ou!"
-      },
+      "name": { "title": "Non w", "placeholder": "Jan Batis" },
+      "email": { "title": "Imèl ou", "placeholder": "jan@egzanp.com" },
+      "subject": { "title": "Sijè", "placeholder": "Sit web, aplikasyon mobil, konsèy…" },
+      "message": { "title": "Mesaj", "placeholder": "Pale m de pwojè w, objektif ou ak delè w." },
       "buttonTitle": "Voye mesaj la"
     },
-    "h1": "EKRI YON IMÈL",
-    "call": "Rele mwen",
-    "medias": "Rezo sosyal mwen yo",
-    "success": "Demand ou a te voye avèk siksè, tcheke imèl ou"
+    "validation": {
+      "required": "Chan sa a obligatwa",
+      "short": "Twò kout",
+      "long": "Twò long",
+      "email": "Imèl la pa valab"
+    },
+    "h1": "Imèl",
+    "call": "Telefòn",
+    "medias": "Rezo sosyal",
+    "available": "Disponib pou pwojè freelance",
+    "sending": "N ap voye…",
+    "success": "Mesaj la ale! M ap reponn ou byento.",
+    "error": "Gen yon erè. Eseye ankò oswa ekri m dirèkteman."
+  },
+  "footer": {
+    "rights": "Tout dwa rezève."
   }
 }

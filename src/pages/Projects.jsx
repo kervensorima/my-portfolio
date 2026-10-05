@@ -1,302 +1,299 @@
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
+  FaArrowUpRightFromSquare,
+  FaChevronLeft,
+  FaChevronRight,
+  FaImages,
+  FaXmark,
+} from "react-icons/fa6";
+import SectionHeading from "../components/SectionHeading";
+import { EARLIER_PROJECTS, FEATURED_PROJECTS, PROJECT_FILTERS } from "../constants/projects";
 
-// Your original imports - replace with actual paths
-import land1 from "../assets/land1.png";
-import land2 from "../assets/land2.png";
-import land3 from "../assets/land3.png";
-import land4 from "../assets/land4.png";
-import land5 from "../assets/land5.png";
-import land6 from "../assets/land6.png";
+const BrowserFrame = ({ src, alt, domain }) => (
+  <div className="overflow-hidden rounded-xl border border-white/10 bg-[#0b1120] shadow-2xl">
+    <div className="flex items-center gap-2 border-b border-white/[0.06] px-3 py-2">
+      <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
+      <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
+      <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
+      <span className="ml-2 flex-1 truncate rounded-md bg-white/[0.05] px-3 py-0.5 text-center font-mono text-[10px] text-slate-500">
+        {domain}
+      </span>
+    </div>
+    <div className="aspect-[16/10] overflow-hidden">
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+        className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.04]"
+      />
+    </div>
+  </div>
+);
 
-import edu1 from "../assets/edu1.png";
-import edu2 from "../assets/edu2.png";
-import on1 from "../assets/on1.png";
-import on2 from "../assets/on2.png";
-import kon1 from "../assets/dahsp-client.png";
-import kon2 from "../assets/dash-admin.png";
-import kon3 from "../assets/login.png";
-import kon4 from "../assets/kon4.png";
-import kraf1 from "../assets/kraf1.png";
-import kraf2 from "../assets/kraf2.png";
-import kraf3 from "../assets/kraf3.png";
-import { t } from "i18next";
+const PhoneFrame = ({ src, logo, alt }) => (
+  <div className="relative flex aspect-[16/10] items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-[#111a2e] to-[#0b1120]">
+    <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(244,181,38,0.18),transparent_60%)]" />
+    <div className="relative h-[88%] aspect-[9/19] rounded-[1.6rem] border-[5px] border-[#1f2937] bg-black shadow-2xl transition-transform duration-500 group-hover:-translate-y-1 group-hover:rotate-[-2deg]">
+      <div className="absolute left-1/2 top-1.5 z-10 h-1.5 w-10 -translate-x-1/2 rounded-full bg-[#1f2937]" />
+      <div className="relative h-full w-full overflow-hidden rounded-[1.2rem]">
+        <img src={src} alt={alt} loading="lazy" className="h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+        {logo && (
+          <img
+            src={logo}
+            alt=""
+            className="absolute bottom-4 left-1/2 h-8 w-auto max-w-[70%] -translate-x-1/2 rounded-md object-contain"
+          />
+        )}
+      </div>
+    </div>
+  </div>
+);
 
-const PROJECTS = [
-  {
-    img: land6,
-    title: "KarayibGo",
-    detail: "KarayibGo est un organisme de développement touristique haïtien.",
-    projectPictures: [land1, land2, land3, land4, land5],
-    link: "https://dev.karayibgo.com/",
-  },
-  {
-    img: kraf3,
-    title: "Code Craft website",
-    detail:
-      "Website prof d'une q'equipe de developpement de projet informatique",
-    projectPictures: [kraf1, kraf2, kraf3],
-    link: "",
-  },
-  {
-    img: on1,
-    title: "Onfej",
-    detail: "Website pour une organisation a but non lucratif",
-    projectPictures: [on1, on2],
-    link: "https://dev.karayibgo.com/",
-  },
-  {
-    img: edu1,
-    title: "Group eduqua",
-    detail: "Une plaforme education haitien",
-    projectPictures: [edu1, edu2],
-    link: "https://educa-groupe.netlify.app/",
-  },
-  {
-    img: kon2,
-    title: "Plateforme Kontak Ayiti",
-    detail:
-      "Plaforme de echange de contact pour des professionels Haitiens en Haiti et dans la disporat",
-    projectPictures: [kon1, kon2, kon3, kon4],
-    link: "https://kontakayiti.com/",
-  },
-];
+const GalleryModal = ({ project, title, onClose }) => {
+  const [index, setIndex] = useState(0);
+  const total = project.gallery.length;
 
-const ImageModal = ({ isOpen, onClose, project }) => {
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const go = useCallback((step) => setIndex((i) => (i + step + total) % total), [total]);
 
-  if (!isOpen) return null;
-
-  const nextImage = () => {
-    setCurrentIndex((prev) =>
-      prev === project.projectPictures.length - 1 ? 0 : prev + 1
-    );
-  };
-
-  const prevImage = () => {
-    setCurrentIndex((prev) =>
-      prev === 0 ? project.projectPictures.length - 1 : prev - 1
-    );
-  };
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === "Escape") {
+        onClose();
+      } else if (e.key === "ArrowRight") {
+        go(1);
+      } else if (e.key === "ArrowLeft") {
+        go(-1);
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [go, onClose]);
 
   return (
     <div
-      className="fixed inset-0 bg-black bg-opacity-90 z-[11111111] flex items-center justify-center p-4"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-4 backdrop-blur-sm"
       onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label={title}
     >
-      <div
-        className="relative max-w-5xl w-full"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <button
-          onClick={onClose}
-          className="absolute -top-12 right-0 text-white text-4xl hover:text-[#F4B526] transition-colors"
-        >
-          ×
-        </button>
+      <div className="relative w-full max-w-5xl" onClick={(e) => e.stopPropagation()}>
+        <div className="mb-3 flex items-center justify-between">
+          <h3 className="text-lg font-bold text-white">{title}</h3>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close"
+            className="grid h-10 w-10 place-items-center rounded-full border border-white/10 text-white hover:border-gold hover:text-gold"
+          >
+            <FaXmark />
+          </button>
+        </div>
 
-        <div className="relative">
+        <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-ink">
           <img
-            src={project.projectPictures[currentIndex]}
-            alt={project.title}
-            className="w-full h-[70vh] object-contain rounded-lg"
+            src={project.gallery[index]}
+            alt={`${title} ${index + 1}`}
+            className="max-h-[75vh] w-full object-contain"
           />
-
-          {project.projectPictures.length > 1 && (
+          {total > 1 && (
             <>
               <button
-                onClick={prevImage}
-                className="absolute left-4 top-1/2 -translate-y-1/2 bg-[#0A101E] bg-opacity-80 hover:bg-[#F4B526] text-white p-3 rounded-full transition-all"
+                type="button"
+                onClick={() => go(-1)}
+                aria-label="Previous image"
+                className="absolute left-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-black/60 text-white hover:bg-gold hover:text-ink"
               >
-                <svg
-                  className="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M15 19l-7-7 7-7"
-                  />
-                </svg>
+                <FaChevronLeft />
               </button>
-
               <button
-                onClick={nextImage}
-                className="absolute right-4 top-1/2 -translate-y-1/2 bg-[#0A101E] bg-opacity-80 hover:bg-[#F4B526] text-white p-3 rounded-full transition-all"
+                type="button"
+                onClick={() => go(1)}
+                aria-label="Next image"
+                className="absolute right-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-black/60 text-white hover:bg-gold hover:text-ink"
               >
-                <svg
-                  className="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M9 5l7 7-7 7"
-                  />
-                </svg>
+                <FaChevronRight />
               </button>
-
-              <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
-                {project.projectPictures.map((_, idx) => (
-                  <button
-                    key={idx}
-                    onClick={() => setCurrentIndex(idx)}
-                    className={`w-2.5 h-2.5 rounded-full transition-all ${
-                      idx === currentIndex ? "bg-[#F4B526] w-8" : "bg-gray-400"
-                    }`}
-                  />
-                ))}
-              </div>
             </>
           )}
         </div>
 
-        <div className="mt-4 text-center">
-          <h3 className="text-2xl font-bold text-[#F4B526]">{project.title}</h3>
-          <p className="text-gray-300 mt-2">{project.detail}</p>
-
-          {project?.link && (
-            <a
-              target="_blank"
-              href={`${project.link}`}
-              className="py-4 text-[#F4B526]"
-            >
-              Click to see
-            </a>
-          )}
-        </div>
+        {total > 1 && (
+          <div className="mt-4 flex justify-center gap-2">
+            {project.gallery.map((_, i) => (
+              <button
+                key={i}
+                type="button"
+                onClick={() => setIndex(i)}
+                aria-label={`Image ${i + 1}`}
+                className={`h-2 rounded-full transition-all ${
+                  i === index ? "w-8 bg-gold" : "w-2 bg-white/30"
+                }`}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );
 };
 
-const Projects = () => {
-  const [modalOpen, setModalOpen] = useState(false);
-  const [selectedProject, setSelectedProject] = useState(null);
-  const LINKS = t("header.links", { returnObjects: true });
-
-  const openModal = (project) => {
-    setSelectedProject(project);
-    setModalOpen(true);
-  };
+const ProjectCard = ({ project, onOpen }) => {
+  const { t } = useTranslation();
+  const title = t(`projects.items.${project.id}.title`);
 
   return (
-    <>
-      <section
-        style={{ borderBottom: "1px solid #101624" }}
-        id={LINKS[4]}
-        className="bg-[#0A101E] m-0 py-12 px-4"
+    <article data-aos="fade-up" className="card card-hover group flex flex-col p-4">
+      <button
+        type="button"
+        onClick={() => onOpen(project)}
+        className="block text-left"
+        aria-label={`${t("projects.viewGallery")} — ${title}`}
       >
-        <div className="max-w-7xl mx-auto">
-          <h1 className="text-center text-4xl md:text-5xl font-bold uppercase text-[#F4B526] tracking-wide">
-            {t("projects.title")}
-          </h1>
-          <div className="w-24 mx-auto h-1 bg-gradient-to-r from-transparent via-[#F4B526] to-transparent mt-4 mb-12"></div>
+        {project.kind === "mobile" ? (
+          <PhoneFrame src={project.cover} logo={project.logo} alt={title} />
+        ) : (
+          <BrowserFrame src={project.cover} alt={title} domain={project.domain ?? title} />
+        )}
+      </button>
 
-          <Carousel
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-            className="w-full"
-          >
-            <CarouselContent>
-              {PROJECTS.map((item, index) => (
-                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                  <div className="group relative border border-[#1E293B] hover:border-[#F4B526] ml-2 mb-4 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-[#F4B526]/20 bg-[#0F1729]">
-                    <div className="relative overflow-hidden h-64">
-                      <img
-                        src={item.img}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                        alt={item.detail}
-                        loading="lazy"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#0F1729] via-transparent to-transparent opacity-60" />
-
-                      <button
-                        onClick={() => openModal(item)}
-                        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#F4B526] text-[#0A101E] p-4 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-300 hover:scale-110 transform shadow-lg"
-                      >
-                        <svg
-                          className="w-6 h-6"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2}
-                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"
-                          />
-                        </svg>
-                      </button>
-                    </div>
-
-                    <div className="p-5 bg-[#0F1729]">
-                      <h2 className="text-xl font-bold text-white group-hover:text-[#F4B526] transition-colors mb-2">
-                        {item?.title}
-                      </h2>
-                      <p className="text-gray-400 text-sm leading-relaxed">
-                        {item?.detail}
-                      </p>
-
-                      <div className="mt-4 flex items-center justify-between">
-                        <span className="text-xs text-gray-500">
-                          {item.projectPictures.length} images
-                        </span>
-                        <button
-                          onClick={() => openModal(item)}
-                          className="text-[#F4B526] text-sm font-medium hover:underline flex items-center gap-1"
-                        >
-                          View Gallery
-                          <svg
-                            className="w-4 h-4"
-                            fill="none"
-                            stroke="currentColor"
-                            viewBox="0 0 24 24"
-                          >
-                            <path
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                              strokeWidth={2}
-                              d="M9 5l7 7-7 7"
-                            />
-                          </svg>
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-
-            <CarouselPrevious className="bg-[#0F1729] hover:bg-[#F4B526] text-white border-[#1E293B] hover:border-[#F4B526] font-bold -left-4 transition-all" />
-            <CarouselNext className="bg-[#0F1729] hover:bg-[#F4B526] text-white border-[#1E293B] hover:border-[#F4B526] font-bold -right-4 transition-all" />
-          </Carousel>
+      <div className="flex flex-1 flex-col px-2 pb-2 pt-5">
+        <div className="flex items-center gap-2">
+          <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-gold">
+            {t(`projects.filters.${project.category}`)}
+          </span>
         </div>
-      </section>
+        <h3 className="mt-2 text-xl font-bold text-white">{title}</h3>
+        <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-400">
+          {t(`projects.items.${project.id}.desc`)}
+        </p>
 
-      {selectedProject && (
-        <ImageModal
-          isOpen={modalOpen}
-          onClose={() => setModalOpen(false)}
-          project={selectedProject}
+        <div className="mt-4 flex flex-wrap gap-1.5">
+          {project.tags.map((tag) => (
+            <span key={tag} className="chip !py-0.5 !text-[11px]">
+              {tag}
+            </span>
+          ))}
+        </div>
+
+        <div className="mt-5 flex items-center gap-4 border-t border-white/[0.06] pt-4 text-sm">
+          <button
+            type="button"
+            onClick={() => onOpen(project)}
+            className="inline-flex items-center gap-2 font-semibold text-slate-200 hover:text-gold"
+          >
+            <FaImages size={13} />
+            {t("projects.viewGallery")}
+            {project.gallery.length > 1 && (
+              <span className="text-xs text-slate-500">({project.gallery.length})</span>
+            )}
+          </button>
+          {project.url && (
+            <a
+              href={project.url}
+              target="_blank"
+              rel="noreferrer"
+              className="ml-auto inline-flex items-center gap-2 font-semibold text-gold hover:text-gold-light"
+            >
+              {t("projects.visit")}
+              <FaArrowUpRightFromSquare size={11} />
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+};
+
+const Projects = () => {
+  const { t } = useTranslation();
+  const [filter, setFilter] = useState("all");
+  const [selected, setSelected] = useState(null);
+
+  const visible =
+    filter === "all" ? FEATURED_PROJECTS : FEATURED_PROJECTS.filter((p) => p.category === filter);
+
+  return (
+    <section id="projects" className="section bg-white/[0.015]">
+      <div className="container-x">
+        <SectionHeading
+          eyebrow={t("projects.eyebrow")}
+          title={t("projects.title")}
+          subtitle={t("projects.subtitle")}
+        />
+
+        <div className="mb-10 flex flex-wrap justify-center gap-2">
+          {PROJECT_FILTERS.map((f) => (
+            <button
+              key={f}
+              type="button"
+              onClick={() => setFilter(f)}
+              className={`rounded-full border px-5 py-2 text-sm font-semibold transition-all ${
+                filter === f
+                  ? "border-gold bg-gold text-ink"
+                  : "border-white/10 text-slate-300 hover:border-gold/50 hover:text-gold"
+              }`}
+            >
+              {t(`projects.filters.${f}`)}
+            </button>
+          ))}
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {visible.map((project) => (
+            <ProjectCard key={project.id} project={project} onOpen={setSelected} />
+          ))}
+        </div>
+
+        <div className="mt-20">
+          <h3 className="mb-6 text-center font-mono text-xs uppercase tracking-[0.2em] text-slate-500">
+            {t("projects.earlier")}
+          </h3>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {EARLIER_PROJECTS.map((project) => {
+              const title = t(`projects.items.${project.id}.title`);
+              return (
+                <button
+                  key={project.id}
+                  type="button"
+                  onClick={() => setSelected(project)}
+                  className="card card-hover group overflow-hidden text-left"
+                >
+                  <div className="aspect-[16/10] overflow-hidden">
+                    <img
+                      src={project.cover}
+                      alt={title}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-4">
+                    <p className="font-semibold text-white">{title}</p>
+                    <p className="mt-1 line-clamp-2 text-xs text-slate-400">
+                      {t(`projects.items.${project.id}.desc`)}
+                    </p>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+
+      {selected && (
+        <GalleryModal
+          project={selected}
+          title={t(`projects.items.${selected.id}.title`)}
+          onClose={() => setSelected(null)}
         />
       )}
-    </>
+    </section>
   );
 };
 

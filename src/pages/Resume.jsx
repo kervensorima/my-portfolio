@@ -1,102 +1,58 @@
-import { FaBriefcase, FaGraduationCap } from "react-icons/fa";
-
 import { useTranslation } from "react-i18next";
+import { FaBriefcase, FaGraduationCap } from "react-icons/fa6";
+import SectionHeading from "../components/SectionHeading";
 
-
+const Timeline = ({ icon: Icon, title, items, heading, subheading }) => (
+  <div>
+    <h3 className="mb-8 flex items-center gap-3 text-xl font-bold text-white">
+      <span className="grid h-10 w-10 place-items-center rounded-xl border border-gold/30 bg-gold/10 text-gold">
+        <Icon size={16} />
+      </span>
+      {title}
+    </h3>
+    <ol className="relative space-y-6 border-l border-white/10 pl-8">
+      {items.map((item, i) => (
+        <li key={`${item[heading]}-${i}`} data-aos="fade-up" className="relative">
+          <span className="absolute -left-[38px] top-6 h-3 w-3 rounded-full border-2 border-ink bg-gold ring-4 ring-gold/15" />
+          <div className="card card-hover p-5">
+            <span className="font-mono text-xs text-gold">{item.year}</span>
+            <h4 className="mt-2 font-bold text-white">{item[heading]}</h4>
+            <p className="mt-0.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+              {item[subheading]}
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-slate-400">{item.description}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+);
 
 const Resume = () => {
-  const { t } = useTranslation()
-
-  const EDUCATIONS = t('resume.educations', { returnObjects: true })
-  const EXPRIENCES = t('resume.experiences', { returnObjects: true })
-  const LINKS = t('header.links', { returnObjects: true })
-  
+  const { t } = useTranslation();
 
   return (
-    <>
-      <section className="py-[4.5rem] w-full" id={LINKS[5]}>
-        <h1 className="text-center text-[30px] uppercase text-[rgb(244,181,38)]">
-          Resume
-        </h1>
-        <div className="w-[15%] m-auto px-1 h-0.5 bg-[#3f4551] mt-3 mb-10">
-          <div className="bg-[rgb(244,181,38)] h-0.5 w-[50%] m-auto"></div>
+    <section id="resume" className="section">
+      <div className="container-x">
+        <SectionHeading eyebrow={t("resume.eyebrow")} title={t("resume.title")} />
+        <div className="grid gap-12 lg:grid-cols-2">
+          <Timeline
+            icon={FaBriefcase}
+            title={t("resume.experienceTitle")}
+            items={t("resume.experiences", { returnObjects: true })}
+            heading="post"
+            subheading="company"
+          />
+          <Timeline
+            icon={FaGraduationCap}
+            title={t("resume.educationTitle")}
+            items={t("resume.educations", { returnObjects: true })}
+            heading="profession"
+            subheading="institute"
+          />
         </div>
-
-        <div className="flex justify-center py-4 align-middle gap-3 xl:px-20 lg:px-20 md:px-14 px-5 w-full m-auto  md:m-0 sm:m-0 mt-5 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
-          <div
-            data-aos="fade-left"
-            data-aos-duration="2000"
-            className="xl:w-[50%] lg:w-[50%] md:w-full w-full px-2 mb-2"
-          >
-            <h1 className="text-white text-[28px] font-semibold py-3 flex gap-2 justify-start align-middle items-center">
-              <FaGraduationCap
-                className="text-[#3f4551] mx-2 transition-all duration-100 ease-in-out hover:text-[rgb(244,181,38)] "
-                size={30}
-              />
-              <span>Trainings</span>
-            </h1>
-
-            <div
-              style={{
-                borderLeft: "2px solid #3f4551",
-              }}
-              className="mt-3 mb-2"
-            >
-              {EDUCATIONS.map((e, i) => (
-                <div key={e.id + i} className="pl-10 pr-3 mb-5">
-                  <span className="absolute left-[3px] mt-6 bg-[rgb(244,181,38)] h-3 w-3 px-1 py-1 rounded-[50%]"></span>
-
-                  <h1 className="text-[22px] capitalize text-[rgb(244,181,38)] font-semibold py-3">
-                    {e.profession}
-                  </h1>
-                  <p className="py-1 text-[#9195a1] text-[15px]">{e.year}</p>
-                  <div className="py-2 text-[18px] uppercase text-white">
-                    {e.institute}
-                  </div>
-                  <div className="py-3 text-[#9195a1] text-justify">{e.description}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div
-            data-aos="fade-right"
-            data-aos-duration="2000"
-            className="xl:w-[50%] lg:w-[50%] md:w-full w-full px-4 mb-2"
-          >
-            <h1 className="text-white text-[28px] font-semibold py-3 flex gap-2 justify-start align-middle items-center">
-              <FaBriefcase
-                className="text-[#3f4551] mx-2 transition-all duration-100 ease-in-out hover:text-[rgb(244,181,38)] "
-                size={30}
-              />
-              <span>Experiences</span>
-            </h1>
-
-            <div
-              style={{
-                borderLeft: "2px solid #3f4551",
-              }}
-              className="mt-3 mb-2"
-            >
-              {EXPRIENCES.map((e, i) => (
-                <div key={e.id + i} className="pl-10 pr-3 mb-5">
-                  <span className="absolute left-[10px] mt-5 bg-[rgb(244,181,38)] h-3 w-3 px-1 py-1 rounded-[50%]"></span>
-
-                  <h1 className="text-[22px] capitalize text-[rgb(244,181,38)] font-semibold py-3">
-                    {e.post}
-                  </h1>
-                  <p className="py-1 text-[#9195a1] text-[15px]">{e.year}</p>
-                  <div className="py-2 text-[18px] uppercase text-white">
-                    {e.company}
-                  </div>
-                  <div className="py-3 text-[#9195a1]">{e.description}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 };
 

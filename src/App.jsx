@@ -8,7 +8,7 @@ import AOS from 'aos';
 import './i18n'
 import 'aos/dist/aos.css'; // You can also use <link> for styles
 // ..
-AOS.init();
+AOS.init({ once: true, duration: 700, easing: "ease-out-cubic", offset: 60 });
 
 
 function App() {

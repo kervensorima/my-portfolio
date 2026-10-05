@@ -1,148 +1,136 @@
 {
   "header": {
-    "links": [
-      "home",
-      "about",
-      "services",
-      "skills",
-      "projects",
-      "resume",
-      "contact"
-    ]
+    "links": ["home", "about", "services", "skills", "projects", "resume", "contact"],
+    "cta": "Hire me"
   },
   "home": {
-    "title": "HEY! I’M",
-    "subtitle": "I’M A DEVELOPER",
-    "description": "I am Kervens ORIMA, a young Haitian programmer. My main goal is to contribute significantly to society through my programming skills. I am motivated by the idea of creating technological solutions that meet the needs of users and improve their daily lives. I am aware of the need for continuous learning.",
-    "buttonTitle": "Get in touch"
-  },
-  "about": {
-    "title": "About me",
-    "introduction": "Hi There! I’m Kervens ORIMA",
-    "position": "Fullstack developper",
-    "aboutMe": "I am committed to staying constantly up to date on the latest technologies, languages programming and best practices, in order to improve my skills and offer high quality solutions. I firmly believe that collaboration and effective communication are essential to accomplish large projects. In summary, my goal as a young person programmer is to be part of something beneficial to society by creating innovative technological solutions.",
-    "phones": "Phone number : +52 1 81 1705 3594  /  +(509) 4087 2241 ",
-    "emails": "Email me: kervensorima0@gmail.com, orimakervens21@gmail.com",
-    "nationality": "Originally From Haiti",
-    "languages": "Language : English, Francais, Kreyol",
-    "freelance": "Freelance : Available",
-    "enterprise": "Enterprise : Available",
-    "buttonTitle": "Download my cv"
-  },
-  "services": {
-    "title": "Services",
-    "servicesArray": [
-      {
-        "name": "Web developpement",
-        "icon": "img1",
-        "desc": "I specialize in developing scalable websites and web applications, creating user-friendly interfaces and robust backend systems to bring your digital ideas to life and help you stand out online."
-      },
-      {
-        "name": "Mobile developpement",
-        "icon": "img2",
-        "desc": "I specialize in mobile development, crafting scalable applications with intuitive interfaces and powerful backend systems to bring your app ideas to life and help you stand out in the mobile market."
-      },
-      {
-        "name": "UI/UX Design",
-        "icon": "img4",
-        "desc": "I specialize in UI/UX design, using Figma to create engaging and user-friendly interfaces. With a focus on precision and creativity, I bring design concepts to life to enhance your digital presence."
-      },
-      {
-        "name": "Interpreter English, Creole and French",
-        "icon": "img5",
-        "desc": "I provide interpretation services for English, Creole, and French, facilitating seamless communication across these languages with fluency and accuracy."
-      }
+    "available": "Available for new projects",
+    "title": "Hi, I'm",
+    "subtitle": "Full-stack developer building web platforms, mobile apps & AI products.",
+    "description": "I'm a Haitian developer who turns ideas into reliable, good-looking software — from booking platforms and marketplaces to WhatsApp AI assistants and React Native apps.",
+    "roles": ["Laravel & Livewire", "React & Next.js", "React Native / Expo", "AI integrations"],
+    "primaryButton": "See my work",
+    "buttonTitle": "Get in touch",
+    "badgeStackLabel": "Daily stack",
+    "location": "Haiti · Mexico",
+    "stats": [
+      { "value": "5+", "label": "Years coding" },
+      { "value": "12+", "label": "Projects shipped" },
+      { "value": "4", "label": "Languages spoken" }
     ]
   },
+  "about": {
+    "eyebrow": "Who I am",
+    "title": "About me",
+    "introduction": "Hi there! I'm Kervens Orima",
+    "position": "Full-stack developer",
+    "aboutMe": "I build complete products end to end: database design, APIs, admin dashboards, polished front-ends and mobile apps. I care about clean code, fast interfaces and features that solve real problems for real users — especially for communities in Haiti and the Caribbean. I keep learning every day and love collaborating with teams that want to ship great software.",
+    "highlights": [
+      { "title": "End-to-end delivery", "text": "From the first wireframe to production deployment and maintenance." },
+      { "title": "Payments & integrations", "text": "Stripe, PayPal, MonCash, WhatsApp Cloud API, WebRTC and more." },
+      { "title": "Multilingual products", "text": "Apps shipped in English, French, Spanish and Haitian Creole." },
+      { "title": "Mobile-first mindset", "text": "Responsive web apps and native-feeling React Native apps." }
+    ],
+    "languages": "English · Français · Español · Kreyòl",
+    "freelance": "Open to work",
+    "buttonTitle": "Download my CV"
+  },
+  "services": {
+    "eyebrow": "What I do",
+    "title": "Services",
+    "subtitle": "Everything you need to take a product from idea to launch.",
+    "servicesArray": [
+      { "name": "Web development", "desc": "Scalable websites and web apps with clean back-ends, admin dashboards and fast, user-friendly interfaces." },
+      { "name": "Mobile development", "desc": "Cross-platform iOS and Android apps with React Native and Expo, connected to robust APIs." },
+      { "name": "UI/UX design", "desc": "Engaging, accessible interfaces designed in Figma and brought to life pixel-perfect." },
+      { "name": "Interpretation", "desc": "Professional interpretation between English, Haitian Creole and French with fluency and accuracy." }
+    ],
+    "ctaText": "Have a project in mind? Let's build it together.",
+    "ctaButton": "Start a project"
+  },
   "skills": {
-    "title": "MY SKILLS",
-    "section1": {
-      "title": "All the skills that I have in that field of work are mentioned.",
-      "description": "Welcome to my portfolio! I'm passionate about building websites and applications that scale with your business. With a keen eye for design and a focus on user experience, I create digital solutions that captivate and convert. From responsive layouts to seamless integrations, I leverage the latest technologies to deliver results that exceed expectations. Whether you're a startup or an established enterprise, I tailor my approach to meet your unique needs and goals. Explore my showcase of projects to see how I combine creativity with technical expertise to solve complex challenges. Let's collaborate and turn your vision into a reality that stands out in today's digital landscape. Your success is my priority, and I'm here to help you thrive online."
-    },
+    "eyebrow": "My toolbox",
+    "title": "Skills & technologies",
+    "subtitle": "The languages, frameworks and tools I use to ship production software.",
+    "levelsTitle": "Proficiency",
+    "toolboxTitle": "Tech I work with",
+    "toolboxText": "Picked for each project based on what makes it fast, maintainable and scalable.",
     "skillsArray": [
-      { "skill": "Git/Github", "percentage": "70%" },
-      { "skill": "Html/Css", "percentage": "90%" },
-      {
-        "skill": "Express Js (Prisma, mongoose, sequelize)",
-        "percentage": "80%"
-      },
-      { "skill": "Figma", "percentage": "50%" },
-      { "skill": "Python, Django", "percentage": " 70%" },
-      { "skill": "React JS/ React Native/ Next JS", "percentage": "80%" },
-      { "skill": "Oracle, MySql, PostgreSql", "percentage": "80%" },
-      { "skill": "Tailwind css/ Bootstrap 5", "percentage": "80%" }
+      { "skill": "Laravel / PHP / Livewire", "percentage": "90%" },
+      { "skill": "React / Next.js", "percentage": "85%" },
+      { "skill": "React Native / Expo", "percentage": "80%" },
+      { "skill": "HTML / CSS / Tailwind", "percentage": "90%" },
+      { "skill": "MySQL / PostgreSQL / Oracle", "percentage": "80%" },
+      { "skill": "Node.js / Express", "percentage": "75%" },
+      { "skill": "Python / Django", "percentage": "70%" },
+      { "skill": "Figma", "percentage": "60%" }
     ]
   },
   "projects": {
-    "title": "Projects" 
+    "eyebrow": "Selected work",
+    "title": "Projects",
+    "subtitle": "A selection of platforms, marketplaces and apps I've designed and built.",
+    "filters": { "all": "All", "web": "Web", "mobile": "Mobile", "ai": "AI" },
+    "viewGallery": "Gallery",
+    "visit": "Live site",
+    "earlier": "Earlier work",
+    "items": {
+      "karayibgo": { "title": "KarayibGo", "desc": "Caribbean travel & booking platform for stays, taxis, boats, excursions and events — with trip builder, cart, promo codes and Stripe payments." },
+      "kontakayiti": { "title": "Kontak Ayiti", "desc": "Professional services marketplace connecting clients with professionals and companies across Haiti, in 4 languages with role-based dashboards." },
+      "karayibgoMobile": { "title": "KarayibGo Mobile", "desc": "Companion iOS & Android app to book boats, jet-skis, restaurants and activities, with maps, places search and in-app payments." },
+      "linguaHaiti": { "title": "Lingua Haiti", "desc": "Language-learning platform for the Haitian community in Mexico: courses, live video classes, real-time chat and progress tracking." },
+      "whatsappAi": { "title": "WhatsApp AI Receptionist", "desc": "SaaS that answers customers on WhatsApp 24/7, books appointments, takes orders and hands off to humans — powered by an LLM." },
+      "linguaMobile": { "title": "Lingua Haiti Mobile", "desc": "Student app for Lingua Haiti with courses, live LiveKit classes, chat notifications and Stripe payments." },
+      "shippex": { "title": "Shippex Marketplace", "desc": "Multi-vendor marketplace for Haiti with seller shops, KYC verification, pickup points and MonCash / PayPal payments." },
+      "callCenter": { "title": "EW Global Call Center", "desc": "All-in-one call center platform: virtual cards, interpreter requests, browser calling over WebRTC, team chat and a marketplace." },
+      "ecommerce": { "title": "Nathoo Store", "desc": "E-commerce storefront and back-office with products, discounts, blog, orders, invoices and OCR-powered product entry." },
+      "essa": { "title": "ESSA Learning", "desc": "Online learning platform with course catalogue, filters and personalized recommendations." },
+      "educa": { "title": "Groupe Educa", "desc": "Website for a Haitian education group." },
+      "codecraft": { "title": "Code Craft", "desc": "Agency website for a software development team." },
+      "onfej": { "title": "Onfej", "desc": "Website for a non-profit organization." }
+    }
   },
   "resume": {
+    "eyebrow": "My journey",
+    "title": "Resume",
+    "experienceTitle": "Experience",
+    "educationTitle": "Education",
     "educations": [
-      {
-        "id": 1,
-        "year": "2018-2022",
-        "profession": "Computer Sciences",
-        "institute": "INUKA University",
-        "description": "Studied computer science at University INUKA, Haiti."
-      },
-      {
-        "id": 3,
-        "year": "07-2023",
-        "profession": "Leadership and Motivation",
-        "institute": "SAFA SYSTEMS, IT'S NOT OVER",
-        "description": "Training July 15 2023, Hotel Kinam, (SAFA Systems)."
-      }
+      { "id": 1, "year": "2018 – 2022", "profession": "Computer Science", "institute": "INUKA University", "description": "Studied computer science at INUKA University, Haiti." },
+      { "id": 2, "year": "07 / 2023", "profession": "Leadership and Motivation", "institute": "SAFA Systems — It's Not Over", "description": "Training on July 15, 2023 at Hotel Kinam (SAFA Systems)." }
     ],
     "experiences": [
-      {
-        "id": 1,
-        "year": "04/2023 to 10/2023",
-        "post": "Work as IT Technician for CARAKOLI PETIT PAS",
-        "company": "CARAKOLI PETIT PAS",
-        "description": "Computer and electronic device maintenance."
-      },
-      {
-        "id": 1,
-        "year": "07/2023 to 03/2024",
-        "post": "Work as a Database administrator for SAFA Systems",
-        "company": "SAFA SYSTEMS",
-        "description": "Computer and electronic device maintenance.And building website for the company."
-      },
-      {
-        "id": 1,
-        "year": "2018-2022",
-        "post": "Work as an interpreter English Haitian Creole",
-        "company": "INUKA University",
-        "description": "Work as interpreter agent for Globo company, Haitian creole en English"
-      }
+      { "id": 1, "year": "07 / 2023 – 03 / 2024", "post": "Database administrator", "company": "SAFA Systems", "description": "Database administration, device maintenance and building the company website." },
+      { "id": 2, "year": "04 / 2023 – 10 / 2023", "post": "IT technician", "company": "Carakoli Petit Pas", "description": "Computer and electronic device maintenance." },
+      { "id": 3, "year": "2018 – 2022", "post": "English – Haitian Creole interpreter", "company": "Globo", "description": "Interpreter agent between Haitian Creole and English." }
     ]
   },
   "contact": {
-    "title": "Let’s Discuss About Your Project",
-    "subtitle": "Always available for freelancing if the right project comes along, Feel free to contact me.",
+    "eyebrow": "Contact",
+    "title": "Let's discuss your project",
+    "subtitle": "Always open to freelance work and new opportunities. Tell me about your idea and I'll get back to you quickly.",
     "form": {
-      "name": {
-        "title": "Your name",
-        "placeholder": "Provide your full name"
-      },
-      "email": {
-        "title": "Your email",
-        "placeholder": "Provide your full email address"
-      },
-      "subject": {
-        "title": "Your subject",
-        "placeholder": "Provide the subject"
-      },
-      "message": {
-        "title": "Your message",
-        "placeholder": "Describe your message!"
-      },
+      "name": { "title": "Your name", "placeholder": "John Doe" },
+      "email": { "title": "Your email", "placeholder": "john@example.com" },
+      "subject": { "title": "Subject", "placeholder": "Website, mobile app, consulting…" },
+      "message": { "title": "Message", "placeholder": "Tell me about your project, goals and timeline." },
       "buttonTitle": "Send message"
     },
-    "h1": " WRITE AN E-MAIL",
-    "call": "Call Me",
-    "medias": "My social medias",
-    "success": "Your request has been sent successfuly check your email"
+    "validation": {
+      "required": "This field is required",
+      "short": "Too short",
+      "long": "Too long",
+      "email": "Invalid email address"
+    },
+    "h1": "Email",
+    "call": "Phone",
+    "medias": "Social",
+    "available": "Available for freelance projects",
+    "sending": "Sending…",
+    "success": "Message sent! I'll get back to you soon.",
+    "error": "Something went wrong. Please try again or email me directly."
+  },
+  "footer": {
+    "rights": "All rights reserved."
   }
 }

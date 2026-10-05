@@ -1,91 +1,120 @@
-
-import { FaArrowRight, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
-import { PROFILE } from "../constants/constant";
+import { FaArrowRight, FaLocationDot } from "react-icons/fa6";
+import { PROFILE, SOCIALS, TECH_STACK } from "../constants/constant";
 
 const Home = () => {
-  const { t } = useTranslation()
-  const LINKS = t('header.links', { returnObjects: true })
-
+  const { t } = useTranslation();
+  const stats = t("home.stats", { returnObjects: true });
+  const roles = t("home.roles", { returnObjects: true });
 
   return (
-    <>
-      <section
-        style={{ background: "rgb(16, 22, 36)" }}
-        className="pt-[4.5rem] pb-2  px-2 md:px-10 w-full h-auto mb-4"
-        id={LINKS[0]}
-      >
-        <div className="xl:px-16 lg:px-14 md:px-10 px-2 w-full m-auto  md:m-0 sm:m-0 py-2 flex justify-center align-middle gap-2 xl:flex-nowrap lg:flex-nowrap md:flex-wrap flex-wrap">
-          <div
-            data-aos="flip-left"
-            className="py-2 xl:w-[60%] lg:w-[60%] md:w-ful w-full"
-          >
-            <p className="xl:text-[20px] lg:text-[40px] text-[25px] py-2 uppercase font-bold">
-              {t('home.title')} Kervens
-            </p>
-            <p className="xl:text-[20px] lg:text-[18px]  text-[15px] text-[#0788ff] font-extrabold">
-              {t('home.subtitle')}
-            </p>
-            <p className="py-2 text-[14px]">
-              {t('home.description')}
-            </p>
+    <section id="home" className="relative overflow-hidden pt-32 md:pt-40">
+      <div className="bg-grid pointer-events-none absolute inset-0" />
+      <div className="pointer-events-none absolute -top-40 left-1/2 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-gold/10 blur-[120px]" />
 
-            <div className="py-5 gap-1 flex justify-start align-middle items-center flex-wrap">
-              <a
-                href="#contact"
-                style={{ border: "1.2px solid white", outline: "none" }}
-                className="bg-[#0788ff] w-auto px-4 py-3 rounded-[10px] text-[14px] mr-2.5 text-white hover:bg-[#0a101e] transition-all duration-75 ease-in-out"
-              >
-                <span className="inline">
-                  {t('home.buttonTitle')}
-                </span>
-                <FaArrowRight className="inline ml-1" />
-              </a>
+      <div className="container-x relative grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
+        <div data-aos="fade-up">
+          <span className="chip !border-emerald-400/20 !bg-emerald-400/[0.06] !text-emerald-300">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+            </span>
+            {t("home.available")}
+          </span>
 
-              <a
-                target="_blank"
-                href="https://www.linkedin.com/in/kervens-orima-a9b463227/"
-                rel="noreferrer"
-              >
-                <FaLinkedin
-                  size={25}
-                  className="text-[#1275b1] mr-1.5 cursor-pointer"
-                />
-              </a>
+          <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-[4.2rem]">
+            {t("home.title")} <span className="text-gradient">Kervens Orima</span>
+          </h1>
 
-              <a target="_blank" href="https://x.com/ocodeur" rel="noreferrer" >
-                <FaTwitter
-                  size={25}
-                  className="text-[#0788ff] mr-1.5 cursor-pointer"
-                />
-              </a>
+          <p className="mt-5 text-xl font-semibold text-slate-200 md:text-2xl">
+            {t("home.subtitle")}
+          </p>
 
-              <a target="_blank" href="https://github.com/keke-ocodeur"
-                rel="noreferrer"
-              >
-                <FaGithub className="text-[#1e2c4e] hover:text-[]" size={25} />
-              </a>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-400 md:text-lg">
+            {t("home.description")}
+          </p>
+
+          <div className="mt-6 flex flex-wrap gap-2">
+            {roles.map((role) => (
+              <span key={role} className="chip">
+                {role}
+              </span>
+            ))}
+          </div>
+
+          <div className="mt-9 flex flex-wrap items-center gap-3">
+            <a href="#projects" className="btn-primary">
+              {t("home.primaryButton")}
+              <FaArrowRight size={12} />
+            </a>
+            <a href="#contact" className="btn-ghost">
+              {t("home.buttonTitle")}
+            </a>
+            <div className="ml-1 flex items-center gap-2">
+              {SOCIALS.map(({ name, href, Icon }) => (
+                <a
+                  key={name}
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={name}
+                  className="grid h-11 w-11 place-items-center rounded-xl border border-white/10 text-slate-300 transition-colors hover:border-gold/50 hover:text-gold"
+                >
+                  <Icon size={16} />
+                </a>
+              ))}
             </div>
           </div>
 
-          <div
-            data-aos="flip-right"
-            className="text-center px-2 py-2 xl:w-[50%] lg:w-[50%] h-[auto] md:w-ful w-full"
-          >
+          <dl className="mt-12 grid max-w-lg grid-cols-3 gap-6 border-t border-white/[0.06] pt-8">
+            {stats.map((s) => (
+              <div key={s.label}>
+                <dt className="text-3xl font-extrabold text-white">{s.value}</dt>
+                <dd className="mt-1 text-xs uppercase tracking-wider text-slate-500">{s.label}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        <div data-aos="fade-left" className="relative mx-auto w-full max-w-md">
+          <div className="absolute inset-6 rounded-[2.5rem] bg-gradient-to-br from-gold/40 via-orange-500/20 to-transparent blur-3xl" />
+          <div className="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-b from-surface to-ink">
+            <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-gold/20 to-transparent" />
             <img
               src={PROFILE}
-              alt="kervens orima portfolio"
-              lang="en"
+              alt="Kervens Orima"
               loading="eager"
-              className="h-[75vh] w-[100%] md:block object-contain hidden absolute -top-8"
-              onLoad={() => {
-                console.log("picture loading...");
-              }}
+              className="relative mx-auto h-[440px] w-full object-contain object-bottom pt-6"
             />
           </div>
+
+          <div className="card absolute -left-4 top-10 hidden px-4 py-3 sm:block">
+            <p className="font-mono text-[11px] uppercase tracking-wider text-slate-500">
+              {t("home.badgeStackLabel")}
+            </p>
+            <p className="mt-0.5 text-sm font-semibold text-white">Laravel · React · Expo</p>
+          </div>
+          <div className="card absolute -right-3 bottom-10 hidden items-center gap-2 px-4 py-3 sm:flex">
+            <FaLocationDot className="text-gold" />
+            <span className="text-sm font-semibold text-white">{t("home.location")}</span>
+          </div>
         </div>
-      </section>
-    </>
+      </div>
+
+      <div className="marquee relative mt-24 overflow-hidden border-y border-white/[0.06] bg-white/[0.015] py-6">
+        <div className="marquee-track flex w-max gap-12">
+          {[...TECH_STACK, ...TECH_STACK].map(({ name, Icon, color }, i) => (
+            <span
+              key={`${name}-${i}`}
+              className="flex items-center gap-2.5 whitespace-nowrap text-sm font-semibold text-slate-400"
+            >
+              <Icon size={20} style={{ color }} />
+              {name}
+            </span>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 };
 
