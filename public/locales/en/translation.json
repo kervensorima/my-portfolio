@@ -97,6 +97,8 @@
       }
     ],
     "ctaText": "Have a project in mind? Let's build it together.",
+    "packagesHint": "Download the packages PDF with Mexico and USA / Canada prices. All prices are negotiable.",
+    "downloadPackages": "Download packages PDF",
     "ctaButton": "Start a project"
   },
   "skills": {

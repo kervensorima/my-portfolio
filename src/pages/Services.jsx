@@ -3,10 +3,12 @@ import {
   FaArrowRight,
   FaChartLine,
   FaCode,
+  FaDownload,
   FaLanguage,
   FaMobileScreen,
   FaPenNib,
 } from "react-icons/fa6";
+import packagesPdf from "../assets/kervens-packages.pdf";
 import SectionHeading from "../components/SectionHeading";
 
 const ICONS = [FaCode, FaMobileScreen, FaChartLine, FaPenNib, FaLanguage];
@@ -47,10 +49,17 @@ const Services = () => {
 
         <div className="mt-14 flex flex-col items-center gap-4 text-center">
           <p className="text-slate-400">{t("services.ctaText")}</p>
-          <a href="#contact" className="btn-primary">
-            {t("services.ctaButton")}
-            <FaArrowRight size={12} />
-          </a>
+          <p className="max-w-xl text-sm text-slate-500">{t("services.packagesHint")}</p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a href={packagesPdf} download className="btn-primary">
+              <FaDownload size={13} />
+              {t("services.downloadPackages")}
+            </a>
+            <a href="#contact" className="btn-ghost">
+              {t("services.ctaButton")}
+              <FaArrowRight size={12} />
+            </a>
+          </div>
         </div>
       </div>
     </section>

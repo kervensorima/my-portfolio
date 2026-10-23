@@ -97,6 +97,8 @@
       }
     ],
     "ctaText": "¿Tienes un proyecto en mente? Construyámoslo juntos.",
+    "packagesHint": "Descarga el PDF de paquetes con precios para México y USA / Canadá. Todos los precios son negociables.",
+    "downloadPackages": "Descargar PDF de paquetes",
     "ctaButton": "Iniciar un proyecto"
   },
   "skills": {

@@ -8,7 +8,8 @@
     "build": "vite build",
     "host": "vite --host",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pdf:packages": "node scripts/generate-packages-pdf.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^3.12.1",
@@ -49,6 +50,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^4.6.2",
     "eslint-plugin-react-refresh": "^0.4.26",
+    "pdfkit": "^0.20.2",
     "postcss": "^8.5.29",
     "tailwindcss": "^3.4.19",
     "vite": "^5.4.21"
