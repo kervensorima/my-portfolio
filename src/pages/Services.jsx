@@ -25,7 +25,7 @@ const Services = () => {
   const locale = PACKAGE_PDF_LOCALES.includes(i18n.language)
     ? i18n.language
     : "en";
-  const packagesPdf = `/packages/kervens-packages-${locale}.pdf`;
+  const packagesPdf = `${import.meta.env.BASE_URL}packages/kervens-packages-${locale}.pdf`;
 
   const toggle = (id) => {
     setOpenId((current) => (current === id ? null : id));
