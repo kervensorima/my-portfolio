@@ -96,8 +96,55 @@
         "desc": "Interprétation professionnelle entre l'anglais, le créole haïtien et le français."
       }
     ],
+    "packagesTitle": "Forfaits projet",
+    "packagesIntro": "Trois options claires selon le nombre de pages et la portée. Ouvrez un forfait pour voir ce qui est inclus. Les prix restent dans le PDF à télécharger.",
+    "includesLabel": "Ce que vous obtenez",
+    "packages": [
+      {
+        "id": "launch",
+        "name": "Lancement",
+        "badge": "Démarrer en ligne",
+        "pages": "1 à 15 pages",
+        "bestFor": "Landing pages, petits sites d'entreprise, première présence en ligne",
+        "includes": [
+          "Site responsive (mobile et desktop)",
+          "Formulaire de contact et/ou bouton WhatsApp",
+          "SEO de base et analytique",
+          "Aide au déploiement sur votre hébergement",
+          "1 correction gratuite après mise en ligne en cas de bug"
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Business",
+        "badge": "Recommandé",
+        "pages": "1 à 50 pages",
+        "bestFor": "Entreprises qui ont besoin d'un site pro complet ou d'une légère web app",
+        "includes": [
+          "Site multipages personnalisé ou légère application web",
+          "Admin ou CMS simple pour modifier le contenu",
+          "Formulaires, carte, WhatsApp et SEO",
+          "Session de formation pour la remise du projet",
+          "1 correction gratuite après mise en ligne en cas de bug"
+        ]
+      },
+      {
+        "id": "platform",
+        "name": "Plateforme",
+        "badge": "Produit complet",
+        "pages": "Pages illimitées",
+        "bestFor": "Marketplaces, réservations, tableaux de bord, produits IA, MVP",
+        "includes": [
+          "Plateforme web ou MVP produit (Laravel / React / Next.js)",
+          "Tableau de bord admin et parcours utilisateurs principaux",
+          "Une intégration paiement ou messagerie si besoin (Stripe, PayPal, MonCash, WhatsApp)",
+          "Session de formation pour votre équipe",
+          "1 correction gratuite après mise en ligne en cas de bug"
+        ]
+      }
+    ],
     "ctaText": "Un projet en tête ? Construisons-le ensemble.",
-    "packagesHint": "Téléchargez le PDF des forfaits avec les prix Mexique et USA / Canada. Tous les prix sont négociables.",
+    "packagesHint": "Téléchargez le PDF des forfaits dans votre langue pour les détails des prix. Tous les prix sont négociables.",
     "downloadPackages": "Télécharger le PDF des forfaits",
     "ctaButton": "Démarrer un projet"
   },

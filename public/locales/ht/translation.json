@@ -96,8 +96,55 @@
         "desc": "Entèpretasyon pwofesyonèl ant anglè, kreyòl ayisyen ak franse."
       }
     ],
+    "packagesTitle": "Paket pwojè yo",
+    "packagesIntro": "Twa opsyon klè selon kantite paj ak pòte a. Louvri yon paket pou wè sa ki enkli. Pri yo rete nan PDF ou telechaje a.",
+    "includesLabel": "Sa w jwenn",
+    "packages": [
+      {
+        "id": "launch",
+        "name": "Lansman",
+        "badge": "Kòmanse sou entènèt",
+        "pages": "1 a 15 paj",
+        "bestFor": "Landing page, ti sit biznis, premye prezans sou entènèt",
+        "includes": [
+          "Sit responsive (mobil ak desktop)",
+          "Fòm kontak ak/oswa bouton WhatsApp",
+          "SEO debaz ak analytics",
+          "Èd pou deplwaye sou hosting ou",
+          "1 koreksyon gratis apre lansman si yon bagay pa mache"
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Biznis",
+        "badge": "Rekòmande",
+        "pages": "1 a 50 paj",
+        "bestFor": "Konpayi ki bezwen yon sit pwofesyonèl konplè oswa yon ti web app",
+        "includes": [
+          "Sit milti-paj pèsonalize oswa ti aplikasyon web",
+          "Admin oswa CMS senp pou modifye kontni",
+          "Fòm, kat, WhatsApp ak SEO",
+          "Sesyon fòmasyon pou remèt pwojè a",
+          "1 koreksyon gratis apre lansman si yon bagay pa mache"
+        ]
+      },
+      {
+        "id": "platform",
+        "name": "Platfòm",
+        "badge": "Pwodui konplè",
+        "pages": "Paj san limit",
+        "bestFor": "Marketplace, rezervasyon, tablo jesyon, pwodui IA, MVP",
+        "includes": [
+          "Platfòm web oswa MVP pwodui (Laravel / React / Next.js)",
+          "Tablo admin ak parcours itilizatè prensipal yo",
+          "Yon entegrasyon peman oswa mesajri si bezwen (Stripe, PayPal, MonCash, WhatsApp)",
+          "Sesyon fòmasyon pou ekip ou",
+          "1 koreksyon gratis apre lansman si yon bagay pa mache"
+        ]
+      }
+    ],
     "ctaText": "Ou gen yon pwojè nan tèt ou? Ann bati l ansanm.",
-    "packagesHint": "Telechaje PDF paket yo ak pri pou Meksik ak USA / Kanada. Tout pri yo ka negosye.",
+    "packagesHint": "Telechaje PDF paket yo nan lang ou pou wè detay pri yo. Tout pri yo ka negosye.",
     "downloadPackages": "Telechaje PDF paket yo",
     "ctaButton": "Kòmanse yon pwojè"
   },

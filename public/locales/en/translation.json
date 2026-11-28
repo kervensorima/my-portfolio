@@ -96,8 +96,55 @@
         "desc": "Professional interpretation between English, Haitian Creole and French with fluency and accuracy."
       }
     ],
+    "packagesTitle": "Project packages",
+    "packagesIntro": "Three clear options based on page count and scope. Open a package to see what is included. Prices stay in the PDF download.",
+    "includesLabel": "What you get",
+    "packages": [
+      {
+        "id": "launch",
+        "name": "Launch",
+        "badge": "Start online",
+        "pages": "1 to 15 pages",
+        "bestFor": "Landing pages, small business sites, first online presence",
+        "includes": [
+          "Responsive website (mobile and desktop)",
+          "Contact form and/or WhatsApp button",
+          "Basic SEO and analytics setup",
+          "Deploy help on your hosting",
+          "1 free correction after launch if something goes wrong"
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Business",
+        "badge": "Recommended",
+        "pages": "1 to 50 pages",
+        "bestFor": "Companies that need a full professional website or light web app",
+        "includes": [
+          "Custom multi-page site or light web application",
+          "Simple admin or CMS so you can edit content",
+          "Forms, map, WhatsApp and SEO setup",
+          "Training session to hand over the project",
+          "1 free correction after launch if something goes wrong"
+        ]
+      },
+      {
+        "id": "platform",
+        "name": "Platform",
+        "badge": "Full product",
+        "pages": "Unlimited pages",
+        "bestFor": "Marketplaces, booking platforms, dashboards, AI products, MVPs",
+        "includes": [
+          "Custom web platform or product MVP (Laravel / React / Next.js)",
+          "Admin dashboard and core user flows",
+          "One payment or messaging integration when needed (Stripe, PayPal, MonCash, WhatsApp)",
+          "Training session for your team",
+          "1 free correction after launch if something goes wrong"
+        ]
+      }
+    ],
     "ctaText": "Have a project in mind? Let's build it together.",
-    "packagesHint": "Download the packages PDF with Mexico and USA / Canada prices. All prices are negotiable.",
+    "packagesHint": "Download the packages PDF in your language for full pricing details. All prices are negotiable.",
     "downloadPackages": "Download packages PDF",
     "ctaButton": "Start a project"
   },

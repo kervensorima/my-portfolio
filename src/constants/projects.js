@@ -104,6 +104,8 @@ export const FEATURED_PROJECTS = [
     category: "web",
     cover: ecommerce,
     gallery: [ecommerce],
+    url: "https://nathoohairstore.com/",
+    domain: "nathoohairstore.com",
     tags: ["Laravel 12", "Livewire", "Vision OCR", "Stripe"],
   },
 ];

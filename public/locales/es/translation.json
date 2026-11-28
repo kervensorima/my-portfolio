@@ -96,8 +96,55 @@
         "desc": "Interpretación profesional entre inglés, criollo haitiano y francés."
       }
     ],
+    "packagesTitle": "Paquetes de proyecto",
+    "packagesIntro": "Tres opciones claras según el número de páginas y el alcance. Abre un paquete para ver qué incluye. Los precios están en el PDF descargable.",
+    "includesLabel": "Lo que incluye",
+    "packages": [
+      {
+        "id": "launch",
+        "name": "Lanzamiento",
+        "badge": "Empieza en línea",
+        "pages": "1 a 15 páginas",
+        "bestFor": "Landing pages, sitios de negocio pequeños, primera presencia online",
+        "includes": [
+          "Sitio responsive (móvil y escritorio)",
+          "Formulario de contacto y/o botón de WhatsApp",
+          "SEO básico y analítica",
+          "Ayuda para desplegar en tu hosting",
+          "1 corrección gratis después del lanzamiento si algo falla"
+        ]
+      },
+      {
+        "id": "business",
+        "name": "Business",
+        "badge": "Recomendado",
+        "pages": "1 a 50 páginas",
+        "bestFor": "Empresas que necesitan un sitio profesional completo o una web app ligera",
+        "includes": [
+          "Sitio multipágina a medida o aplicación web ligera",
+          "Admin o CMS simple para editar contenido",
+          "Formularios, mapa, WhatsApp y SEO",
+          "Sesión de capacitación al entregar el proyecto",
+          "1 corrección gratis después del lanzamiento si algo falla"
+        ]
+      },
+      {
+        "id": "platform",
+        "name": "Plataforma",
+        "badge": "Producto completo",
+        "pages": "Páginas ilimitadas",
+        "bestFor": "Marketplaces, reservas, paneles, productos IA, MVP",
+        "includes": [
+          "Plataforma web o MVP de producto (Laravel / React / Next.js)",
+          "Panel de administración y flujos principales de usuario",
+          "Una integración de pago o mensajería si hace falta (Stripe, PayPal, MonCash, WhatsApp)",
+          "Sesión de capacitación para tu equipo",
+          "1 corrección gratis después del lanzamiento si algo falla"
+        ]
+      }
+    ],
     "ctaText": "¿Tienes un proyecto en mente? Construyámoslo juntos.",
-    "packagesHint": "Descarga el PDF de paquetes con precios para México y USA / Canadá. Todos los precios son negociables.",
+    "packagesHint": "Descarga el PDF de paquetes en tu idioma para ver los precios. Todos los precios son negociables.",
     "downloadPackages": "Descargar PDF de paquetes",
     "ctaButton": "Iniciar un proyecto"
   },
