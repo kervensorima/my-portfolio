@@ -67,6 +67,8 @@ export const FEATURED_PROJECTS = [
     category: "web",
     cover: linguaHaiti,
     gallery: [linguaHaiti],
+    url: "https://wheat-nightingale-144950.hostingersite.com/",
+    domain: "wheat-nightingale-144950.hostingersite.com",
     tags: ["Laravel 13", "Livewire", "Reverb", "LiveKit"],
   },
   {
@@ -90,6 +92,8 @@ export const FEATURED_PROJECTS = [
     category: "web",
     cover: shippex,
     gallery: [shippex],
+    url: "https://shippexmarketplace.com/",
+    domain: "shippexmarketplace.com",
     tags: ["Laravel 11", "Octane", "Livewire", "Flux UI"],
   },
   {
@@ -97,6 +101,8 @@ export const FEATURED_PROJECTS = [
     category: "web",
     cover: callCenter,
     gallery: [callCenter],
+    url: "https://ewgloballlc.com/",
+    domain: "ewgloballlc.com",
     tags: ["Laravel 12", "Livewire", "WebRTC", "Stripe"],
   },
   {
